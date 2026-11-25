@@ -12,7 +12,7 @@ const shows: Show[] = [
     venue: "Gman Tavern",
     group: Groups.NickHarrisSolo,
     date: new Date("12/17/2026"),
-    link: "https://gmantavern.com/event/off-belay-jessica-mindrum-nick-harris/"
+    link: "https://www.etix.com/ticket/p/46897526/"
   },
     {
     city: "Fox River Grove, IL",
