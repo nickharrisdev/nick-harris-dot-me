@@ -32,6 +32,6 @@ Then open http://localhost:4321/music.
 
 If a show or release has a mistake (a bad date, a missing field), `npm run build` fails and says which entry.
 
-Posts take a `type`: `announcement`, `audio`, `video`, `show notes` or `note`. Set `draft: true` to see a post locally without publishing it.
+Posts take a `type`: `announcement`, `audio`, `video`, `show notes` or `note`. Set `draft: true` to see a post locally without publishing it. Add `background: pink` (or a hex code like `"#fdff9e"`) to give a post its own page color; the text switches to black or white automatically so it stays readable. The color names are listed in `src/lib/colors.ts`.
 
 A nightly GitHub Action rebuilds the site so upcoming shows move to past on their own (see `.github/workflows/nightly-rebuild.yml` for setup).

@@ -1,6 +1,7 @@
 ---
 import "../styles/music.css";
 import { getPosts } from "../lib/music";
+import { themeStyle } from "../lib/colors";
 
 interface Props {
   /** Page title, shown before "Nick Harris" in the tab. Leave out on the music home page. */
@@ -8,12 +9,15 @@ interface Props {
   description?: string;
   /** Hide the header and footer (used by /links). */
   bare?: boolean;
+  /** Hex background for this page (a post's `background`). Text color follows it. */
+  background?: string;
 }
 
 const {
   title,
   description = "Nick Harris: songs, shows and records from Chicago.",
   bare = false,
+  background,
 } = Astro.props;
 const fullTitle = title ? `${title} | Nick Harris` : "Nick Harris";
 const path = Astro.url.pathname.replace(/\/$/, "");
@@ -27,10 +31,11 @@ const hasPosts = (await getPosts()).length > 0;
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="en" style={background ? themeStyle(background) : undefined}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {background && <meta name="theme-color" content={background} />}
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />

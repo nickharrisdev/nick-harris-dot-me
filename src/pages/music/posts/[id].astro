@@ -11,10 +11,10 @@ export async function getStaticPaths() {
 
 const { post } = Astro.props;
 const { Content } = await render(post);
-const { title, date, type, summary, images } = post.data;
+const { title, date, type, summary, images, background } = post.data;
 ---
 
-<Music title={title} description={summary}>
+<Music title={title} description={summary} background={background}>
   <article class="post">
     <p>
       <span class="label">{type}</span>{" "}

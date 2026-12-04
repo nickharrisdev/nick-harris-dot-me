@@ -2,6 +2,7 @@ import { defineCollection } from "astro:content";
 import { file, glob } from "astro/loaders";
 import { z } from "astro/zod";
 import { parse } from "yaml";
+import { namedColors, resolveColor } from "./lib/colors";
 
 /** Turn "Lee Ketch" + "The Lowdown" into "lee-ketch-the-lowdown". */
 const slugify = (...parts: string[]) =>
@@ -78,6 +79,21 @@ const posts = defineCollection({
           caption: z.string().optional(),
         }),
       )
+      .optional(),
+    /** Page background: a hex code like "#fdff9e" or a name from src/lib/colors.ts. */
+    background: z
+      .string()
+      .transform((value, ctx) => {
+        const hex = resolveColor(value);
+        if (!hex) {
+          ctx.addIssue({
+            code: "custom",
+            message: `"${value}" isn't a color I know. Use a hex code like "#fdff9e" or one of: ${Object.keys(namedColors).join(", ")}`,
+          });
+          return z.NEVER;
+        }
+        return hex;
+      })
       .optional(),
     /** Drafts build locally but never publish. */
     draft: z.boolean().default(false),

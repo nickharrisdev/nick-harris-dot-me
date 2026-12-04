@@ -3,6 +3,7 @@ import Music from "../../layouts/Music.astro";
 import ShowList from "../../components/ShowList.astro";
 import { getPosts, getReleases, getShows } from "../../lib/music";
 import { formatPostDate, isoDay } from "../../lib/dates";
+import { inkFor } from "../../lib/colors";
 
 const { upcoming } = await getShows();
 const posts = await getPosts();
@@ -54,7 +55,14 @@ const latest = (await getReleases()).find((r) => r.data.role === "main");
         <ul class="feed">
           {posts.map((post) => (
             <li>
-              <span class="label">{post.data.type}</span>{" "}
+              <span
+                class="label"
+                style={post.data.background
+                  ? `background:${post.data.background};color:${inkFor(post.data.background)}`
+                  : undefined}
+              >
+                {post.data.type}
+              </span>{" "}
               <time class="muted" datetime={isoDay(post.data.date)}>
                 {formatPostDate(post.data.date)}
               </time>
