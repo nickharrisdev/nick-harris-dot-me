@@ -1,7 +1,7 @@
 # Discography, newest first.
 #   title, artist, year, image (path under /public) are required
 #   date:  optional, YYYY-MM-DD
-#   role:  main (my own project) or appearance (I played on it)
+#   role:  main (my own project) or appearance (I contributed to it)
 #   links: any of bandcamp, spotify, appleMusic, youtube, download
 
 - title: Faster Years

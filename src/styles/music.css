@@ -142,7 +142,7 @@ img {
   gap: 0.5rem 1.25rem;
   margin: 0;
 }
-.site-header [aria-current="page"] {
+.site-header [aria-current] {
   color: var(--ink);
   font-weight: 700;
   text-decoration: none;
@@ -252,6 +252,28 @@ img {
 .releases p {
   margin: 0;
   font-size: 0.9rem;
+}
+
+/* Discography view switch */
+
+.view-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin: 0 0 1.5rem;
+}
+.view-switch ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+}
+.view-switch [aria-current="page"] {
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
 }
 
 /* Contact form */
