@@ -15,7 +15,7 @@ interface Props {
 
 const {
   title,
-  description = "Nick Harris: songs, shows and records from Chicago.",
+  description = "Nick Harris: musician and songwriter based in Chicago.",
   bare = false,
   background,
 } = Astro.props;
@@ -78,9 +78,11 @@ const hasPosts = (await getPosts()).length > 0;
         <footer class="site-footer">
           <ul>
             <li><a href="https://yourfriendnick.bandcamp.com">Bandcamp</a></li>
+            <li><a href="https://www.instagram.com/ultimatestud/">Instagram</a></li>
             {hasPosts && <li><a href="/music/rss.xml">RSS feed</a></li>}
             <li><a href="/music/shows#subscribe">Shows calendar</a></li>
             <li><a href="/links">Links</a></li>
+            <li><a href="/music/contact">Contact</a></li>
           </ul>
         </footer>
       )

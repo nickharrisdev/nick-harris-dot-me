@@ -6,7 +6,7 @@ export async function GET(context: APIContext) {
   const posts = (await getPosts()).filter((p) => !p.data.draft);
   return rss({
     title: "Nick Harris",
-    description: "Posts from Nick Harris: announcements, recordings and show notes.",
+    description: "Posts from Nick Harris: announcements, recordings, and show notes.",
     site: context.site!,
     items: posts.map((post) => ({
       title: post.data.title,

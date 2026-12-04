@@ -1,0 +1,36 @@
+---
+import Music from "../../layouts/Music.astro";
+---
+
+<Music title="Contact" description="Get in touch with Nick Harris about shows, booking, or anything else.">
+  <h1>Contact</h1>
+  <p>Booking, shows, collaborations, or just saying hi.</p>
+  <!-- Netlify Forms: found at deploy time, and each message is emailed to Nick.
+       It won't send under `npm run dev`; test on a Netlify deploy preview. -->
+  <form
+    class="form"
+    name="music-contact"
+    method="POST"
+    action="/music/contact/thanks"
+    data-netlify="true"
+    netlify-honeypot="company"
+  >
+    <input type="hidden" name="form-name" value="music-contact" />
+    <p hidden>
+      <label>Leave this empty: <input name="company" tabindex="-1" autocomplete="off" /></label>
+    </p>
+    <p>
+      <label for="name">Name</label>
+      <input id="name" name="name" autocomplete="name" required />
+    </p>
+    <p>
+      <label for="email">Your email</label>
+      <input id="email" name="email" type="email" autocomplete="email" required />
+    </p>
+    <p>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="6" required></textarea>
+    </p>
+    <p><button type="submit">Send</button></p>
+  </form>
+</Music>
