@@ -353,6 +353,8 @@
 
 - date: 2018-04-21
   band: The Obleeks
+  venue: "Cole's Bar"
+  city: Chicago, IL
 
 - date: 2018-03-02
   band: Luke Henry
@@ -415,6 +417,8 @@
 
 - date: 2017-07-15
   band: Ricky Mirage
+  venue: Quenchers
+  city: Chicago, IL
 
 - date: 2017-06-24
   band: Mooner
@@ -438,6 +442,8 @@
 
 - date: 2017-05-29
   band: Ricky Mirage
+  venue: Emporium
+  city: Chicago, IL
 
 - date: 2017-05-22
   band: Luke Henry
@@ -447,6 +453,8 @@
 
 - date: 2017-04-11
   band: Ricky Mirage
+  venue: "Schuba's"
+  city: Chicago, IL
 
 - date: 2017-03-31
   band: Luke Henry
@@ -455,6 +463,8 @@
 
 - date: 2017-03-04
   band: Luke Henry
+  venue: "Cole's Bar"
+  city: Chicago, IL
 
 - date: 2017-03-03
   band: Ricky Mirage
@@ -487,6 +497,8 @@
 
 - date: 2016-10-25
   band: Luke Henry
+  venue: "Schuba's"
+  city: Chicago, IL
 
 - date: 2016-10-10
   band: Luke Henry
@@ -496,15 +508,21 @@
 
 - date: 2016-08-27
   band: Mooner
+  venue: "Martyrs'"
+  city: Chicago, IL
 
 - date: 2016-08-05
   band: Luke Henry
+  venue: Empty Bottle
+  city: Chicago, IL
 
 - date: 2016-07-16
   band: Mooner
 
 - date: 2016-07-14
   band: Mooner
+  venue: Subterranean
+  city: Chicago, IL
 
 - date: 2016-07-02
   band: Luke Henry
@@ -514,13 +532,18 @@
 
 - date: 2016-04-16
   band: Peasantry
+  venue: "Cole's Bar"
+  city: Chicago, IL
 
 - date: 2016-04-08
   band: Peasantry
   venue: The Store
+  city: Chicago, IL
 
 - date: 2016-03-22
   band: Peasantry
+  venue: "Schuba's"
+  city: Chicago, IL
 
 - date: 2016-03-13
   band: Mooner
@@ -529,6 +552,8 @@
 
 - date: 2016-03-12
   band: Mooner
+  venue: Lyric Room
+  city: Green Bay, WI
 
 - date: 2016-03-11
   band: Mooner
@@ -548,19 +573,23 @@
 
 - date: 2016-02-11
   band: Peasantry
-
-- date: 2016-02-05
-  band: Luke Henry
-  venue: Wine Cellar
+  venue: Burlington Bar
+  city: Chicago, IL
 
 - date: 2015-12-07
   band: Mooner
+  venue: Empty Bottle
+  city: Chicago, IL
 
 - date: 2015-12-04
   band: Peasantry
+  venue: The Observatory
+  city: Chicago, IL
 
 - date: 2015-11-15
   band: Luke Henry
+  venue: Empty Bottle
+  city: Chicago, IL
 
 - date: 2015-11-12
   band: Mooner
@@ -576,6 +605,7 @@
 - date: 2015-10-23
   band: Mooner
   venue: Gasoline
+  city: Green Bay, WI
 
 - date: 2015-10-22
   band: Mooner
@@ -593,6 +623,7 @@
 - date: 2015-10-18
   band: Mooner
   venue: Root Cellar Lounge
+  city: Bloomington, IN
 
 - date: 2015-10-17
   band: Mooner
@@ -611,14 +642,13 @@
 
 - date: 2015-10-09
   band: Mooner
+  venue: The Hideout
+  city: Chicago, IL
 
 - date: 2015-09-19
   band: Luke Henry
   venue: Tonic Room
   city: Chicago, IL
-
-- date: 2015-08-27
-  band: Sons of the West
 
 - date: 2015-08-12
   band: Luke Henry
@@ -641,6 +671,7 @@
 - date: 2015-06-07
   band: Peasantry
   venue: Throne Room
+  city: Chicago, IL
 
 - date: 2015-05-25
   band: Luke Henry
@@ -662,6 +693,8 @@
 
 - date: 2015-03-18
   band: Sons of the West
+  venue: Emporium
+  city: Chicago, IL
 
 - date: 2015-03-13
   band: The Obleeks
@@ -677,28 +710,37 @@
   city: Evanston, IL
 
 - date: 2014-11-14
-  band: The Kuhls
-
-- date: 2014-11-14
   band: Peasantry
+  venue: "Lilly's"
+  city: Chicago, IL
 
 - date: 2014-10-31
   band: Peasantry
+  venue: The Store
+  city: Chicago, IL
 
 - date: 2014-10-16
   band: The Kuhls
 
 - date: 2014-10-11
   band: Luke Henry
+  venue: Abbey Pub
+  city: Chicago, IL
 
 - date: 2014-10-11
   band: Peasantry
+  venue: Abbey Pub
+  city: Chicago, IL
 
 - date: 2014-08-21
   band: The Kuhls
+  venue: Township
+  city: Chicago, IL
 
 - date: 2014-07-16
   band: Sons of the West
+  venue: Double Door
+  city: Chicago, IL
 
 - date: 2014-06-11
   band: Luke Henry
@@ -715,6 +757,8 @@
 
 - date: 2014-03-29
   band: Peasantry
+  venue: Abbey Pub
+  city: Chicago, IL
 
 - date: 2014-02-26
   band: Sons of the West
@@ -736,6 +780,7 @@
 
 - date: 2013-11-02
   band: The Kuhls
+  venue: Double Door
   city: Chicago, IL
 
 - date: 2013-10-15
@@ -745,17 +790,23 @@
 
 - date: 2013-09-06
   band: The Kuhls
+  venue: Empty Bottle
+  city: Chicago, IL
 
 - date: 2013-07-11
   band: Sons of the West
   venue: "Mother's"
+  city: Chicago, IL
 
 - date: 2013-06-05
   band: Sons of the West
+  venue: Lincoln Hall
+  city: Chicago, IL
 
 - date: 2013-05-10
   band: The Kuhls
   venue: Ultra Lounge
+  city: Chicago, IL
 
 - date: 2013-05-03
   band: The Kuhls
@@ -780,6 +831,8 @@
 
 - date: 2012-12-17
   band: Sons of the West
+  venue: Burlington Bar
+  city: Chicago, IL
 
 - date: 2012-12-05
   band: Sons of the West
@@ -825,6 +878,7 @@
 - date: 2012-01-20
   band: Sons of the West
   venue: Metropolis
+  city: Chicago, IL
 
 - date: 2012-01-14
   band: Sons of the West
@@ -837,6 +891,7 @@
 - date: 2011-10-21
   band: Sons of the West
   venue: Caribou Coffee
+  city: Chicago, IL
 
 - date: 2011-09-24
   band: Sons of the West
@@ -857,6 +912,7 @@
 - date: 2011-01-29
   band: Sons of the West
   venue: US Beer Co.
+  city: Chicago, IL
 
 - date: 2010-11-07
   band: Sons of the West
@@ -889,6 +945,7 @@
 - date: 2010-04-10
   band: Sons of the West
   venue: Zips Lounge
+  city: Chicago, IL
 
 - date: 2010-03-28
   band: Sons of the West
@@ -898,6 +955,7 @@
 - date: 2010-01-29
   band: Sons of the West
   venue: Zips Lounge
+  city: Chicago, IL
 
 - date: 2009-11-27
   band: Sons of the West
