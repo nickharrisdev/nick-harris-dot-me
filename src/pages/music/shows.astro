@@ -1,0 +1,29 @@
+---
+import Music from "../../layouts/Music.astro";
+import ShowList from "../../components/ShowList.astro";
+import { getShows } from "../../lib/music";
+
+const { upcoming, past } = await getShows();
+
+// Group past shows by year, newest year first.
+const byYear = Map.groupBy(past, (s) => s.data.date.slice(0, 4));
+---
+
+<Music title="Shows" description="Upcoming and past shows by Nick Harris and his bands.">
+  <h1>Shows</h1>
+
+  <section class="box" aria-labelledby="upcoming-heading">
+    <h2 id="upcoming-heading">Upcoming</h2>
+    {upcoming.length ? <ShowList shows={upcoming} /> : <p>Nothing on the calendar right now.</p>}
+  </section>
+
+  <h2>Past shows</h2>
+  {
+    [...byYear].map(([year, shows]) => (
+      <section aria-labelledby={`y${year}`}>
+        <h3 id={`y${year}`}>{year}</h3>
+        <ShowList shows={shows} />
+      </section>
+    ))
+  }
+</Music>

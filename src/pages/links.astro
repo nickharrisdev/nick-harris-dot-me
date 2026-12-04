@@ -1,0 +1,26 @@
+---
+// Linked from Instagram. Keep this URL (/links) stable.
+import Music from "../layouts/Music.astro";
+
+// Edit this list to change what shows up. Top = most important.
+const links = [
+  { label: "Tickets: Dec 17 at Gman Tavern", href: "https://www.etix.com/ticket/p/46897526/" },
+  { label: "New album: Faster Years", href: "https://yourfriendnick.bandcamp.com" },
+  { label: "Why Try lyric video", href: "https://www.youtube.com/watch?v=GEn1NRN2L1k" },
+  { label: "Broken Down music video", href: "https://www.youtube.com/watch?v=f2uJRP_yB98" },
+  { label: "Upcoming shows", href: "/music/shows" },
+  { label: "Website", href: "/music" },
+];
+---
+
+<Music title="Links" bare>
+  <div class="links-page">
+    <img src="/me.jpeg" alt="Nick Harris in a red hat" width="115" height="115" />
+    <h1>Nick Harris</h1>
+    <ul>
+      {links.map(({ label, href }) => (
+        <li><a href={href}>{label}</a></li>
+      ))}
+    </ul>
+  </div>
+</Music>

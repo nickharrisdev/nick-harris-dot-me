@@ -1,0 +1,171 @@
+---
+// One-page CV. Drafted from portfolio-resume.pdf and the old homepage bio:
+// edit freely. This page prints cleanly as a résumé (see the print styles below).
+import "../styles/software.css";
+
+const jobs = [
+  {
+    role: "Senior Software Engineer",
+    org: "Rheaply",
+    where: "Chicago",
+    when: "2020 – present",
+    summary:
+      "Rheaply runs a reuse marketplace and an inventory system that Fortune 500 companies use to track millions of assets across thousands of locations. I lead front-end work on the data-heavy inventory UI and the marketplace it feeds.",
+    highlights: [
+      "Built the bulk upload workflow for listing assets at scale; marketplace supply grew 2.5× in the 18 months after launch.",
+      "Cut average listing search load time by 51%, which led to more marketplace exchanges.",
+      "Redesigned the marketplace homepage around personalized listing feeds.",
+      "Shipped collaboration tools for large enterprise reuse projects, including interior design asset planning.",
+      "Led tech-debt work that simplified the codebase and sped up the team.",
+      "Mentored engineers through pairing and code review, and helped hire and onboard as the team grew 4×.",
+    ],
+  },
+  {
+    role: "Front-end engineer (freelance)",
+    org: "Greenstand",
+    where: "Remote",
+    when: "2019 – 2020",
+    summary:
+      "Front-end work on open-source tools that track tree planting and pay the people who plant them.",
+  },
+  {
+    role: "Full-stack developer",
+    org: "The Difference Engine",
+    where: "Chicago",
+    when: "2019 – 2020",
+    summary:
+      "Built open-source web apps for nonprofits on an agile team, including a recipe-sharing app for Rescuing Leftover Cuisine in New York.",
+  },
+];
+
+const skills =
+  "TypeScript, JavaScript, React, Web Components, Node.js, HTML, CSS, accessibility, performance, PostgreSQL, Cypress and end-to-end testing, Docker, and Git";
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nick Harris, Software Engineer</title>
+    <meta
+      name="description"
+      content="Nick Harris is a senior front-end engineer in Chicago who builds accessible, fast, maintainable web apps."
+    />
+    <link rel="canonical" href={new URL("/software", Astro.site)} />
+    <link rel="icon" href="/favicon-software.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="page">
+    <header class="sidebar">
+      <img src="/me.jpeg" alt="Nick Harris in a red hat" width="160" height="160" />
+      <h1>Nick Harris</h1>
+      <p class="lede">Senior software engineer. Chicago.</p>
+      <ul class="contact">
+        <li><a href="#contact">Get in touch</a></li>
+        <li><a href="https://www.linkedin.com/in/nick-harris-web-dev">LinkedIn</a></li>
+        <li><a href="https://github.com/nickharrisdev">GitHub</a></li>
+        <li><a href="https://www.goodreads.com/user/show/33290501-nick-harris">What I'm reading</a></li>
+      </ul>
+      <p class="print-only">
+        nickharris.me/software · linkedin.com/in/nick-harris-web-dev · github.com/nickharrisdev
+      </p>
+    </header>
+    <main id="main">
+
+      <section aria-labelledby="about">
+        <h2 id="about">About</h2>
+        <p>
+          I'm a product-minded engineer with seven years of experience building web apps. I think the
+          most important part of software is the people: the ones who build it and the ones who use
+          it.
+        </p>
+        <p>
+          I specialize in front-end development. I build interfaces that are accessible, quick, and
+          easy to use, out of code that's easy for the next developer to reuse, extend, and maintain.
+        </p>
+      </section>
+
+      <section aria-labelledby="experience">
+        <h2 id="experience">Experience</h2>
+        {
+          jobs.map((job) => (
+            <article class="job">
+              <h3>
+                {job.org} <span class="role">{job.role}</span>
+              </h3>
+              <p class="meta">
+                {job.when} · {job.where}
+              </p>
+              <p>{job.summary}</p>
+              {job.highlights && (
+                <ul>
+                  {job.highlights.map((h) => (
+                    <li>{h}</li>
+                  ))}
+                </ul>
+              )}
+            </article>
+          ))
+        }
+      </section>
+
+      <section aria-labelledby="skills">
+        <h2 id="skills">Skills</h2>
+        <p>{skills}</p>
+      </section>
+
+      <section aria-labelledby="before">
+        <h2 id="before">Before software</h2>
+        <p>
+          I managed shifts at The Market by Foxtrot during its early growth (2015–2020), taught urban
+          forestry to high schoolers with Greencorps Chicago, and booked and promoted shows at Club
+          Soda (2015–2017), raising money for groups like the Chicago Community Bond Fund and the
+          Trevor Project.
+        </p>
+      </section>
+
+      <section aria-labelledby="education">
+        <h2 id="education">Education and community</h2>
+        <ul>
+          <li>Front-End Web Developer Nanodegree, Udacity (Google Challenge Scholarship), 2018</li>
+          <li>B.A. in English, Loyola University Chicago, 2013</li>
+          <li>Member of Chi Hack Night, Chicago's civic tech meetup, since 2019</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="contact" class="contact-section">
+        <h2 id="contact">Get in touch</h2>
+        <!-- Netlify Forms: Netlify finds this form at deploy time and emails you each message.
+             It won't send under `npm run dev`; test it on a Netlify deploy preview. -->
+        <form
+          name="contact"
+          method="POST"
+          action="/software/thanks"
+          data-netlify="true"
+          netlify-honeypot="company"
+        >
+          <input type="hidden" name="form-name" value="contact" />
+          <p class="honeypot" hidden>
+            <label>Leave this empty: <input name="company" tabindex="-1" autocomplete="off" /></label>
+          </p>
+          <p>
+            <label for="name">Name</label>
+            <input id="name" name="name" autocomplete="name" required />
+          </p>
+          <p>
+            <label for="email">Your email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+          </p>
+          <p>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+          </p>
+          <p><button type="submit">Send</button></p>
+        </form>
+      </section>
+    </main>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Astro sends anonymous build stats by default; turn that off.
+  ASTRO_TELEMETRY_DISABLED = "1"
+  # The old Next.js site had Netlify's Next.js runtime turned on. Skip it:
+  # this is an Astro site, and the plugin fails on any build without .next.
+  NETLIFY_NEXT_PLUGIN_SKIP = "true"
+
+# Node version comes from .nvmrc.

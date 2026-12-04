@@ -1,0 +1,83 @@
+---
+// Shows and releases on one timeline, newest first, grouped by year.
+import Music from "../../layouts/Music.astro";
+import { getReleases, getShows } from "../../lib/music";
+import { formatShowDate, todayInChicago } from "../../lib/dates";
+import ShowLine from "../../components/ShowLine.astro";
+
+type Entry =
+  | { kind: "show"; date: string; band: string; venue?: string; city?: string; link?: string }
+  | { kind: "release"; date?: string; year: number; title: string; artist: string; contributed: boolean; link?: string };
+
+const { upcoming, past } = await getShows();
+const shows: Entry[] = [...upcoming, ...past].map(({ data }) => ({ kind: "show", ...data }));
+const releases: Entry[] = (await getReleases()).map(({ data }) => ({
+  kind: "release",
+  date: data.date,
+  year: data.year,
+  title: data.title,
+  artist: data.artist,
+  contributed: data.role === "appearance",
+  link: data.links?.bandcamp ?? Object.values(data.links ?? {})[0],
+}));
+
+const yearOf = (e: Entry) => (e.date ? e.date.slice(0, 4) : String((e as { year: number }).year));
+
+// Newest year first. Within a year, newest dated entry first; releases with only
+// a year (no exact date) sit at the top of their year under "sometime in YYYY".
+const byYear = Map.groupBy(
+  [...shows, ...releases].sort((a, b) => yearOf(b).localeCompare(yearOf(a))),
+  yearOf,
+);
+const years = [...byYear].map(([year, entries]) => ({
+  year,
+  undated: entries.filter((e) => !e.date),
+  dated: entries.filter((e) => e.date).sort((a, b) => b.date!.localeCompare(a.date!)),
+}));
+
+const today = todayInChicago();
+---
+
+<Music title="Timeline" description="Shows and records by Nick Harris and his bands, newest first.">
+  <h1>Timeline</h1>
+
+  {
+    years.map(({ year, undated, dated }) => (
+      <section aria-labelledby={`t${year}`} class="timeline-year">
+        <h2 id={`t${year}`}>{year}</h2>
+        <ol class="timeline">
+          {undated.map(
+            (e) =>
+              e.kind === "release" && (
+                <li class="release">
+                  <span class="when">Sometime in {year}</span>
+                  <span class="label">{e.contributed ? "contributed" : "record"}</span>{" "}
+                  {e.link ? <a href={e.link}><cite>{e.title}</cite></a> : <cite>{e.title}</cite>}, {e.artist}
+                </li>
+              ),
+          )}
+          {dated.map((e) =>
+            e.kind === "show" ? (
+              <li class="show">
+                <span class="when">
+                  <time datetime={e.date}>{formatShowDate(e.date)}</time>
+                  {e.date >= today && " (upcoming)"}
+                </span>
+                <span class="label">show</span>{" "}
+                <ShowLine {...e} />
+              </li>
+            ) : (
+              <li class="release">
+                <span class="when">
+                  <time datetime={e.date}>{formatShowDate(e.date!)}</time>
+                </span>
+                <span class="label">{e.contributed ? "contributed" : "record"}</span>{" "}
+                {e.link ? <a href={e.link}><cite>{e.title}</cite></a> : <cite>{e.title}</cite>}, {e.artist}
+              </li>
+            ),
+          )}
+        </ol>
+      </section>
+    ))
+  }
+</Music>

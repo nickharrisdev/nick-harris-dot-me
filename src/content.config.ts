@@ -1,0 +1,103 @@
+import { defineCollection } from "astro:content";
+import { file, glob } from "astro/loaders";
+import { z } from "astro/zod";
+import { parse } from "yaml";
+import { namedColors, resolveColor } from "./lib/colors";
+
+/** Turn "Lee Ketch" + "The Lowdown" into "lee-ketch-the-lowdown". */
+const slugify = (...parts: string[]) =>
+  parts
+    .join(" ")
+    .toLowerCase()
+    .normalize("NFKD")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+
+/** YYYY-MM-DD, kept as a plain string so no time zone can shift the day. */
+const isoDate = z.iso.date();
+
+const shows = defineCollection({
+  loader: file("src/data/shows.yaml", {
+    parser: (text) =>
+      (parse(text) as Record<string, string>[]).map((s) => ({
+        ...s,
+        id: slugify(String(s.date), s.band, s.venue ?? ""),
+      })),
+  }),
+  schema: z.object({
+    date: isoDate,
+    band: z.string(),
+    venue: z.string().optional(),
+    city: z.string().optional(),
+    link: z.url().optional(),
+    post: z.string().optional(),
+  }),
+});
+
+const releases = defineCollection({
+  loader: file("src/data/releases.yaml", {
+    parser: (text) =>
+      (parse(text) as Record<string, string>[]).map((r) => ({
+        ...r,
+        id: slugify(r.artist, r.title),
+      })),
+  }),
+  schema: z.object({
+    title: z.string(),
+    artist: z.string(),
+    year: z.number().int(),
+    date: isoDate.optional(),
+    image: z.string().startsWith("/"),
+    role: z.enum(["main", "appearance"]),
+    links: z
+      .object({
+        bandcamp: z.url(),
+        spotify: z.url(),
+        appleMusic: z.url(),
+        youtube: z.url(),
+        download: z.url(),
+      })
+      .partial()
+      .optional(),
+  }),
+});
+
+const posts = defineCollection({
+  loader: glob({ pattern: "**/*.md", base: "src/content/posts" }),
+  schema: z.object({
+    title: z.string(),
+    date: z.coerce.date(),
+    /** What kind of post this is. Shown as a small label in the feed. */
+    type: z.enum(["announcement", "audio", "video", "show notes", "note"]),
+    /** One line for the feed and RSS. Optional. */
+    summary: z.string().optional(),
+    images: z
+      .array(
+        z.object({
+          src: z.string(),
+          alt: z.string(),
+          caption: z.string().optional(),
+        }),
+      )
+      .optional(),
+    /** Page background: a hex code like "#fdff9e" or a name from src/lib/colors.ts. */
+    background: z
+      .string()
+      .transform((value, ctx) => {
+        const hex = resolveColor(value);
+        if (!hex) {
+          ctx.addIssue({
+            code: "custom",
+            message: `"${value}" isn't a color I know. Use a hex code like "#fdff9e" or one of: ${Object.keys(namedColors).join(", ")}`,
+          });
+          return z.NEVER;
+        }
+        return hex;
+      })
+      .optional(),
+    /** Drafts build locally but never publish. */
+    draft: z.boolean().default(false),
+  }),
+});
+
+export const collections = { shows, releases, posts };

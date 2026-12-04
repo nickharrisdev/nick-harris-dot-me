@@ -1,0 +1,218 @@
+/* Software side: black on white, one column, nothing else. */
+
+:root {
+  --ink: #111;
+  --muted: #555; /* 7.5:1 on white */
+  --paper: #fff;
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 100%;
+  line-height: 1.6;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+.page {
+  margin: 0 auto;
+  max-width: 40rem;
+  padding: 3rem 1.25rem 4rem;
+}
+
+/* Desktop: name and photo stay put on the left while the CV scrolls. */
+@media (min-width: 60rem) {
+  .page {
+    max-width: 64rem;
+    display: grid;
+    grid-template-columns: 16rem minmax(0, 40rem);
+    gap: 5rem;
+    align-items: start;
+  }
+  .sidebar {
+    position: sticky;
+    top: 3rem;
+  }
+  main > section:first-child h2 {
+    margin-top: 0;
+  }
+}
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.1;
+  margin: 1rem 0 0.25rem;
+}
+h2 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin: 2.75rem 0 1rem;
+  color: var(--muted);
+}
+h3 {
+  font-size: 1.05rem;
+  margin: 0;
+}
+
+p,
+ul {
+  margin: 0 0 1rem;
+}
+ul {
+  padding-left: 1.25rem;
+}
+li + li {
+  margin-top: 0.35rem;
+}
+
+a {
+  color: var(--ink);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+a:hover {
+  text-decoration-thickness: 2px;
+}
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+
+img {
+  display: block;
+  border-radius: 2px;
+}
+
+.lede {
+  font-size: 1.15rem;
+  margin-bottom: 0.5rem;
+}
+
+.contact {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+}
+.contact li + li {
+  margin-top: 0;
+}
+
+.job + .job {
+  margin-top: 2rem;
+}
+.role {
+  font-weight: 400;
+}
+.role::before {
+  content: "· ";
+}
+.meta {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Contact form */
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+input,
+textarea {
+  display: block;
+  width: 100%;
+  font: inherit;
+  color: inherit;
+  padding: 0.5rem 0.6rem;
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  background: var(--paper);
+}
+button {
+  font: inherit;
+  font-weight: 600;
+  padding: 0.5rem 1.25rem;
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  background: var(--ink);
+  color: var(--paper);
+  cursor: pointer;
+}
+button:hover {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.print-only {
+  display: none;
+}
+
+.skip-link {
+  position: absolute;
+  left: 0.5rem;
+  top: -10rem;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 0.5rem 0.75rem;
+}
+.skip-link:focus {
+  top: 0.5rem;
+}
+
+/* Printing this page gives a one-to-two page résumé. */
+@media print {
+  @page {
+    margin: 0.6in;
+  }
+  html {
+    font-size: 10.5pt;
+    line-height: 1.4;
+  }
+  .page {
+    display: block;
+    max-width: none;
+    padding: 0;
+  }
+  img,
+  .skip-link,
+  .contact,
+  .contact-section {
+    display: none;
+  }
+  h1 {
+    margin-top: 0;
+  }
+  h2 {
+    margin: 1.25rem 0 0.5rem;
+    color: var(--ink);
+  }
+  .job + .job {
+    margin-top: 1rem;
+  }
+  .job {
+    break-inside: avoid;
+  }
+  a {
+    text-decoration: none;
+  }
+  .print-only {
+    display: block;
+  }
+}

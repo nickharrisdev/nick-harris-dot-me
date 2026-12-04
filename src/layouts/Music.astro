@@ -1,0 +1,95 @@
+---
+import "../styles/music.css";
+import { getPosts } from "../lib/music";
+import { themeStyle } from "../lib/colors";
+
+interface Props {
+  /** Page title, shown before "Nick Harris" in the tab. Leave out on the music home page. */
+  title?: string;
+  description?: string;
+  /** Hide the header and footer (used by /links). */
+  bare?: boolean;
+  /** Hex background for this page (a post's `background`). Text color follows it. */
+  background?: string;
+  /** Keep this page out of search engines (hidden or experimental pages). */
+  noindex?: boolean;
+}
+
+const {
+  title,
+  description = "Nick Harris: musician and songwriter based in Chicago.",
+  bare = false,
+  background,
+  noindex = false,
+} = Astro.props;
+const fullTitle = title ? `${title} | Nick Harris` : "Nick Harris";
+const path = Astro.url.pathname.replace(/\/$/, "");
+const nav = [
+  { href: "/music", label: "Home" },
+  { href: "/music/shows", label: "Shows" },
+  { href: "/music/discography", label: "Discography" },
+  { href: "/music/timeline", label: "Timeline" },
+];
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const hasPosts = (await getPosts()).length > 0;
+---
+
+<!doctype html>
+<html lang="en" style={background ? themeStyle(background) : undefined}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {background && <meta name="theme-color" content={background} />}
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon-music.svg" type="image/svg+xml" />
+    {hasPosts && <link rel="alternate" type="application/rss+xml" title="Nick Harris: posts" href="/music/rss.xml" />}
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={new URL("/me.jpeg", Astro.site)} />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    {
+      !bare && (
+        <header class="site-header">
+          <p class="wordmark">
+            <a href="/music">
+              <img src="/me.jpeg" alt="" width="36" height="36" />
+              NICK HARRIS
+            </a>
+          </p>
+          <nav aria-label="Music">
+            <ul>
+              {nav.map(({ href, label }) => (
+                <li>
+                  <a href={href} aria-current={path === href ? "page" : href !== "/music" && path.startsWith(`${href}/`) ? "true" : undefined}>
+                    {label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        </header>
+      )
+    }
+    <main id="main">
+      <slot />
+    </main>
+    {
+      !bare && (
+        <footer class="site-footer">
+          <ul>
+            <li><a href="https://yourfriendnick.bandcamp.com">Bandcamp</a></li>
+            <li><a href="https://www.instagram.com/ultimatestud/">Instagram</a></li>
+            {hasPosts && <li><a href="/music/rss.xml">RSS feed</a></li>}
+            <li><a href="/links">Links</a></li>
+            <li><a href="/music/contact">Contact</a></li>
+          </ul>
+        </footer>
+      )
+    }
+  </body>
+</html>

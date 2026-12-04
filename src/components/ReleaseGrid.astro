@@ -1,0 +1,48 @@
+---
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  releases: CollectionEntry<"releases">[];
+  /** By-year view: hide the year (it's in the heading) and label records Nick contributed to. */
+  byYear?: boolean;
+}
+const { releases, byYear = false } = Astro.props;
+
+const linkLabels = {
+  bandcamp: "Bandcamp",
+  spotify: "Spotify",
+  appleMusic: "Apple Music",
+  youtube: "YouTube",
+  download: "Free download",
+} as const;
+---
+
+<ul class="releases">
+  {
+    releases.map(({ data }) => (
+      <li>
+        <img src={data.image} alt="" width="300" height="300" loading="lazy" decoding="async" />
+        <h3>{data.title}</h3>
+        <p>{data.artist}</p>
+        {byYear ? (
+          data.role === "appearance" && (
+            <p>
+              <span class="label">contributed</span>
+            </p>
+          )
+        ) : (
+          <p class="muted">{data.year}</p>
+        )}
+        {data.links &&
+          Object.entries(data.links).map(([key, href]) => (
+            <p>
+              <a href={href}>
+                {linkLabels[key as keyof typeof linkLabels]}
+                <span class="visually-hidden">: {data.title}</span>
+              </a>
+            </p>
+          ))}
+      </li>
+    ))
+  }
+</ul>

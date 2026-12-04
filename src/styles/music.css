@@ -1,0 +1,389 @@
+/* Music side: beige paper, black monospace, plain blue links. */
+
+:root {
+  --paper: #f5f5dc;
+  --ink: #111;
+  --muted: #4a4a3a; /* 8.3:1 on paper */
+  --link: #0000ee; /* 8.7:1 on paper */
+  --visited: #551a8b;
+  --rule: #111;
+  --box: #fffff0;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 100%;
+  line-height: 1.6;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0 auto;
+  max-width: 44rem;
+  padding: 1.5rem 1.25rem 3rem;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+  margin: 2rem 0 0.75rem;
+}
+h1 {
+  font-size: 1.5rem;
+}
+h2 {
+  font-size: 1.2rem;
+}
+h3 {
+  font-size: 1rem;
+}
+
+p,
+ul,
+ol,
+dl,
+figure {
+  margin: 0 0 1rem;
+}
+
+a {
+  color: var(--link);
+  text-underline-offset: 0.15em;
+}
+a:visited {
+  color: var(--visited);
+}
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.skip-link {
+  position: absolute;
+  left: 0.5rem;
+  top: -10rem;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 0.5rem 0.75rem;
+}
+.skip-link:focus {
+  top: 0.5rem;
+}
+
+.visually-hidden {
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+/* Header and footer */
+
+.site-header {
+  border-bottom: 2px solid var(--rule);
+  padding-bottom: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+.wordmark {
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  margin: 0 0 0.5rem;
+}
+.wordmark a,
+.wordmark a:visited {
+  color: var(--ink);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.wordmark img {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  border: 2px solid var(--ink);
+  object-fit: cover;
+}
+
+.site-header ul,
+.site-footer ul,
+.plain-list {
+  list-style: none;
+  padding: 0;
+}
+.site-header ul,
+.site-footer ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  margin: 0;
+}
+.site-header [aria-current] {
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.site-footer {
+  border-top: 2px solid var(--rule);
+  margin-top: 3rem;
+  padding-top: 0.75rem;
+  font-size: 0.9rem;
+}
+
+/* Bits */
+
+.label {
+  display: inline-block;
+  border: 1px solid var(--ink);
+  font-size: 0.75rem;
+  padding: 0 0.35rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  vertical-align: 0.1em;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.box {
+  background: var(--box);
+  border: 2px solid var(--ink);
+  padding: 1rem 1.25rem;
+  margin: 0 0 1.5rem;
+}
+.box > :first-child {
+  margin-top: 0;
+}
+.box > :last-child {
+  margin-bottom: 0;
+}
+
+/* Shows */
+
+.shows {
+  list-style: none;
+  padding: 0;
+}
+.shows li {
+  padding: 0.5rem 0;
+  border-bottom: 1px dashed var(--muted);
+}
+.shows li:last-child {
+  border-bottom: 0;
+}
+.shows .when {
+  font-weight: 700;
+}
+
+/* Post feed */
+
+.feed {
+  list-style: none;
+  padding: 0;
+}
+.feed li {
+  margin: 0 0 1.25rem;
+}
+.feed h3 {
+  margin: 0.25rem 0;
+}
+
+/* Post */
+
+.post figure img {
+  border: 2px solid var(--ink);
+}
+.post figcaption {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-top: 0.35rem;
+}
+.post iframe {
+  border: 0;
+  max-width: 100%;
+}
+
+/* Discography */
+
+.releases {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+  gap: 1.5rem 1.25rem;
+}
+.releases img {
+  aspect-ratio: 1;
+  object-fit: cover;
+  width: 100%;
+  border: 2px solid var(--ink);
+  margin-bottom: 0.5rem;
+}
+.releases h3 {
+  margin: 0;
+  font-size: 0.95rem;
+}
+.releases p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* Discography view switch */
+
+.view-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin: 0 0 1.5rem;
+}
+.view-switch ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+}
+.view-switch [aria-current="page"] {
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* Timeline (experiment) */
+
+.timeline {
+  list-style: none;
+  padding: 0 0 0 1.25rem;
+  margin: 0 0 1rem;
+  border-left: 2px solid var(--ink);
+}
+.timeline li {
+  position: relative;
+  padding: 0.4rem 0;
+}
+.timeline li::before {
+  content: "";
+  position: absolute;
+  left: calc(-1.25rem - 6px);
+  top: 0.85rem;
+  width: 10px;
+  height: 10px;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  background: var(--paper);
+}
+.timeline li.release::before {
+  background: var(--ink);
+}
+.timeline li.release {
+  font-weight: 700;
+}
+.timeline .when {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+.timeline .label {
+  font-weight: 400;
+}
+
+/* Contact form */
+
+.form {
+  max-width: 32rem;
+}
+.form label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+.form input,
+.form textarea {
+  display: block;
+  width: 100%;
+  font: inherit;
+  color: var(--ink);
+  background: var(--box);
+  border: 2px solid var(--ink);
+  padding: 0.5rem 0.6rem;
+}
+.form button {
+  font: inherit;
+  font-weight: 700;
+  color: var(--paper);
+  background: var(--ink);
+  border: 2px solid var(--ink);
+  padding: 0.5rem 1.25rem;
+  cursor: pointer;
+}
+.form button:hover {
+  color: var(--ink);
+  background: var(--box);
+}
+
+/* /links */
+
+.links-page {
+  text-align: center;
+}
+.links-page img {
+  border-radius: 50%;
+  margin: 1rem auto;
+  border: 2px solid var(--ink);
+}
+.links-page ul {
+  list-style: none;
+  padding: 0;
+  max-width: 26rem;
+  margin: 1.5rem auto;
+}
+.links-page li + li {
+  margin-top: 0.75rem;
+}
+.links-page a {
+  display: block;
+  background: var(--box);
+  border: 2px solid var(--ink);
+  padding: 0.75rem 1rem;
+  font-weight: 700;
+}
+.links-page a:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

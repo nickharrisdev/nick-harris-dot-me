@@ -1,0 +1,22 @@
+# Rebuilds the site every night so "upcoming" shows move to "past" on time.
+# Setup: in Netlify, Site configuration → Build & deploy → Build hooks → Add build hook.
+# Copy the URL into this repo's GitHub secrets as NETLIFY_BUILD_HOOK.
+name: Nightly rebuild
+
+on:
+  schedule:
+    - cron: "15 10 * * *" # 10:15 UTC, about 4–5am in Chicago
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Netlify build
+        env:
+          HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then echo "NETLIFY_BUILD_HOOK is not set; skipping."; exit 0; fi
+          curl --fail --silent --show-error -X POST -d '{}' "$HOOK"
