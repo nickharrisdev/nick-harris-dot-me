@@ -304,6 +304,8 @@
 
 - date: 2019-06-11
   band: Young Man in a Hurry
+  venue: "Schuba's"
+  city: Chicago, IL
 
 - date: 2019-05-11
   band: Mooner
@@ -320,6 +322,8 @@
 
 - date: 2018-12-14
   band: Luke Henry
+  venue: Beat Kitchen
+  city: Chicago, IL
 
 - date: 2018-11-16
   band: Young Man in a Hurry
@@ -391,6 +395,8 @@
 
 - date: 2017-10-18
   band: Ricky Mirage
+  venue: East Room
+  city: Chicago, IL
 
 - date: 2017-09-19
   band: Young Man in a Hurry
@@ -450,6 +456,7 @@
 
 - date: 2017-05-05
   band: Ricky Mirage
+  venue: The Mutiny
   city: Chicago, IL
 
 - date: 2017-04-11
@@ -478,6 +485,11 @@
 - date: 2017-02-04
   band: Ricky Mirage
   venue: Burlington Bar
+  city: Chicago, IL
+
+- date: 2017-01-06
+  band: VILAS
+  venue: Bottom Lounge
   city: Chicago, IL
 
 - date: 2016-12-31
@@ -667,6 +679,11 @@
   venue: Club Soda
   city: Chicago, IL
 
+- date: 2015-08-07
+  band: Peasantry
+  venue: The Store
+  city: Chicago, IL
+
 - date: 2015-07-16
   band: Sons of the West
   venue: Burlington Bar
@@ -726,6 +743,11 @@
   venue: The Store
   city: Chicago, IL
 
+- date: 2014-10-31
+  band: The Alexis Gabriel Band
+  venue: The Store
+  city: Chicago, IL
+
 - date: 2014-10-16
   band: The Kuhls
 
@@ -737,6 +759,11 @@
 - date: 2014-10-11
   band: Peasantry
   venue: Abbey Pub
+  city: Chicago, IL
+
+- date: 2014-09-12
+  band: The Alexis Gabriel Band
+  venue: Underground Wonder Bar
   city: Chicago, IL
 
 - date: 2014-08-21
@@ -777,6 +804,11 @@
   venue: Windy City Inn
   city: Chicago, IL
 
+- date: 2014-01-31
+  band: The Alexis Gabriel Band
+  venue: Underground Wonder Bar
+  city: Chicago, IL
+
 - date: 2014-01-17
   band: Peasantry
   venue: "Lilly's"
@@ -784,6 +816,11 @@
 
 - date: 2013-12-08
   band: Luke Henry
+
+- date: 2013-11-09
+  band: The Alexis Gabriel Band
+  venue: Underground Wonder Bar
+  city: Chicago, IL
 
 - date: 2013-11-02
   band: The Kuhls
@@ -800,9 +837,24 @@
   venue: Empty Bottle
   city: Chicago, IL
 
+- date: 2013-07-12
+  band: The Alexis Gabriel Band
+  venue: Underground Wonder Bar
+  city: Chicago, IL
+
 - date: 2013-07-11
   band: Sons of the West
   venue: "Mother's"
+  city: Chicago, IL
+
+- date: 2013-06-20
+  band: The Mason Burrow Sound
+  venue: a house show
+  city: Chicago, IL
+
+- date: 2013-06-14
+  band: The Alexis Gabriel Band
+  venue: Underground Wonder Bar
   city: Chicago, IL
 
 - date: 2013-06-05
@@ -813,6 +865,11 @@
 - date: 2013-05-10
   band: The Kuhls
   venue: Ultra Lounge
+  city: Chicago, IL
+
+- date: 2013-05-05
+  band: The Mason Burrow Sound
+  venue: Redline Tap
   city: Chicago, IL
 
 - date: 2013-05-03
@@ -846,6 +903,11 @@
   venue: "Schuba's"
   city: Chicago, IL
 
+- date: 2012-12-03
+  band: The Mason Burrow Sound
+  venue: Burlington Bar
+  city: Chicago, IL
+
 - date: 2012-12-01
   band: Sons of the West
 
@@ -855,13 +917,31 @@
 - date: 2012-11-08
   band: Sons of the West
 
+- date: 2012-10-20
+  band: The Alexis Gabriel Band
+  venue: Underground Wonder Bar
+  city: Chicago, IL
+
 - date: 2012-10-17
   band: Sons of the West
   venue: Beat Kitchen
   city: Chicago, IL
 
+- date: 2012-10-10
+  band: The Mason Burrow Sound
+  venue: The Horseshoe
+  city: Chicago, IL
+
+- date: 2012-09-29
+  band: The Alexis Gabriel Band
+  venue: Underground Wonder Bar
+  city: Chicago, IL
+
 - date: 2012-09-27
   band: Sons of the West
+
+- date: 2012-09-27
+  band: The Mason Burrow Sound
 
 - date: 2012-05-29
   band: Sons of the West
@@ -874,8 +954,18 @@
 - date: 2012-03-29
   band: Sons of the West
 
+- date: 2012-03-22
+  band: The Alexis Gabriel Band
+  venue: Underground Wonder Bar
+  city: Chicago, IL
+
 - date: 2012-03-16
   band: Sons of the West
+
+- date: 2012-02-18
+  band: The Mason Burrow Sound
+  venue: a house show
+  city: Chicago, IL
 
 - date: 2012-02-12
   band: Sons of the West
@@ -885,6 +975,11 @@
 - date: 2012-01-20
   band: Sons of the West
   venue: Metropolis
+  city: Chicago, IL
+
+- date: 2012-01-20
+  band: The Mason Burrow Sound
+  venue: Metropolis Coffee
   city: Chicago, IL
 
 - date: 2012-01-14
