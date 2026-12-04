@@ -1,0 +1,72 @@
+---
+import Music from "../../layouts/Music.astro";
+import ShowList from "../../components/ShowList.astro";
+import { getPosts, getReleases, getShows } from "../../lib/music";
+import { formatPostDate, isoDay } from "../../lib/dates";
+
+const { upcoming } = await getShows();
+const posts = await getPosts();
+const latest = (await getReleases()).find((r) => r.data.role === "main");
+---
+
+<Music>
+  <h1 class="visually-hidden">Nick Harris</h1>
+
+  <!-- TODO(nick): rewrite this in your own words. -->
+  <p>
+    Songs, shows and records from Nick Harris in Chicago. I write and sing my own songs, and I
+    play in Mooner, Young Man in a Hurry, and Lee Ketch.
+  </p>
+
+  <section class="box" aria-labelledby="upcoming-heading">
+    <h2 id="upcoming-heading">Upcoming shows</h2>
+    {
+      upcoming.length ? (
+        <ShowList shows={upcoming} />
+      ) : (
+        <p>Nothing on the calendar right now.</p>
+      )
+    }
+    <p><a href="/music/shows">All shows, past and upcoming</a></p>
+  </section>
+
+  {
+    latest && (
+      <section aria-labelledby="latest-heading">
+        <h2 id="latest-heading">Latest record</h2>
+        <p>
+          <cite>{latest.data.title}</cite> ({latest.data.year})
+          {latest.data.links?.bandcamp && (
+            <>
+              {" "}
+              · <a href={latest.data.links.bandcamp}>listen on Bandcamp</a>
+            </>
+          )}
+        </p>
+      </section>
+    )
+  }
+
+  {
+    posts.length > 0 && (
+      <section aria-labelledby="posts-heading">
+        <h2 id="posts-heading">Posts</h2>
+        <ul class="feed">
+          {posts.map((post) => (
+            <li>
+              <span class="label">{post.data.type}</span>{" "}
+              <time class="muted" datetime={isoDay(post.data.date)}>
+                {formatPostDate(post.data.date)}
+              </time>
+              {post.data.draft && <strong> (draft)</strong>}
+              <h3>
+                <a href={`/music/posts/${post.id}`}>{post.data.title}</a>
+              </h3>
+              {post.data.summary && <p>{post.data.summary}</p>}
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+</Music>

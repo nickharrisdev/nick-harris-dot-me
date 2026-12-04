@@ -1,0 +1,283 @@
+# Shows, newest first. Add a new show at the top.
+#   date:  YYYY-MM-DD (required)
+#   band:  who's playing (required)
+#   venue, city (required)
+#   link:  optional, tickets or venue page
+#   post:  optional, the file name of a post in src/content/posts (without .md)
+#
+# Upcoming vs. past is worked out when the site builds; a nightly rebuild keeps it current.
+
+- date: 2026-12-17
+  band: Nick Harris
+  venue: Gman Tavern
+  city: Chicago, IL
+  link: https://www.etix.com/ticket/p/46897526/
+
+- date: 2026-08-29
+  band: Lee Ketch
+  venue: ALL WAYS Art Gallery
+  city: Fox River Grove, IL
+  link: https://www.allwaysartgallery.com/
+
+- date: 2026-03-07
+  band: Mooner
+  venue: Bim Bom Studios
+  city: Chicago, IL
+  link: https://www.bimbomstudios.com/calendar/mooner-sick-day-bad-posture-club-sam-gelband
+
+- date: 2025-12-15
+  band: Mooner
+  venue: Burlington Bar
+  city: Chicago, IL
+  link: https://www.theburlingtonbar.com/
+
+- date: 2025-12-07
+  band: Young Man in a Hurry
+  venue: Rattleback Records
+  city: Chicago, IL
+  link: https://rattlebackrecords.com/events/
+
+- date: 2025-10-23
+  band: Young Man in a Hurry
+  venue: Judson and Moore Distillery
+  city: Chicago, IL
+  link: https://dice.fm/venue/judson--moore-distillery-odrg
+
+- date: 2025-10-14
+  band: Steve Slagg
+  venue: The Hideout
+  city: Chicago, IL
+  link: https://hideoutchicago.com/event/steve-slagg-marian-runk-contorno/hideout-chicago/chicago/
+
+- date: 2025-09-27
+  band: Lee Ketch
+  venue: The Lowdown
+  city: Chicago, IL
+  link: https://chicago.askapunk.net/
+
+- date: 2025-09-27
+  band: Lee Ketch
+  venue: The Green Mill - Paper Machete
+  city: Chicago, IL
+  link: https://greenmilljazz.com/calendar/
+
+- date: 2025-09-24
+  band: Lee Ketch
+  venue: The Hideout
+  city: Chicago, IL
+  link: https://hideoutchicago.com/event/do-the-needful-with-lee-ketch/hideout-chicago/chicago/
+
+- date: 2025-08-26
+  band: Steve Slagg
+  venue: Cafe Mustache
+  city: Chicago, IL
+  link: http://www.cafemustache.com/
+
+- date: 2025-08-16
+  band: Anniversary Party Band
+  venue: Le Loft
+  city: Chicago, IL
+
+- date: 2025-08-03
+  band: Lee Ketch
+  venue: Rattleback Records
+  city: Chicago, IL
+  link: https://rattlebackrecords.com/events/
+
+- date: 2025-05-15
+  band: Mooner
+  venue: Constellation
+  city: Chicago, IL
+  link: https://wl.seetickets.us/event/dpcd-and-mooner/642974?afflky=ConstellationChicago
+
+- date: 2025-05-09
+  band: Lee Ketch
+  venue: Linneman's Riverwest Inn
+  city: Milwaukee, WI
+  link: https://linnemans.com/event/caley-conway-w-lee-ketch-matthu-may-9-2025/
+
+- date: 2025-05-08
+  band: Lee Ketch
+  venue: Color Club
+  city: Chicago, IL
+  link: https://dice.fm/event/v3my26-caley-conway-lee-ketch-ben-mcfadden-8th-may-color-club-chicago-tickets?pid=d285d692&_branch_match_id=1283916922601128083&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1fc1TzU3N0s1tExLSbQvyEyxTTGyME0xszRSqytKTUstKsrMS49PKsovL04tsnXOKMrPTQUA5YUdIEgAAAA%3D
+
+- date: 2025-05-01
+  band: Steve Slagg
+  venue: Montrose Saloon
+  city: Chicago, IL
+  link: https://montrosesaloon.com/event/international-pop-overthrow-day-seven/
+
+- date: 2025-03-21
+  band: Lee Ketch
+  venue: Hungry Brain
+  city: Chicago, IL
+  link: https://hungrybrainchicago.com/seetickets-event/lee-ketch-and-ryan-donlin/
+
+- date: 2025-01-09
+  band: Lee Ketch
+  venue: Constellation
+  city: Chicago, IL
+  link: https://www.seetickets.us/event/daniel-knox-with-lee-ketch/625413
+
+- date: 2025-01-05
+  band: Contorno
+  venue: Tone Deaf Records
+  city: Chicago, IL
+  link: https://tonedeafrecs.com/
+
+- date: 2024-11-16
+  band: Steve Slagg
+  venue: California Clipper
+  city: Chicago, IL
+  link: https://californiaclipper.com/
+
+- date: 2024-09-26
+  band: Lee Ketch
+  venue: The Hideout
+  city: Chicago, IL
+  link: https://hideoutchicago.com/events/?rhp_paged=1&rhp_event_display=list&view=list&rhp_bar_rhp_gen=0&rhp_bar_rhp_venue=0&rhp_bar_rhp_month=09
+
+- date: 2024-09-21
+  band: Steve Slagg
+  venue: Voice (R)evolution
+  city: Chicago, IL
+  link: https://www.voicerevolution.com/services
+
+- date: 2024-07-18
+  band: Mooner
+  venue: Color Club - PRF BBQ
+  city: Chicago, IL
+  link: https://prfbbq.com/
+
+- date: 2024-07-07
+  band: Steve Slagg
+  venue: Pylon in the Chicago River Near Belmont bridge
+  city: Chicago, IL
+  link: https://blockclubchicago.org/2023/11/09/chicagos-hottest-music-venue-is-a-concrete-pillar-in-the-chicago-river/
+
+- date: 2024-06-01
+  band: Lee Ketch
+  venue: Fallen Log
+  city: Chicago, IL
+  link: https://kitchen17.com/events/
+
+- date: 2024-04-26
+  band: Mooner
+  venue: Sleeping Village
+  city: Chicago, IL
+  link: https://sleeping-village.com/events/
+
+- date: 2024-01-06
+  band: Young Man in a Hurry
+  venue: Schuba's
+  city: Chicago, IL
+  link: https://lh-st.com/shows/01-06-2024-the-vulgar-boatmen/
+
+- date: 2023-12-02
+  band: Young Man in a Hurry
+  venue: Mojo's Vinyl Bar
+  city: Highwood, IL
+  link: https://www.facebook.com/events/1570534920421911/
+
+- date: 2023-11-11
+  band: Steve Slagg
+  venue: Saint Barnabas Episcopal Church
+  city: Glen Ellyn, IL
+  link: https://barnabasencourager.org/upstairs-downstairs-benefit-concerts
+
+- date: 2023-10-14
+  band: Young Man in a Hurry
+  venue: Constellation
+  city: Chicago, IL
+  link: https://constellation-chicago.com/seetickets-event/ymiah-with-jason-stein/
+
+- date: 2023-07-28
+  band: Steve Slagg
+  venue: Voice (R)evolution
+  city: Chicago, IL
+  link: https://www.voicerevolution.com/services
+
+- date: 2023-06-15
+  band: Mooner
+  venue: Golden Dagger
+  city: Chicago, IL
+  link: https://bit.ly/3qrLDdM
+
+- date: 2023-02-23
+  band: Steve Slagg
+  venue: Burlington
+  city: Chicago, IL
+  link: http://www.theburlingtonbar.com/
+
+- date: 2022-11-11
+  band: Young Man in a Hurry
+  venue: Burlington
+  city: Chicago, IL
+  link: http://www.theburlingtonbar.com/
+
+- date: 2022-09-10
+  band: Mooner
+  venue: Lakeview Festival of the Arts
+  city: Chicago, IL
+  link: https://lakevieweastfestivalofthearts.com/
+
+- date: 2022-08-27
+  band: Mooner
+  venue: Bucktown Arts Fest
+  city: Chicago, IL
+  link: https://www.bucktownartsfest.com/
+
+- date: 2022-08-21
+  band: Mooner
+  venue: Porchfest
+  city: Chicago, IL
+  link: https://www.lakeviewroscoevillage.org/community-events/porchfest-lakeview-1-h7gbg
+
+- date: 2022-06-25
+  band: Mooner
+  venue: A friend's wedding
+  city: Chicago, IL
+  link: https://en.wikipedia.org/wiki/Wedding
+
+- date: 2022-06-24
+  band: Young Man in a Hurry
+  venue: The Hideout
+  city: Chicago, IL
+  link: https://hideoutchicago.com/event/young-man-in-a-hurry-%c2%b7-neptunes-core/
+
+- date: 2022-04-07
+  band: Young Man in a Hurry
+  venue: Elmhurst Hall
+  city: Elmhurst, IL
+  link: https://elmhursthall.com/event/young-man-in-a-hurry/
+
+- date: 2022-03-22
+  band: Young Man in a Hurry
+  venue: Golden Dagger
+  city: Chicago, IL
+  link: https://do312.com/events/2022/3/22/young-man-in-a-hurry-em-spel-tickets
+
+- date: 2022-03-11
+  band: Lee Ketch
+  venue: Golden Dagger
+  city: Chicago, IL
+  link: https://goldendagger.com/event-detail/11802305/lee-ketch-album-release-show/
+
+- date: 2022-02-14
+  band: Young Man in a Hurry
+  venue: Bowery Electric
+  city: New York City, NY
+  link: https://dice.fm/event/oxrvr-young-man-in-a-hurry-album-release-ft-mary-hood-olivia-reid-mannequin-heist-14th-feb-the-bowery-electric-new-york-tickets?lng=en-US
+
+- date: 2022-02-11
+  band: Young Man in a Hurry
+  venue: Bur Oak
+  city: Madison, WI
+  link: https://theburoakmadison.com/shows/young-man-in-a-hurry
+
+- date: 2022-02-10
+  band: Young Man in a Hurry
+  venue: Schuba's
+  city: Chicago, IL
+  link: https://lh-st.com/shows/02-10-2022-young-man-in-a-hurry/

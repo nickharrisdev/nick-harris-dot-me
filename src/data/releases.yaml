@@ -1,0 +1,323 @@
+# Discography, newest first.
+#   title, artist, year, image (path under /public) are required
+#   date:  optional, YYYY-MM-DD
+#   role:  main (my own project) or appearance (I played on it)
+#   links: any of bandcamp, spotify, appleMusic, youtube, download
+
+- title: Faster Years
+  artist: Nick Harris
+  year: 2026
+  image: /discog-images/faster-years.jpg
+  role: main
+  links:
+    bandcamp: https://yourfriendnick.bandcamp.com/album/faster-years
+
+- title: PAPA DOUBLE ALBUM
+  artist: Young Man in a Hurry
+  year: 2025
+  image: /discog-images/papa-double-album.jpg
+  role: appearance
+  links:
+    bandcamp: https://youngmaninahurry.bandcamp.com/album/papa-double-album
+
+- title: La Sagrada Familia b/w I Can't Love You
+  artist: Lee Ketch
+  year: 2025
+  image: /discog-images/la-sagrada.jpg
+  role: appearance
+  links:
+    bandcamp: https://leeketch.bandcamp.com/album/la-sagrada-familia-b-w-i-cant-love-you
+
+- title: PAY ATTENTION PAY ATTENTION
+  artist: Young Man in a Hurry
+  year: 2025
+  image: /discog-images/pay-attention.jpg
+  role: appearance
+  links:
+    bandcamp: https://youngmaninahurry.bandcamp.com/album/pay-attention-pay-attention
+
+- title: 🕴 🚬
+  artist: Young Man in a Hurry
+  year: 2024
+  image: /discog-images/man-levitating-emoji-with-cigarett-ymiah.jpg
+  role: appearance
+  links:
+    bandcamp: https://youngmaninahurry.bandcamp.com/album/man-in-suit-levitating-with-cigarette-emoji
+
+- title: I Don't Want To Get Adjusted To This World
+  artist: Steve Slagg
+  year: 2024
+  image: /discog-images/dont-want-to-get-adjusted.jpg
+  role: appearance
+  links:
+    bandcamp: https://steveslagg.bandcamp.com/album/i-dont-want-to-get-adjusted-to-this-world
+
+- title: Actor Brought a Vice
+  artist: Young Man in a Hurry
+  year: 2023
+  image: /discog-images/actor-brought-a-vice.jpg
+  role: appearance
+  links:
+    bandcamp: https://youngmaninahurry.bandcamp.com/album/actor-brought-a-vice
+
+- title: Other People
+  artist: Young Man in a Hurry
+  year: 2022
+  image: /discog-images/other-people.jpg
+  role: appearance
+  links:
+    bandcamp: https://youngmaninahurry.bandcamp.com/album/other-people
+
+- title: Degeneration b​/​w Doomsday Clock
+  artist: Ricky Mirage
+  year: 2022
+  image: /discog-images/doomsday-clock.jpg
+  role: main
+  links:
+    bandcamp: https://rickymirage.bandcamp.com/album/degeneration-b-w-doomsday-clock
+
+- title: Neé Robert EP
+  artist: Young Man in a Hurry
+  year: 2021
+  image: /discog-images/nee-robert-ep.jpg
+  role: appearance
+
+- title: God Bless Meyer Horn EP
+  artist: Young Man in a Hurry
+  year: 2021
+  image: /discog-images/god-bless-meyer-horn.jpg
+  role: appearance
+  links:
+    bandcamp: https://youngmaninahurry.bandcamp.com/album/god-bless-meyer-horn-ep
+
+- title: Jarvis
+  artist: Young Man in a Hurry
+  year: 2020
+  image: /discog-images/jarvis.jpg
+  role: appearance
+  links:
+    bandcamp: https://youngmaninahurry.bandcamp.com/album/jarvis-lp
+
+- title: The Alternate Universe of Love
+  artist: Mooner
+  year: 2020
+  image: /discog-images/the-alternate-universe-of-love.jpg
+  role: appearance
+  links:
+    bandcamp: https://mooner.bandcamp.com/album/the-alternate-universe-of-love
+
+- title: Family Tree
+  artist: Harlot's Progress Presents
+  year: 2020
+  image: /discog-images/family-tree.jpg
+  role: appearance
+
+- title: Heavenly Spring
+  artist: Young Man in a Hurry
+  year: 2020
+  image: /discog-images/heavenly-spring.jpg
+  role: appearance
+  links:
+    bandcamp: https://youngmaninahurry.bandcamp.com/album/heavenly-spring-ep
+
+- title: Laughing in My Sleep
+  artist: Rod Sherwood
+  year: 2019
+  image: /discog-images/laughing-in-my-sleep.jpg
+  role: appearance
+  links:
+    bandcamp: https://rodsherwood.bandcamp.com/album/laughing-in-my-sleep
+
+- title: hope and hindsight
+  artist: Ricky Mirage
+  year: 2018
+  image: /discog-images/hope-and-hindsight.jpg
+  role: main
+  links:
+    bandcamp: https://rickymirage.bandcamp.com/album/hope-and-hindsight
+
+- title: The Obleeks Live at VCR Chicago
+  artist: The Obleeks
+  year: 2018
+  image: /discog-images/live-at-the-vcr.jpg
+  role: appearance
+
+- title: Satisfaction-promise
+  artist: Mooner
+  year: 2018
+  image: /discog-images/satisfaction-promise.jpg
+  role: appearance
+  links:
+    bandcamp: https://mooner.bandcamp.com/album/satisfaction-promise
+
+- title: I can't believe it's Christmas
+  artist: Ricky Mirage
+  year: 2017
+  image: /discog-images/christmas.jpg
+  role: main
+  links:
+    bandcamp: https://rickymirage.bandcamp.com/album/i-cant-believe-its-christmas
+
+- title: fistful of metal b​/​w shadow of doubt
+  artist: Ricky Mirage
+  year: 2017
+  image: /discog-images/fistful.jpg
+  role: main
+  links:
+    bandcamp: https://rickymirage.bandcamp.com/album/fistful-of-metal-b-w-shadow-of-doubt
+
+- title: The Obleeks
+  artist: The Obleeks
+  year: 2017
+  image: /discog-images/the-obleeks-album.jpg
+  role: appearance
+  links:
+    bandcamp: https://theobleeks.bandcamp.com/album/the-obleeks
+
+- title: Potential
+  artist: Peasantry
+  year: 2017
+  image: /discog-images/potential.jpg
+  role: appearance
+  links:
+    bandcamp: https://peasantry.bandcamp.com/album/potential
+
+- title: "& Hunnybear Vol. I"
+  artist: Luke Henry
+  year: 2017
+  image: /discog-images/and-hunnybear.jpg
+  role: appearance
+  links:
+    bandcamp: https://lukehenrytunes.bandcamp.com/album/hunnybear-vol-i
+
+- title: manic romantic
+  artist: Ricky Mirage
+  year: 2016
+  image: /discog-images/manic-romantic.jpg
+  role: main
+  links:
+    bandcamp: https://rickymirage.bandcamp.com/album/manic-romantic
+
+- title: with love
+  artist: Ricky Mirage
+  year: 2016
+  image: /discog-images/with-love.jpg
+  role: main
+  links:
+    bandcamp: https://rickymirage.bandcamp.com/album/with-love
+
+- title: Hiatus EP
+  artist: The Kuhls
+  year: 2016
+  image: /discog-images/hiatus-ep.jpg
+  role: appearance
+
+- title: Cleaning Out My Head // Movies
+  artist: Luke Henry
+  year: 2016
+  image: /discog-images/cleaning-out-my-head.jpg
+  role: appearance
+  links:
+    bandcamp: https://lukehenrytunes.bandcamp.com/album/cleaning-out-my-head-movies
+
+- title: Fire and Ice EP
+  artist: VILΛS
+  year: 2016
+  image: /discog-images/fire-and-ice-ep.jpg
+  role: appearance
+
+- title: pop goes the sun
+  artist: Ricky Mirage
+  year: 2015
+  image: /discog-images/pop-goes-the-sun.jpg
+  role: main
+  links:
+    bandcamp: https://rickymirage.bandcamp.com/album/pop-goes-the-sun
+
+- title: American Dreams
+  artist: Luke Henry & Rabbitfoot
+  year: 2015
+  image: /discog-images/american-dreams.jpg
+  role: appearance
+  links:
+    bandcamp: https://lukehenrytunes.bandcamp.com/album/american-dreams
+
+- title: Peasanté
+  artist: Peasantry
+  year: 2015
+  image: /discog-images/pesante.jpg
+  role: appearance
+  links:
+    bandcamp: https://peasantry.bandcamp.com/album/pesant
+
+- title: In Love / With Love
+  artist: Sons of the West
+  year: 2015
+  image: /discog-images/in-love-with-love.jpg
+  role: appearance
+  links:
+    bandcamp: https://sonsofthewest.bandcamp.com/album/in-love-with-love
+
+- title: One in a Million
+  artist: The Obleeks
+  year: 2015
+  image: /discog-images/one-in-a-million.jpg
+  role: appearance
+  links:
+    bandcamp: https://theobleeks.bandcamp.com/album/one-in-a-million
+
+- title: holiday bonus
+  artist: Ricky Mirage
+  year: 2014
+  image: /discog-images/holiday-bonus.jpg
+  role: main
+  links:
+    bandcamp: https://rickymirage.bandcamp.com/album/holiday-bonus-single
+
+- title: night terrors
+  artist: Ricky Mirage
+  year: 2014
+  image: /discog-images/night-terrors.jpg
+  role: main
+  links:
+    bandcamp: https://rickymirage.bandcamp.com/album/night-terrors
+
+- title: do it yourself help book
+  artist: Ricky Mirage
+  year: 2014
+  image: /discog-images/do-it-yourself-helpbook.jpg
+  role: main
+  links:
+    bandcamp: https://rickymirage.bandcamp.com/album/do-it-yourself-help-book
+
+- title: goodnight, morning
+  artist: Ricky Mirage
+  year: 2014
+  image: /discog-images/goodnight-morning.jpg
+  role: main
+  links:
+    bandcamp: https://rickymirage.bandcamp.com/album/goodnight-morning
+
+- title: Palace
+  artist: Peasantry
+  year: 2014
+  image: /discog-images/palace.jpg
+  role: appearance
+  links:
+    bandcamp: https://peasantry.bandcamp.com/album/palace
+
+- title: " I Will Never Be Your Friend (A Shot in the Back)"
+  artist: Sons of the West
+  year: 2012
+  image: /discog-images/never-be-your-friend.jpg
+  role: appearance
+  links:
+    bandcamp: https://sonsofthewest.bandcamp.com/album/i-will-never-be-your-friend-a-shot-in-the-back
+
+- title: Sons of the West
+  artist: Sons of the West
+  year: 2010
+  image: /discog-images/sonsofthewest-1.jpg
+  role: appearance
+  links:
+    bandcamp: https://sonsofthewest.bandcamp.com/album/sons-of-the-west

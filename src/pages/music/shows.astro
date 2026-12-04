@@ -1,0 +1,38 @@
+---
+import Music from "../../layouts/Music.astro";
+import ShowList from "../../components/ShowList.astro";
+import { getShows } from "../../lib/music";
+
+const { upcoming, past } = await getShows();
+
+// Group past shows by year, newest year first.
+const byYear = Map.groupBy(past, (s) => s.data.date.slice(0, 4));
+
+// Calendar apps subscribe to this file and re-check it on their own schedule.
+const ics = new URL("/music/shows.ics", Astro.site);
+const webcal = `webcal://${ics.host}${ics.pathname}`;
+const google = `https://calendar.google.com/calendar/render?cid=${encodeURIComponent(webcal)}`;
+---
+
+<Music title="Shows" description="Upcoming and past shows by Nick Harris and his bands.">
+  <h1>Shows</h1>
+
+  <section class="box" aria-labelledby="upcoming-heading">
+    <h2 id="upcoming-heading">Upcoming</h2>
+    {upcoming.length ? <ShowList shows={upcoming} /> : <p>Nothing on the calendar right now.</p>}
+    <p id="subscribe" class="muted">
+      Get new shows in your calendar automatically: subscribe with
+      <a href={google}>Google Calendar</a> or <a href={webcal}>Apple Calendar / Outlook</a>.
+    </p>
+  </section>
+
+  <h2>Past shows</h2>
+  {
+    [...byYear].map(([year, shows]) => (
+      <section aria-labelledby={`y${year}`}>
+        <h3 id={`y${year}`}>{year}</h3>
+        <ShowList shows={shows} />
+      </section>
+    ))
+  }
+</Music>

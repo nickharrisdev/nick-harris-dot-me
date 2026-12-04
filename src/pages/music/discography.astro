@@ -1,0 +1,47 @@
+---
+import Music from "../../layouts/Music.astro";
+import { getReleases } from "../../lib/music";
+
+const releases = await getReleases();
+const groups = [
+  { id: "mine", heading: "Records", items: releases.filter((r) => r.data.role === "main") },
+  { id: "played-on", heading: "Played on", items: releases.filter((r) => r.data.role === "appearance") },
+];
+const linkLabels = {
+  bandcamp: "Bandcamp",
+  spotify: "Spotify",
+  appleMusic: "Apple Music",
+  youtube: "YouTube",
+  download: "Free download",
+} as const;
+---
+
+<Music title="Discography" description="Records by Nick Harris and records he played on.">
+  <h1>Discography</h1>
+  {
+    groups.map(({ id, heading, items }) => (
+      <section aria-labelledby={id}>
+        <h2 id={id}>{heading}</h2>
+        <ul class="releases">
+          {items.map(({ data }) => (
+            <li>
+              <img src={data.image} alt="" width="300" height="300" loading="lazy" decoding="async" />
+              <h3>{data.title}</h3>
+              <p>{data.artist}</p>
+              <p class="muted">{data.year}</p>
+              {data.links &&
+                Object.entries(data.links).map(([key, href]) => (
+                  <p>
+                    <a href={href}>
+                      {linkLabels[key as keyof typeof linkLabels]}
+                      <span class="visually-hidden">: {data.title}</span>
+                    </a>
+                  </p>
+                ))}
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))
+  }
+</Music>

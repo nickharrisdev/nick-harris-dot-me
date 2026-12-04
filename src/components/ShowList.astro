@@ -1,0 +1,29 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { formatShowDate } from "../lib/dates";
+
+interface Props {
+  shows: CollectionEntry<"shows">[];
+}
+const { shows } = Astro.props;
+---
+
+<ul class="shows">
+  {
+    shows.map(({ data }) => (
+      <li>
+        <span class="when">
+          <time datetime={data.date}>{formatShowDate(data.date)}</time>
+        </span>
+        <br />
+        {data.band} at {data.link ? <a href={data.link}>{data.venue}</a> : data.venue}, {data.city}
+        {data.post && (
+          <>
+            {" "}
+            · <a href={`/music/posts/${data.post}`}>show notes</a>
+          </>
+        )}
+      </li>
+    ))
+  }
+</ul>

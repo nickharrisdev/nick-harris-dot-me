@@ -1,0 +1,35 @@
+---
+import { render } from "astro:content";
+import Music from "../../../layouts/Music.astro";
+import { getPosts } from "../../../lib/music";
+import { formatPostDate, isoDay } from "../../../lib/dates";
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post) => ({ params: { id: post.id }, props: { post } }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+const { title, date, type, summary, images } = post.data;
+---
+
+<Music title={title} description={summary}>
+  <article class="post">
+    <p>
+      <span class="label">{type}</span>{" "}
+      <time class="muted" datetime={isoDay(date)}>{formatPostDate(date)}</time>
+    </p>
+    <h1>{title}</h1>
+    <Content />
+    {
+      images?.map((img) => (
+        <figure>
+          <img src={img.src} alt={img.alt} loading="lazy" decoding="async" />
+          {img.caption && <figcaption>{img.caption}</figcaption>}
+        </figure>
+      ))
+    }
+  </article>
+  <p><a href="/music">Back to all posts</a></p>
+</Music>

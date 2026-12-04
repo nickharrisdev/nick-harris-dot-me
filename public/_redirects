@@ -1,0 +1,11 @@
+# Netlify redirects. Old URLs from the Next.js site point at their new homes.
+# The "!" forces the redirect even where a file exists at that path.
+
+/                   /music               301!
+/shows              /music/shows         301
+/shows/*            /music/shows         301
+/discography        /music/discography   301
+/weekly-jams        /music               301
+/jams/*             /music               301
+/colophon           /music               301
+/portfolio-resume.pdf  /software           301
