@@ -1,0 +1,16 @@
+---
+// "Mooner at Beat Kitchen, Chicago, IL". Venue and city are optional for old shows
+// where only the date is known.
+interface Props {
+  band: string;
+  venue?: string;
+  city?: string;
+  link?: string;
+}
+const { band, venue, city, link } = Astro.props;
+---
+
+{band}
+{venue && <> at {link ? <a href={link}>{venue}</a> : venue}</>}
+{!venue && link && <> (<a href={link}>details</a>)</>}
+{city && <>{venue ? "," : " in"} {city}</>}

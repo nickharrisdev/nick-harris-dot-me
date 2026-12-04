@@ -1,6 +1,7 @@
 ---
 import type { CollectionEntry } from "astro:content";
 import { formatShowDate } from "../lib/dates";
+import ShowLine from "./ShowLine.astro";
 
 interface Props {
   shows: CollectionEntry<"shows">[];
@@ -16,7 +17,7 @@ const { shows } = Astro.props;
           <time datetime={data.date}>{formatShowDate(data.date)}</time>
         </span>
         <br />
-        {data.band} at {data.link ? <a href={data.link}>{data.venue}</a> : data.venue}, {data.city}
+        <ShowLine {...data} />
         {data.post && (
           <>
             {" "}

@@ -21,14 +21,14 @@ const shows = defineCollection({
     parser: (text) =>
       (parse(text) as Record<string, string>[]).map((s) => ({
         ...s,
-        id: slugify(String(s.date), s.venue),
+        id: slugify(String(s.date), s.band, s.venue ?? ""),
       })),
   }),
   schema: z.object({
     date: isoDate,
     band: z.string(),
-    venue: z.string(),
-    city: z.string(),
+    venue: z.string().optional(),
+    city: z.string().optional(),
     link: z.url().optional(),
     post: z.string().optional(),
   }),

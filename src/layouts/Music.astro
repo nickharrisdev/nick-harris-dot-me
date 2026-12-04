@@ -11,6 +11,8 @@ interface Props {
   bare?: boolean;
   /** Hex background for this page (a post's `background`). Text color follows it. */
   background?: string;
+  /** Keep this page out of search engines (hidden or experimental pages). */
+  noindex?: boolean;
 }
 
 const {
@@ -18,6 +20,7 @@ const {
   description = "Nick Harris: musician and songwriter based in Chicago.",
   bare = false,
   background,
+  noindex = false,
 } = Astro.props;
 const fullTitle = title ? `${title} | Nick Harris` : "Nick Harris";
 const path = Astro.url.pathname.replace(/\/$/, "");
@@ -38,6 +41,7 @@ const hasPosts = (await getPosts()).length > 0;
     {background && <meta name="theme-color" content={background} />}
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
     <link rel="canonical" href={canonical} />
     <link rel="icon" href="/favicon-music.svg" type="image/svg+xml" />
     {hasPosts && <link rel="alternate" type="application/rss+xml" title="Nick Harris: posts" href="/music/rss.xml" />}
@@ -80,7 +84,6 @@ const hasPosts = (await getPosts()).length > 0;
             <li><a href="https://yourfriendnick.bandcamp.com">Bandcamp</a></li>
             <li><a href="https://www.instagram.com/ultimatestud/">Instagram</a></li>
             {hasPosts && <li><a href="/music/rss.xml">RSS feed</a></li>}
-            <li><a href="/music/shows#subscribe">Shows calendar</a></li>
             <li><a href="/links">Links</a></li>
             <li><a href="/music/contact">Contact</a></li>
           </ul>

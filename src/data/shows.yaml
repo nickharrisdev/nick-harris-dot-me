@@ -1,7 +1,8 @@
 # Shows, newest first. Add a new show at the top.
 #   date:  YYYY-MM-DD (required)
 #   band:  who's playing (required)
-#   venue, city (required)
+#   venue: optional, but a show without one stays hidden until it's found
+#   city:  optional
 #   link:  optional, tickets or venue page
 #   post:  optional, the file name of a post in src/content/posts (without .md)
 #
@@ -281,3 +282,629 @@
   venue: Schuba's
   city: Chicago, IL
   link: https://lh-st.com/shows/02-10-2022-young-man-in-a-hurry/
+
+- date: 2021-09-23
+  band: Young Man in a Hurry
+  venue: Schuba's
+  city: Chicago, IL
+  link: https://lh-st.com/shows/09-23-2021-young-man-in-a-hurry/
+
+- date: 2019-09-26
+  band: Luke Henry
+
+- date: 2019-09-05
+  band: Mooner
+  venue: Montrose Saloon
+  city: Chicago, IL
+
+- date: 2019-07-14
+  band: Young Man in a Hurry
+  venue: Empty Bottle
+  city: Chicago, IL
+
+- date: 2019-06-11
+  band: Young Man in a Hurry
+
+- date: 2019-05-11
+  band: Mooner
+  venue: "Cole's Bar"
+  city: Chicago, IL
+
+- date: 2019-02-09
+  band: Young Man in a Hurry
+  venue: Cafe Mustache
+  city: Chicago, IL
+
+- date: 2019-01-13
+  band: Luke Henry
+
+- date: 2018-12-14
+  band: Luke Henry
+
+- date: 2018-11-16
+  band: Young Man in a Hurry
+  venue: The Hungry Brain
+  city: Chicago, IL
+
+- date: 2018-11-16
+  band: Luke Henry
+  venue: The Hungry Brain
+  city: Chicago, IL
+
+- date: 2018-10-13
+  band: Luke Henry
+  venue: VCR
+  city: Chicago, IL
+
+- date: 2018-08-04
+  band: Mooner
+  venue: Beat Kitchen
+  city: Chicago, IL
+
+- date: 2018-06-27
+  band: The Obleeks
+  venue: The Hideout
+  city: Chicago, IL
+
+- date: 2018-06-14
+  band: Luke Henry
+  venue: The Hideout
+  city: Chicago, IL
+
+- date: 2018-04-21
+  band: The Obleeks
+
+- date: 2018-03-02
+  band: Luke Henry
+
+- date: 2018-02-03
+  band: Luke Henry
+  venue: The Hungry Brain
+  city: Chicago, IL
+
+- date: 2018-01-27
+  band: The Obleeks
+  venue: WNUR
+  city: Evanston, IL
+
+- date: 2017-12-01
+  band: The Obleeks
+  venue: Cole's Bar
+  city: Chicago, IL
+  link: https://www.setlist.fm/setlists/the-obleeks-3cdc923.html
+
+- date: 2017-11-18
+  band: Luke Henry
+
+- date: 2017-11-10
+  band: Luke Henry
+  venue: The Hideout
+  city: Chicago, IL
+
+- date: 2017-10-23
+  band: The Obleeks
+  venue: Schuba's
+  city: Chicago, IL
+  link: https://thetotalscene.blogspot.com/2017/10/chicago-band-obleeks-releases-debut.html
+
+- date: 2017-10-18
+  band: Ricky Mirage
+
+- date: 2017-09-19
+  band: Young Man in a Hurry
+  venue: The Hideout
+  city: Chicago, IL
+
+- date: 2017-09-13
+  band: Luke Henry
+  venue: Empty Bottle
+  city: Chicago, IL
+
+- date: 2017-09-02
+  band: Ricky Mirage
+  venue: Cafe Mustache
+  city: Chicago, IL
+
+- date: 2017-07-25
+  band: Luke Henry
+  venue: The Hideout
+  city: Chicago, IL
+
+- date: 2017-07-17
+  band: Luke Henry
+
+- date: 2017-07-15
+  band: Ricky Mirage
+
+- date: 2017-06-24
+  band: Mooner
+  venue: The Hideout
+  city: Chicago, IL
+
+- date: 2017-06-10
+  band: Luke Henry
+  venue: Pilsen Food Truck Social
+  city: Chicago, IL
+
+- date: 2017-06-02
+  band: Luke Henry
+  venue: "Cole's Bar"
+  city: Chicago, IL
+
+- date: 2017-06-02
+  band: Ricky Mirage
+  venue: "Cole's Bar"
+  city: Chicago, IL
+
+- date: 2017-05-29
+  band: Ricky Mirage
+
+- date: 2017-05-22
+  band: Luke Henry
+
+- date: 2017-05-05
+  band: Ricky Mirage
+
+- date: 2017-04-11
+  band: Ricky Mirage
+
+- date: 2017-03-31
+  band: Luke Henry
+  venue: The Hideout
+  city: Chicago, IL
+
+- date: 2017-03-04
+  band: Luke Henry
+
+- date: 2017-03-03
+  band: Ricky Mirage
+  venue: "Cole's Bar"
+  city: Chicago, IL
+
+- date: 2017-02-25
+  band: Luke Henry
+
+- date: 2017-02-04
+  band: Ricky Mirage
+
+- date: 2016-12-31
+  band: The Kuhls
+  venue: "New Year's Eve house party (reunion)"
+  city: Chicago, IL
+
+- date: 2016-12-16
+  band: Ricky Mirage
+  venue: Club Soda
+  city: Chicago, IL
+
+- date: 2016-12-07
+  band: Ricky Mirage
+
+- date: 2016-11-30
+  band: Luke Henry
+  venue: Tonic Room
+  city: Chicago, IL
+
+- date: 2016-10-25
+  band: Luke Henry
+
+- date: 2016-10-10
+  band: Luke Henry
+
+- date: 2016-10-07
+  band: Ricky Mirage
+
+- date: 2016-08-27
+  band: Mooner
+
+- date: 2016-08-05
+  band: Luke Henry
+
+- date: 2016-07-16
+  band: Mooner
+
+- date: 2016-07-14
+  band: Mooner
+
+- date: 2016-07-02
+  band: Luke Henry
+
+- date: 2016-05-04
+  band: Peasantry
+
+- date: 2016-04-16
+  band: Peasantry
+
+- date: 2016-04-08
+  band: Peasantry
+  venue: The Store
+
+- date: 2016-03-22
+  band: Peasantry
+
+- date: 2016-03-13
+  band: Mooner
+  venue: Burlington Bar
+  city: Chicago, IL
+
+- date: 2016-03-12
+  band: Mooner
+
+- date: 2016-03-11
+  band: Mooner
+
+- date: 2016-03-07
+  band: Peasantry
+  venue: Beat Kitchen
+  city: Chicago, IL
+
+- date: 2016-02-24
+  band: Peasantry
+
+- date: 2016-02-20
+  band: Mooner
+  venue: "Schuba's"
+  city: Chicago, IL
+
+- date: 2016-02-11
+  band: Peasantry
+
+- date: 2016-02-05
+  band: Luke Henry
+  venue: Wine Cellar
+
+- date: 2015-12-07
+  band: Mooner
+
+- date: 2015-12-04
+  band: Peasantry
+
+- date: 2015-11-15
+  band: Luke Henry
+
+- date: 2015-11-12
+  band: Mooner
+  venue: Beat Kitchen
+  city: Chicago, IL
+  link: https://beintheloopchicago.com/?p=6518
+
+- date: 2015-10-24
+  band: Mooner
+  venue: "Linneman's"
+  city: Milwaukee, WI
+
+- date: 2015-10-23
+  band: Mooner
+  venue: Gasoline
+
+- date: 2015-10-22
+  band: Mooner
+  venue: Kitty Cat Klub
+  city: Minneapolis, MN
+
+- date: 2015-10-21
+  band: Mooner
+
+- date: 2015-10-20
+  band: Mooner
+  venue: Replay Lounge
+  city: Lawrence, KS
+
+- date: 2015-10-18
+  band: Mooner
+  venue: Root Cellar Lounge
+
+- date: 2015-10-17
+  band: Mooner
+  venue: Rumba Cafe
+  city: Columbus, OH
+
+- date: 2015-10-16
+  band: Sons of the West
+  venue: Club Soda
+  city: Chicago, IL
+
+- date: 2015-10-10
+  band: Luke Henry
+  venue: The Hideout
+  city: Chicago, IL
+
+- date: 2015-10-09
+  band: Mooner
+
+- date: 2015-09-19
+  band: Luke Henry
+  venue: Tonic Room
+  city: Chicago, IL
+
+- date: 2015-08-27
+  band: Sons of the West
+
+- date: 2015-08-12
+  band: Luke Henry
+  venue: Tonic Room
+  city: Chicago, IL
+
+- date: 2015-08-08
+  band: Peasantry
+  venue: Club Soda
+  city: Chicago, IL
+
+- date: 2015-07-16
+  band: Sons of the West
+  venue: Burlington Bar
+  city: Chicago, IL
+
+- date: 2015-07-08
+  band: Sons of the West
+
+- date: 2015-06-07
+  band: Peasantry
+  venue: Throne Room
+
+- date: 2015-05-25
+  band: Luke Henry
+
+- date: 2015-05-09
+  band: The Obleeks
+  venue: Bric-a-Brac
+  city: Chicago, IL
+
+- date: 2015-04-17
+  band: The Obleeks
+  venue: Club Soda
+  city: Chicago, IL
+
+- date: 2015-04-03
+  band: Peasantry
+  venue: "Lilly's"
+  city: Chicago, IL
+
+- date: 2015-03-18
+  band: Sons of the West
+
+- date: 2015-03-13
+  band: The Obleeks
+
+- date: 2015-02-20
+  band: Peasantry
+  venue: Club Soda
+  city: Chicago, IL
+
+- date: 2015-01-07
+  band: Sons of the West
+  venue: SPACE
+  city: Evanston, IL
+
+- date: 2014-11-14
+  band: The Kuhls
+
+- date: 2014-11-14
+  band: Peasantry
+
+- date: 2014-10-31
+  band: Peasantry
+
+- date: 2014-10-16
+  band: The Kuhls
+
+- date: 2014-10-11
+  band: Luke Henry
+
+- date: 2014-10-11
+  band: Peasantry
+
+- date: 2014-08-21
+  band: The Kuhls
+
+- date: 2014-07-16
+  band: Sons of the West
+
+- date: 2014-06-11
+  band: Luke Henry
+  venue: The Whistler
+  city: Chicago, IL
+
+- date: 2014-04-12
+  band: Luke Henry
+
+- date: 2014-04-11
+  band: Peasantry
+  venue: "Lilly's"
+  city: Chicago, IL
+
+- date: 2014-03-29
+  band: Peasantry
+
+- date: 2014-02-26
+  band: Sons of the West
+  venue: Lincoln Hall
+  city: Chicago, IL
+
+- date: 2014-02-22
+  band: Peasantry
+  venue: Windy City Inn
+  city: Chicago, IL
+
+- date: 2014-01-17
+  band: Peasantry
+  venue: "Lilly's"
+  city: Chicago, IL
+
+- date: 2013-12-08
+  band: Luke Henry
+
+- date: 2013-11-02
+  band: The Kuhls
+  city: Chicago, IL
+
+- date: 2013-10-15
+  band: Luke Henry
+  venue: Tonic Room
+  city: Chicago, IL
+
+- date: 2013-09-06
+  band: The Kuhls
+
+- date: 2013-07-11
+  band: Sons of the West
+  venue: "Mother's"
+
+- date: 2013-06-05
+  band: Sons of the West
+
+- date: 2013-05-10
+  band: The Kuhls
+  venue: Ultra Lounge
+
+- date: 2013-05-03
+  band: The Kuhls
+  venue: "Schuba's"
+  city: Chicago, IL
+
+- date: 2013-04-07
+  band: Sons of the West
+  venue: Cobra Lounge
+  city: Chicago, IL
+
+- date: 2013-03-17
+  band: The Kuhls
+  venue: Beat Kitchen
+  city: Chicago, IL
+
+- date: 2013-02-24
+  band: Sons of the West
+
+- date: 2013-01-25
+  band: Sons of the West
+
+- date: 2012-12-17
+  band: Sons of the West
+
+- date: 2012-12-05
+  band: Sons of the West
+  venue: "Schuba's"
+  city: Chicago, IL
+
+- date: 2012-12-01
+  band: Sons of the West
+
+- date: 2012-11-17
+  band: Sons of the West
+
+- date: 2012-11-08
+  band: Sons of the West
+
+- date: 2012-10-17
+  band: Sons of the West
+  venue: Beat Kitchen
+  city: Chicago, IL
+
+- date: 2012-09-27
+  band: Sons of the West
+
+- date: 2012-05-29
+  band: Sons of the West
+
+- date: 2012-05-19
+  band: Sons of the West
+  venue: Beat Kitchen
+  city: Chicago, IL
+
+- date: 2012-03-29
+  band: Sons of the West
+
+- date: 2012-03-16
+  band: Sons of the West
+
+- date: 2012-02-12
+  band: Sons of the West
+  venue: Beat Kitchen
+  city: Chicago, IL
+
+- date: 2012-01-20
+  band: Sons of the West
+  venue: Metropolis
+
+- date: 2012-01-14
+  band: Sons of the West
+  venue: "Cole's Bar"
+  city: Chicago, IL
+
+- date: 2011-11-18
+  band: Sons of the West
+
+- date: 2011-10-21
+  band: Sons of the West
+  venue: Caribou Coffee
+
+- date: 2011-09-24
+  band: Sons of the West
+
+- date: 2011-08-06
+  band: Sons of the West
+  venue: The Basement
+  city: Columbus, OH
+
+- date: 2011-07-29
+  band: Sons of the West
+  venue: Beat Kitchen
+  city: Chicago, IL
+
+- date: 2011-02-21
+  band: Sons of the West
+
+- date: 2011-01-29
+  band: Sons of the West
+  venue: US Beer Co.
+
+- date: 2010-11-07
+  band: Sons of the West
+  venue: Beat Kitchen
+  city: Chicago, IL
+
+- date: 2010-11-06
+  band: Sons of the West
+  venue: Rumba Cafe
+  city: Columbus, OH
+
+- date: 2010-09-28
+  band: Sons of the West
+
+- date: 2010-09-19
+  band: Sons of the West
+  venue: Subterranean
+  city: Chicago, IL
+
+- date: 2010-07-11
+  band: Sons of the West
+  venue: Rumba Cafe
+  city: Columbus, OH
+
+- date: 2010-04-18
+  band: Sons of the West
+  venue: Subterranean
+  city: Chicago, IL
+
+- date: 2010-04-10
+  band: Sons of the West
+  venue: Zips Lounge
+
+- date: 2010-03-28
+  band: Sons of the West
+  venue: Subterranean
+  city: Chicago, IL
+
+- date: 2010-01-29
+  band: Sons of the West
+  venue: Zips Lounge
+
+- date: 2009-11-27
+  band: Sons of the West
+  venue: Rumba Cafe
+  city: Columbus, OH
+
+- date: 2009-10-23
+  band: Sons of the West
+  venue: Gentile Center
+  city: Chicago, IL

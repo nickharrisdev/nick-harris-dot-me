@@ -276,6 +276,45 @@ img {
   text-decoration: none;
 }
 
+/* Timeline (experiment) */
+
+.timeline {
+  list-style: none;
+  padding: 0 0 0 1.25rem;
+  margin: 0 0 1rem;
+  border-left: 2px solid var(--ink);
+}
+.timeline li {
+  position: relative;
+  padding: 0.4rem 0;
+}
+.timeline li::before {
+  content: "";
+  position: absolute;
+  left: calc(-1.25rem - 6px);
+  top: 0.85rem;
+  width: 10px;
+  height: 10px;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  background: var(--paper);
+}
+.timeline li.release::before {
+  background: var(--ink);
+}
+.timeline li.release {
+  font-weight: 700;
+}
+.timeline .when {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+.timeline .label {
+  font-weight: 400;
+}
+
 /* Contact form */
 
 .form {

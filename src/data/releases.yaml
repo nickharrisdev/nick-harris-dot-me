@@ -7,6 +7,7 @@
 - title: Faster Years
   artist: Nick Harris
   year: 2026
+  date: 2026-07-01
   image: /discog-images/faster-years.jpg
   role: main
   links:
@@ -15,6 +16,7 @@
 - title: PAPA DOUBLE ALBUM
   artist: Young Man in a Hurry
   year: 2025
+  date: 2025-10-20
   image: /discog-images/papa-double-album.jpg
   role: appearance
   links:
@@ -23,6 +25,7 @@
 - title: La Sagrada Familia b/w I Can't Love You
   artist: Lee Ketch
   year: 2025
+  date: 2025-03-20
   image: /discog-images/la-sagrada.jpg
   role: appearance
   links:
@@ -31,6 +34,7 @@
 - title: PAY ATTENTION PAY ATTENTION
   artist: Young Man in a Hurry
   year: 2025
+  date: 2025-03-07
   image: /discog-images/pay-attention.jpg
   role: appearance
   links:
@@ -39,6 +43,7 @@
 - title: 🕴 🚬
   artist: Young Man in a Hurry
   year: 2024
+  date: 2024-10-12
   image: /discog-images/man-levitating-emoji-with-cigarett-ymiah.jpg
   role: appearance
   links:
@@ -47,6 +52,7 @@
 - title: I Don't Want To Get Adjusted To This World
   artist: Steve Slagg
   year: 2024
+  date: 2024-09-21
   image: /discog-images/dont-want-to-get-adjusted.jpg
   role: appearance
   links:
@@ -55,6 +61,7 @@
 - title: Actor Brought a Vice
   artist: Young Man in a Hurry
   year: 2023
+  date: 2023-10-13
   image: /discog-images/actor-brought-a-vice.jpg
   role: appearance
   links:
@@ -63,6 +70,7 @@
 - title: Other People
   artist: Young Man in a Hurry
   year: 2022
+  date: 2022-02-11
   image: /discog-images/other-people.jpg
   role: appearance
   links:
@@ -71,6 +79,7 @@
 - title: Degeneration b​/​w Doomsday Clock
   artist: Ricky Mirage
   year: 2022
+  date: 2022-09-16
   image: /discog-images/doomsday-clock.jpg
   role: main
   links:
@@ -85,6 +94,7 @@
 - title: God Bless Meyer Horn EP
   artist: Young Man in a Hurry
   year: 2021
+  date: 2021-01-13
   image: /discog-images/god-bless-meyer-horn.jpg
   role: appearance
   links:
@@ -93,6 +103,7 @@
 - title: Jarvis
   artist: Young Man in a Hurry
   year: 2020
+  date: 2020-03-27
   image: /discog-images/jarvis.jpg
   role: appearance
   links:
@@ -101,6 +112,7 @@
 - title: The Alternate Universe of Love
   artist: Mooner
   year: 2020
+  date: 2020-10-09
   image: /discog-images/the-alternate-universe-of-love.jpg
   role: appearance
   links:
@@ -115,6 +127,7 @@
 - title: Heavenly Spring
   artist: Young Man in a Hurry
   year: 2020
+  date: 2020-05-22
   image: /discog-images/heavenly-spring.jpg
   role: appearance
   links:
@@ -123,6 +136,7 @@
 - title: Laughing in My Sleep
   artist: Rod Sherwood
   year: 2019
+  date: 2019-10-01
   image: /discog-images/laughing-in-my-sleep.jpg
   role: appearance
   links:
@@ -131,6 +145,7 @@
 - title: hope and hindsight
   artist: Ricky Mirage
   year: 2018
+  date: 2018-10-23
   image: /discog-images/hope-and-hindsight.jpg
   role: main
   links:
@@ -145,6 +160,7 @@
 - title: Satisfaction-promise
   artist: Mooner
   year: 2018
+  date: 2018-08-04
   image: /discog-images/satisfaction-promise.jpg
   role: appearance
   links:
@@ -153,6 +169,7 @@
 - title: I can't believe it's Christmas
   artist: Ricky Mirage
   year: 2017
+  date: 2017-12-16
   image: /discog-images/christmas.jpg
   role: main
   links:
@@ -161,6 +178,7 @@
 - title: fistful of metal b​/​w shadow of doubt
   artist: Ricky Mirage
   year: 2017
+  date: 2017-06-15
   image: /discog-images/fistful.jpg
   role: main
   links:
@@ -169,6 +187,7 @@
 - title: The Obleeks
   artist: The Obleeks
   year: 2017
+  date: 2017-09-08
   image: /discog-images/the-obleeks-album.jpg
   role: appearance
   links:
@@ -177,6 +196,7 @@
 - title: Potential
   artist: Peasantry
   year: 2017
+  date: 2017-01-18
   image: /discog-images/potential.jpg
   role: appearance
   links:
@@ -185,6 +205,7 @@
 - title: "& Hunnybear Vol. I"
   artist: Luke Henry
   year: 2017
+  date: 2017-07-05
   image: /discog-images/and-hunnybear.jpg
   role: appearance
   links:
@@ -193,6 +214,7 @@
 - title: manic romantic
   artist: Ricky Mirage
   year: 2016
+  date: 2016-04-20
   image: /discog-images/manic-romantic.jpg
   role: main
   links:
@@ -201,6 +223,7 @@
 - title: with love
   artist: Ricky Mirage
   year: 2016
+  date: 2016-11-28
   image: /discog-images/with-love.jpg
   role: main
   links:
@@ -215,6 +238,7 @@
 - title: Cleaning Out My Head // Movies
   artist: Luke Henry
   year: 2016
+  date: 2016-05-12
   image: /discog-images/cleaning-out-my-head.jpg
   role: appearance
   links:
@@ -229,6 +253,7 @@
 - title: pop goes the sun
   artist: Ricky Mirage
   year: 2015
+  date: 2015-04-20
   image: /discog-images/pop-goes-the-sun.jpg
   role: main
   links:
@@ -237,6 +262,7 @@
 - title: American Dreams
   artist: Luke Henry & Rabbitfoot
   year: 2015
+  date: 2015-10-09
   image: /discog-images/american-dreams.jpg
   role: appearance
   links:
@@ -245,6 +271,7 @@
 - title: Peasanté
   artist: Peasantry
   year: 2015
+  date: 2015-02-13
   image: /discog-images/pesante.jpg
   role: appearance
   links:
@@ -253,6 +280,7 @@
 - title: In Love / With Love
   artist: Sons of the West
   year: 2015
+  date: 2015-08-04
   image: /discog-images/in-love-with-love.jpg
   role: appearance
   links:
@@ -261,6 +289,7 @@
 - title: One in a Million
   artist: The Obleeks
   year: 2015
+  date: 2015-11-14
   image: /discog-images/one-in-a-million.jpg
   role: appearance
   links:
@@ -269,6 +298,7 @@
 - title: holiday bonus
   artist: Ricky Mirage
   year: 2014
+  date: 2014-12-22
   image: /discog-images/holiday-bonus.jpg
   role: main
   links:
@@ -277,6 +307,7 @@
 - title: night terrors
   artist: Ricky Mirage
   year: 2014
+  date: 2014-11-05
   image: /discog-images/night-terrors.jpg
   role: main
   links:
@@ -285,6 +316,7 @@
 - title: do it yourself help book
   artist: Ricky Mirage
   year: 2014
+  date: 2014-08-20
   image: /discog-images/do-it-yourself-helpbook.jpg
   role: main
   links:
@@ -293,6 +325,7 @@
 - title: goodnight, morning
   artist: Ricky Mirage
   year: 2014
+  date: 2014-06-14
   image: /discog-images/goodnight-morning.jpg
   role: main
   links:
@@ -301,6 +334,7 @@
 - title: Palace
   artist: Peasantry
   year: 2014
+  date: 2014-01-17
   image: /discog-images/palace.jpg
   role: appearance
   links:
@@ -309,6 +343,7 @@
 - title: " I Will Never Be Your Friend (A Shot in the Back)"
   artist: Sons of the West
   year: 2012
+  date: 2012-09-27
   image: /discog-images/never-be-your-friend.jpg
   role: appearance
   links:
@@ -317,6 +352,7 @@
 - title: Sons of the West
   artist: Sons of the West
   year: 2010
+  date: 2010-08-02
   image: /discog-images/sonsofthewest-1.jpg
   role: appearance
   links:

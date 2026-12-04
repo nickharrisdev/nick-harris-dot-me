@@ -3,7 +3,8 @@ import { todayInChicago } from "./dates";
 
 export async function getShows() {
   const today = todayInChicago();
-  const all = await getCollection("shows");
+  // Shows without a venue are kept in the data but hidden until one is found.
+  const all = await getCollection("shows", (s) => Boolean(s.data.venue));
   const upcoming = all
     .filter((s) => s.data.date >= today)
     .sort((a, b) => a.data.date.localeCompare(b.data.date));
