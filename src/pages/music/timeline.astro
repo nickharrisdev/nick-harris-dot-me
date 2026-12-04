@@ -1,6 +1,5 @@
 ---
-// Experiment: shows and releases on one timeline. Not linked from anywhere
-// and kept out of search engines. Delete this file to drop the experiment.
+// Shows and releases on one timeline, newest first, grouped by year.
 import Music from "../../layouts/Music.astro";
 import { getReleases, getShows } from "../../lib/music";
 import { formatShowDate, todayInChicago } from "../../lib/dates";
@@ -37,15 +36,10 @@ const years = [...byYear].map(([year, entries]) => ({
 }));
 
 const today = todayInChicago();
-const counts = { shows: shows.length, releases: releases.length };
 ---
 
-<Music title="Timeline" description="Shows and records on one timeline." noindex>
+<Music title="Timeline" description="Shows and records by Nick Harris and his bands, newest first.">
   <h1>Timeline</h1>
-  <p class="muted">
-    An experiment: {counts.shows} shows and {counts.releases} records on one timeline, newest first.
-    Records without an exact release date are listed at the top of their year.
-  </p>
 
   {
     years.map(({ year, undated, dated }) => (
