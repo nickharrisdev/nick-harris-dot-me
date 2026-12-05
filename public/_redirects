@@ -5,6 +5,7 @@
 /shows              /music/shows         301
 /shows/*            /music/shows         301
 /discography        /music/discography   301
+/music/discography/by-year  /music/discography  301
 /weekly-jams        /music               301
 /jams/*             /music               301
 /colophon           /music               301

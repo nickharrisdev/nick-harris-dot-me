@@ -1,23 +1,18 @@
 ---
 import Music from "../../layouts/Music.astro";
 import ReleaseGrid from "../../components/ReleaseGrid.astro";
-import DiscographyViews from "../../components/DiscographyViews.astro";
 import { getReleases } from "../../lib/music";
 
-const releases = await getReleases();
-const groups = [
-  { id: "mine", heading: "Records", items: releases.filter((r) => r.data.role === "main") },
-  { id: "contributed", heading: "Contributed", items: releases.filter((r) => r.data.role === "appearance") },
-];
+// Every record, newest year first. Records Nick contributed to carry a label.
+const byYear = Map.groupBy(await getReleases(), (r) => String(r.data.year));
 ---
 
-<Music title="Discography" description="Records by Nick Harris and records he contributed to.">
+<Music title="Discography" description="Every record Nick Harris made or contributed to, newest first.">
   <h1>Discography</h1>
-  <DiscographyViews />
   {
-    groups.map(({ id, heading, items }) => (
-      <section aria-labelledby={id}>
-        <h2 id={id}>{heading}</h2>
+    [...byYear].map(([year, items]) => (
+      <section aria-labelledby={`y${year}`}>
+        <h2 id={`y${year}`}>{year}</h2>
         <ReleaseGrid releases={items} />
       </section>
     ))

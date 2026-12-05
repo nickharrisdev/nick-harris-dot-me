@@ -1,12 +1,12 @@
 ---
 import type { CollectionEntry } from "astro:content";
 
+// The year is in the section heading, so it isn't repeated here. Records Nick
+// contributed to (role "appearance") get a "contributor" label.
 interface Props {
   releases: CollectionEntry<"releases">[];
-  /** By-year view: hide the year (it's in the heading) and label records Nick contributed to. */
-  byYear?: boolean;
 }
-const { releases, byYear = false } = Astro.props;
+const { releases } = Astro.props;
 
 const linkLabels = {
   bandcamp: "Bandcamp",
@@ -24,14 +24,10 @@ const linkLabels = {
         <img src={data.image} alt="" width="300" height="300" loading="lazy" decoding="async" />
         <h3>{data.title}</h3>
         <p>{data.artist}</p>
-        {byYear ? (
-          data.role === "appearance" && (
-            <p>
-              <span class="label">contributed</span>
-            </p>
-          )
-        ) : (
-          <p class="muted">{data.year}</p>
+        {data.role === "appearance" && (
+          <p>
+            <span class="label">contributor</span>
+          </p>
         )}
         {data.links &&
           Object.entries(data.links).map(([key, href]) => (

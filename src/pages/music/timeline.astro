@@ -51,7 +51,7 @@ const today = todayInChicago();
               e.kind === "release" && (
                 <li class="release">
                   <span class="when">Sometime in {year}</span>
-                  <span class="label">{e.contributed ? "contributed" : "record"}</span>{" "}
+                  <span class="label">{e.contributed ? "contributor" : "record"}</span>{" "}
                   {e.link ? <a href={e.link}><cite>{e.title}</cite></a> : <cite>{e.title}</cite>}, {e.artist}
                 </li>
               ),
@@ -71,7 +71,7 @@ const today = todayInChicago();
                 <span class="when">
                   <time datetime={e.date}>{formatShowDate(e.date!)}</time>
                 </span>
-                <span class="label">{e.contributed ? "contributed" : "record"}</span>{" "}
+                <span class="label">{e.contributed ? "contributor" : "record"}</span>{" "}
                 {e.link ? <a href={e.link}><cite>{e.title}</cite></a> : <cite>{e.title}</cite>}, {e.artist}
               </li>
             ),

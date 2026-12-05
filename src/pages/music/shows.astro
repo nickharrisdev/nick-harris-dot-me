@@ -5,8 +5,9 @@ import { getShows } from "../../lib/music";
 
 const { upcoming, past } = await getShows();
 
-// Group past shows by year, newest year first.
-const byYear = Map.groupBy(past, (s) => s.data.date.slice(0, 4));
+// Group past shows by year, newest year first. Each year is a <details> so the
+// page stays short; only the newest year starts open.
+const byYear = [...Map.groupBy(past, (s) => s.data.date.slice(0, 4))];
 ---
 
 <Music title="Shows" description="Upcoming and past shows by Nick Harris and his bands.">
@@ -17,13 +18,15 @@ const byYear = Map.groupBy(past, (s) => s.data.date.slice(0, 4));
     {upcoming.length ? <ShowList shows={upcoming} /> : <p>Nothing on the calendar right now.</p>}
   </section>
 
-  <h2>Past shows</h2>
-  {
-    [...byYear].map(([year, shows]) => (
-      <section aria-labelledby={`y${year}`}>
-        <h3 id={`y${year}`}>{year}</h3>
-        <ShowList shows={shows} />
-      </section>
-    ))
-  }
+  <section aria-labelledby="past-heading">
+    <h2 id="past-heading">Past shows</h2>
+    {
+      byYear.map(([year, shows], i) => (
+        <details class="year" id={`y${year}`} open={i === 0}>
+          <summary>{year}</summary>
+          <ShowList shows={shows} />
+        </details>
+      ))
+    }
+  </section>
 </Music>

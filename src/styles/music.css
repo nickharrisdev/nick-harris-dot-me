@@ -201,6 +201,23 @@ img {
   font-weight: 700;
 }
 
+/* Past shows, collapsed by year */
+
+.year {
+  border-top: 1px solid var(--rule);
+}
+.year:last-of-type {
+  border-bottom: 1px solid var(--rule);
+}
+.year summary {
+  cursor: pointer;
+  font-weight: 700;
+  padding: 0.5rem 0;
+}
+.year .shows {
+  margin-bottom: 0.5rem;
+}
+
 /* Post feed */
 
 .feed {
@@ -252,28 +269,6 @@ img {
 .releases p {
   margin: 0;
   font-size: 0.9rem;
-}
-
-/* Discography view switch */
-
-.view-switch {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 1rem;
-  margin: 0 0 1.5rem;
-}
-.view-switch ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 1rem;
-}
-.view-switch [aria-current="page"] {
-  color: var(--ink);
-  font-weight: 700;
-  text-decoration: none;
 }
 
 /* Timeline (experiment) */
