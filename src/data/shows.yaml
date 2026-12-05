@@ -973,6 +973,14 @@
   venue: The Store
   city: Chicago, IL
 
+- date: 2014-04-26
+  band: Luke Henry
+  venue: Treehouse Records
+  city: Chicago, IL
+  sources:
+    - "Sons of the West Facebook page event 2014-04-26: ANTHONY SAINT SUNDOWNERS record release (Luke Henry & Rabbitfoot at 9:00)"
+    - "Nick played with Luke Henry (2026-12-05)"
+
 - date: 2014-04-12
   band: Luke Henry
 
@@ -1051,6 +1059,14 @@
   band: The Kuhls
   venue: Empty Bottle
   city: Chicago, IL
+
+- date: 2013-08-25
+  band: Sons of the West
+  venue: Bangers & Lace (block party)
+  city: Chicago, IL
+  sources:
+    - "Facebook post 2013-08-25 (block party at 5pm)"
+    - "Sons of the West Facebook page post 2013-08-16"
 
 - date: 2013-07-28
   band: The Kuhls
@@ -1174,6 +1190,11 @@
 
 - date: 2013-01-25
   band: Sons of the West
+  venue: a Roscoe Village art gallery
+  city: Chicago, IL
+  sources:
+    - "Sons of the West Facebook page posts 2013-01-12 and 2013-01-25"
+    - "Gallery name unknown (Nick, 2026-12-05)"
 
 - date: 2013-01-19
   band: The Mason Burrow Sound
@@ -1293,6 +1314,14 @@
   band: Sons of the West
   venue: Beat Kitchen
   city: Chicago, IL
+
+- date: 2012-05-12
+  band: The Alexis Gabriel Band
+  venue: The Bird's Nest
+  city: Chicago, IL
+  sources:
+    - "https://x.com/i/status/201497274273120260"
+    - "Band confirmed by Nick (2026-12-05)"
 
 - date: 2012-05-11
   band: Sons of the West
