@@ -6,7 +6,7 @@ import { formatShowDate, todayInChicago } from "../../lib/dates";
 import ShowLine from "../../components/ShowLine.astro";
 
 type Entry =
-  | { kind: "show"; date: string; band: string; venue?: string; city?: string; link?: string }
+  | { kind: "show"; date: string; band: string; venue?: string; city?: string; link?: string; unsure?: boolean }
   | { kind: "release"; date?: string; year: number; title: string; artist: string; contributed: boolean; link?: string };
 
 const { upcoming, past } = await getShows();

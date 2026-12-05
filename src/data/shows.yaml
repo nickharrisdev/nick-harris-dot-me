@@ -5,6 +5,7 @@
 #   city:  optional
 #   link:  optional, tickets or venue page
 #   post:  optional, the file name of a post in src/content/posts (without .md)
+#   unsure: optional, true when the venue is a best guess (shows "venue unconfirmed")
 #
 # Upcoming vs. past is worked out when the site builds; a nightly rebuild keeps it current.
 
@@ -375,6 +376,11 @@
 - date: 2018-06-14
   band: Luke Henry
   venue: The Hideout
+  city: Chicago, IL
+
+- date: 2018-06-01
+  band: Luke Henry
+  venue: a house show
   city: Chicago, IL
 
 - date: 2018-04-21
@@ -1095,6 +1101,9 @@
 
 - date: 2012-11-17
   band: Sons of the West
+  venue: Public House
+  city: Milwaukee, WI
+  unsure: true
 
 - date: 2012-11-08
   band: Sons of the West
