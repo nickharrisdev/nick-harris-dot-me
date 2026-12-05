@@ -521,6 +521,7 @@
   band: Ricky Mirage
   venue: Burlington Bar
   city: Chicago, IL
+  unsure: true
 
 - date: 2017-01-06
   band: VILAS
@@ -596,6 +597,7 @@
   band: Mooner
   venue: Club Garibaldi
   city: Milwaukee, WI
+  unsure: true
 
 - date: 2016-07-14
   band: Mooner
@@ -644,6 +646,7 @@
   band: Mooner
   venue: Cactus Club
   city: Milwaukee, WI
+  unsure: true
 
 - date: 2016-03-07
   band: Peasantry
@@ -654,6 +657,7 @@
   band: Peasantry
   venue: Club Soda
   city: Chicago, IL
+  unsure: true
 
 - date: 2016-02-20
   band: Mooner
@@ -778,6 +782,7 @@
   band: El Greco Explosive
   venue: Revive
   city: Chicago, IL
+  unsure: true
 
 - date: 2015-06-07
   band: Peasantry
@@ -967,6 +972,7 @@
   band: Luke Henry
   venue: a house show
   city: Chicago, IL
+  unsure: true
 
 - date: 2013-11-09
   band: The Alexis Gabriel Band
@@ -1070,6 +1076,7 @@
   band: The Mason Burrow Sound
   venue: Shangriyama
   city: Chicago, IL
+  unsure: true
 
 - date: 2013-01-25
   band: Sons of the West
@@ -1132,11 +1139,13 @@
   band: Sons of the West
   venue: Shangriyama
   city: Chicago, IL
+  unsure: true
 
 - date: 2012-09-27
   band: The Mason Burrow Sound
   venue: Shangriyama
   city: Chicago, IL
+  unsure: true
 
 - date: 2012-07-28
   band: The Mason Burrow Sound
@@ -1162,6 +1171,7 @@
   band: Sons of the West
   venue: Shangriyama
   city: Chicago, IL
+  unsure: true
 
 - date: 2012-05-19
   band: Sons of the West
@@ -1182,11 +1192,13 @@
   band: The Mason Burrow Sound
   venue: Underground Wonder Bar
   city: Chicago, IL
+  unsure: true
 
 - date: 2012-03-24
   band: The Alexis Gabriel Band
   venue: Underground Wonder Bar
   city: Chicago, IL
+  unsure: true
 
 - date: 2012-03-22
   band: The Alexis Gabriel Band
@@ -1197,11 +1209,13 @@
   band: Sons of the West
   venue: Metropolis Coffee
   city: Chicago, IL
+  unsure: true
 
 - date: 2012-02-19
   band: The Alexis Gabriel Band
   venue: Underground Wonder Bar
   city: Chicago, IL
+  unsure: true
 
 - date: 2012-02-18
   band: The Mason Burrow Sound
@@ -1237,6 +1251,7 @@
   band: Sons of the West
   venue: The Bishop
   city: Bloomington, IN
+  unsure: true
 
 - date: 2011-11-04
   band: Sons of the West
