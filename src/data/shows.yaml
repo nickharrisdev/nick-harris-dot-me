@@ -1423,6 +1423,14 @@
   venue: Tonic Room
   city: Chicago, IL
 
+- date: 2012-01-21
+  band: Sons of the West
+  venue: a Rogers Park art gallery on Glenwood
+  city: Chicago, IL
+  sources:
+    - "https://www.facebook.com/greggmidon/posts/pfbid02yXAh3X1a23H5cQPrmwRJ2Rn7ZpzX9KLqXMydxJ3bptNe8J7UFjakUTDW4WgETAekl"
+    - "Band from Nick's memory (2026-12-05)"
+
 - date: 2012-01-20
   band: Sons of the West
   venue: Metropolis Coffee
