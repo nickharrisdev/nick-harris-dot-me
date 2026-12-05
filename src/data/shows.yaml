@@ -1449,6 +1449,14 @@
   venue: Caribou Coffee
   city: Chicago, IL
 
+- date: 2011-10-06
+  band: Sons of the West
+  venue: Tonic Room
+  city: Chicago, IL
+  sources:
+    - "https://x.com/Sons_OfThe_West/status/122033905086889984"
+    - "https://x.com/i/status/122033098291548160"
+
 - date: 2011-09-24
   band: Sons of the West
   venue: Reggie's
