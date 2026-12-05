@@ -1024,6 +1024,11 @@
   venue: Underground Wonder Bar
   city: Chicago, IL
 
+- date: 2013-06-06
+  band: Cyrus Goudarzi
+  venue: Fizz
+  city: Chicago, IL
+
 - date: 2013-06-05
   band: Sons of the West
   venue: Lincoln Hall
@@ -1080,6 +1085,10 @@
 
 - date: 2013-01-25
   band: Sons of the West
+
+- date: 2013-01-19
+  band: The Mason Burrow Sound
+  city: Louisville, KY
 
 - date: 2013-01-18
   band: The Mason Burrow Sound
