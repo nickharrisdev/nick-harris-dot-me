@@ -585,16 +585,25 @@
   band: Ricky Mirage
   venue: Situations
   city: Chicago, IL
+  sources:
+    - "Facebook and Instagram posts 2016-09-05 (first Ricky Mirage full-band show, 10/1 at Situations in Logan Square)"
+    - "Facebook and Instagram posts 2016-09-30 (at Situations around 9pm)"
 
 - date: 2016-09-18
   band: Ricky Mirage
   venue: Revolution Brewing
   city: Chicago, IL
+  sources:
+    - "Facebook post 2016-09-15 and Instagram post 2016-09-16 (solo brunch set with backing tracks)"
+    - "Facebook event 2016-09-18: Revolution Brewing Co BEER RUN!"
 
 - date: 2016-09-17
   band: Ricky Mirage
   venue: Burnt City Brewing
   city: Chicago, IL
+  sources:
+    - "Facebook post 2016-09-15 and Instagram post 2016-09-16 (solo brunch set with backing tracks)"
+    - "Facebook event 2016-09-17: Burnt City Brewing BEER RUN!"
 
 - date: 2016-09-10
   band: Mooner
