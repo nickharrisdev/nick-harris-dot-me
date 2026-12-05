@@ -803,6 +803,10 @@
 
 - date: 2015-07-08
   band: Sons of the West
+  venue: Emporium
+  city: Chicago, IL
+  sources:
+    - "Sons of the West Facebook page post 2015-07-08"
 
 - date: 2015-06-20
   band: El Greco Explosive
@@ -1152,6 +1156,10 @@
 
 - date: 2013-02-24
   band: Sons of the West
+  venue: Empty Bottle
+  city: Chicago, IL
+  sources:
+    - "Sons of the West Facebook page post 2013-02-20"
 
 - date: 2013-02-22
   band: The Alexis Gabriel Band
@@ -1251,6 +1259,14 @@
   band: The Alexis Gabriel Band
   venue: Underground Wonder Bar
   city: Chicago, IL
+
+- date: 2012-06-22
+  band: Sons of the West
+  venue: The Observatory
+  city: Chicago, IL
+  sources:
+    - "Sons of the West Facebook page posts 2012-06-22 (with White Mystery) and 2012-06-23"
+    - "Instagram post 2013-01-24 (#TBT, summer 2012)"
 
 - date: 2012-06-16
   band: The Mason Burrow Sound
@@ -1406,6 +1422,10 @@
 
 - date: 2011-09-24
   band: Sons of the West
+  venue: Reggie's
+  city: Chicago, IL
+  sources:
+    - "Sons of the West Facebook page post 2011-09-24 (opening for ZO2)"
 
 - date: 2011-09-17
   band: Sons of the West
