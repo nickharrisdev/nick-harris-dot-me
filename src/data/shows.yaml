@@ -534,6 +534,13 @@
   city: Chicago, IL
   unsure: true
 
+- date: 2017-01-07
+  band: The Obleeks
+  venue: Schuba's
+  city: Chicago, IL
+  sources:
+    - "Facebook post 2017-01-07 (Obleeks open for the Vulgar Boatmen)"
+
 - date: 2017-01-06
   band: VILAS
   venue: Bottom Lounge
@@ -589,6 +596,13 @@
   venue: Burnt City Brewing
   city: Chicago, IL
 
+- date: 2016-09-10
+  band: Mooner
+  venue: East Lakeview Festival of the Arts
+  city: Chicago, IL
+  sources:
+    - "Mooner website show list (moonerband.com), checked 2026-12-05"
+
 - date: 2016-09-02
   band: Rev Gusto
   venue: Pinwheel Records
@@ -608,7 +622,17 @@
   band: Mooner
   venue: Club Garibaldi
   city: Milwaukee, WI
-  unsure: true
+  sources:
+    - "Mooner website show list (moonerband.com), checked 2026-12-05"
+    - "Facebook event 2016-07-16: TWINS, Indonesian Junk, MOONER"
+
+- date: 2016-07-15
+  band: Mooner
+  venue: Lyric Room
+  city: Green Bay, WI
+  sources:
+    - "Mooner website show list (moonerband.com), checked 2026-12-05"
+    - "Facebook post 2016-07-11 (green bay and milwaukee Friday and Saturday)"
 
 - date: 2016-07-14
   band: Mooner
@@ -617,6 +641,14 @@
 
 - date: 2016-07-02
   band: Luke Henry
+
+- date: 2016-06-21
+  band: Mooner
+  venue: Schuba's
+  city: Chicago, IL
+  sources:
+    - "Mooner website show list (moonerband.com), checked 2026-12-05"
+    - "Facebook post 2016-06-21 (with James McCartney)"
 
 - date: 2016-05-04
   band: Peasantry
@@ -655,9 +687,11 @@
 
 - date: 2016-03-11
   band: Mooner
-  venue: Cactus Club
+  venue: High Dive
   city: Milwaukee, WI
-  unsure: true
+  sources:
+    - "Mooner website show list (moonerband.com), checked 2026-12-05"
+    - "Facebook event 2016-03-11: Trolley, Mooner, Appleseeds & Twins"
 
 - date: 2016-03-07
   band: Peasantry
@@ -717,6 +751,10 @@
   venue: Beat Kitchen
   city: Chicago, IL
   link: https://beintheloopchicago.com/?p=6518
+  sources:
+    - "Facebook post 2015-11-12 (opening for the Flamin' Groovies tonight)"
+    - "Facebook event 2015-11-12: Flamin Groovies with Trapper Schoepp & Mooner"
+    - "Mooner's website lists it as 11/14; Nick's posts win (2026-12-05)"
 
 - date: 2015-10-24
   band: Mooner
