@@ -1229,11 +1229,10 @@
   band: Sons of the West
   venue: Riverwest Public House
   city: Milwaukee, WI
-  unsure: true
   sources:
     - "Facebook event 2012-11-17: MOON CURSE - MOUNT SALEM - SONS OF THE WEST (9pm, no venue listed)"
     - "Sons of the West Facebook page message 2012-11-08 (Mount Salem: show together in Milwaukee with Moon Curse)"
-    - "Venue from Nick's memory"
+    - "https://x.com/Sons_OfThe_West/status/269534453536276480"
 
 - date: 2012-11-08
   band: Sons of the West
