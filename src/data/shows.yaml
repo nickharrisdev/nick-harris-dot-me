@@ -1610,6 +1610,23 @@
     - "https://x.com/i/status/51026307882024960"
     - "https://x.com/i/status/51333147899596800"
 
+- date: 2011-03-19
+  band: The Down Feathers
+  venue: Iguana Lounge (SXSW)
+  city: Austin, TX
+  unsure: true
+  sources:
+    - "Email from Chicago.com/Music, forwarded by Gregg Midon 2011-01-05 (Down Feathers playing Saturday, with Kellen & Me; venue implied, not stated)"
+    - "https://x.com/i/status/49109244900945920"
+
+- date: 2011-03-18
+  band: Sons of the West
+  venue: Iguana Lounge (SXSW)
+  city: Austin, TX
+  sources:
+    - "Email from Chicago.com/Music, forwarded by Gregg Midon 2011-01-05 (Iguana Lounge, Friday March 18)"
+    - "Sons of the West Facebook page posts 2011-03-01, 2011-03-16 and 2011-03-21"
+
 - date: 2011-02-21
   band: Sons of the West
 
@@ -1617,6 +1634,9 @@
   band: Sons of the West
   venue: US Beer Co.
   city: Chicago, IL
+  sources:
+    - "Email from Chicago.com/Music, forwarded by Gregg Midon 2011-01-05 (headlining, doors 8pm)"
+    - "Facebook event 2011-01-29: SONS OF THE WEST AT US BEER CO!!!!"
 
 - date: 2011-01-06
   band: Cyrus Goudarzi
