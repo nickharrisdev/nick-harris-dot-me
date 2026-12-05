@@ -31,6 +31,8 @@ const shows = defineCollection({
     city: z.string().optional(),
     link: z.url().optional(),
     post: z.string().optional(),
+    // true when the venue is a best guess; the site says "venue unconfirmed".
+    unsure: z.boolean().optional(),
   }),
 });
 

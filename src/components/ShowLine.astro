@@ -1,16 +1,18 @@
 ---
 // "Mooner at Beat Kitchen, Chicago, IL". Venue and city are optional for old shows
-// where only the date is known.
+// where only the date is known. `unsure` marks a venue that's a best guess.
 interface Props {
   band: string;
   venue?: string;
   city?: string;
   link?: string;
+  unsure?: boolean;
 }
-const { band, venue, city, link } = Astro.props;
+const { band, venue, city, link, unsure } = Astro.props;
 ---
 
 {band}
 {venue && <> at {link ? <a href={link}>{venue}</a> : venue}</>}
 {!venue && link && <> (<a href={link}>details</a>)</>}
 {city && <>{venue ? "," : " in"} {city}</>}
+{venue && unsure && <> (venue unconfirmed)</>}

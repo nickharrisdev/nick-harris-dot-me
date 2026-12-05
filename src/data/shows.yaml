@@ -5,6 +5,7 @@
 #   city:  optional
 #   link:  optional, tickets or venue page
 #   post:  optional, the file name of a post in src/content/posts (without .md)
+#   unsure: optional, true when the venue is a best guess (shows "venue unconfirmed")
 #
 # Upcoming vs. past is worked out when the site builds; a nightly rebuild keeps it current.
 
@@ -111,7 +112,7 @@
 
 - date: 2025-03-21
   band: Lee Ketch
-  venue: Hungry Brain
+  venue: The Hungry Brain
   city: Chicago, IL
   link: https://hungrybrainchicago.com/seetickets-event/lee-ketch-and-ryan-donlin/
 
@@ -207,13 +208,13 @@
 
 - date: 2023-02-23
   band: Steve Slagg
-  venue: Burlington
+  venue: Burlington Bar
   city: Chicago, IL
   link: http://www.theburlingtonbar.com/
 
 - date: 2022-11-11
   band: Young Man in a Hurry
-  venue: Burlington
+  venue: Burlington Bar
   city: Chicago, IL
   link: http://www.theburlingtonbar.com/
 
@@ -289,6 +290,16 @@
   city: Chicago, IL
   link: https://lh-st.com/shows/09-23-2021-young-man-in-a-hurry/
 
+- date: 2020-10-29
+  band: Mooner
+  venue: The Hideout (livestream)
+  city: Chicago, IL
+
+- date: 2019-12-06
+  band: Mooner
+  venue: Subterranean
+  city: Chicago, IL
+
 - date: 2019-09-26
   band: Luke Henry
 
@@ -319,6 +330,8 @@
 
 - date: 2019-01-13
   band: Luke Henry
+  venue: Sleeping Village
+  city: Chicago, IL
 
 - date: 2018-12-14
   band: Luke Henry
@@ -335,6 +348,11 @@
   venue: The Hungry Brain
   city: Chicago, IL
 
+- date: 2018-10-20
+  band: Luke Henry
+  venue: "Cole's Bar"
+  city: Chicago, IL
+
 - date: 2018-10-13
   band: Luke Henry
   venue: VCR
@@ -345,6 +363,11 @@
   venue: Beat Kitchen
   city: Chicago, IL
 
+- date: 2018-07-09
+  band: Luke Henry
+  venue: Empty Bottle
+  city: Chicago, IL
+
 - date: 2018-06-27
   band: The Obleeks
   venue: The Hideout
@@ -353,6 +376,11 @@
 - date: 2018-06-14
   band: Luke Henry
   venue: The Hideout
+  city: Chicago, IL
+
+- date: 2018-06-01
+  band: Luke Henry
+  venue: a house show
   city: Chicago, IL
 
 - date: 2018-04-21
@@ -370,8 +398,13 @@
 
 - date: 2018-01-27
   band: The Obleeks
-  venue: WNUR
-  city: Evanston, IL
+  venue: Uncommon Ground
+  city: Chicago, IL
+
+- date: 2018-01-20
+  band: The Obleeks
+  venue: VCR
+  city: Chicago, IL
 
 - date: 2017-12-01
   band: The Obleeks
@@ -381,6 +414,8 @@
 
 - date: 2017-11-18
   band: Luke Henry
+  venue: Co-Prosperity
+  city: Chicago, IL
 
 - date: 2017-11-10
   band: Luke Henry
@@ -519,10 +554,32 @@
 
 - date: 2016-10-10
   band: Luke Henry
+  venue: Empty Bottle
+  city: Chicago, IL
 
 - date: 2016-10-07
   band: Ricky Mirage
   venue: The Mutiny
+  city: Chicago, IL
+
+- date: 2016-10-01
+  band: Ricky Mirage
+  venue: Situations
+  city: Chicago, IL
+
+- date: 2016-09-18
+  band: Ricky Mirage
+  venue: Revolution Brewing
+  city: Chicago, IL
+
+- date: 2016-09-17
+  band: Ricky Mirage
+  venue: Burnt City Brewing
+  city: Chicago, IL
+
+- date: 2016-09-02
+  band: Rev Gusto
+  venue: Pinwheel Records
   city: Chicago, IL
 
 - date: 2016-08-27
@@ -537,6 +594,8 @@
 
 - date: 2016-07-16
   band: Mooner
+  venue: Club Garibaldi
+  city: Milwaukee, WI
 
 - date: 2016-07-14
   band: Mooner
@@ -548,6 +607,8 @@
 
 - date: 2016-05-04
   band: Peasantry
+  venue: Quenchers
+  city: Chicago, IL
 
 - date: 2016-04-16
   band: Peasantry
@@ -557,6 +618,11 @@
 - date: 2016-04-08
   band: Peasantry
   venue: The Store
+  city: Chicago, IL
+
+- date: 2016-04-02
+  band: El Greco Explosive
+  venue: "Dick's Last Resort"
   city: Chicago, IL
 
 - date: 2016-03-22
@@ -576,6 +642,8 @@
 
 - date: 2016-03-11
   band: Mooner
+  venue: Cactus Club
+  city: Milwaukee, WI
 
 - date: 2016-03-07
   band: Peasantry
@@ -584,6 +652,8 @@
 
 - date: 2016-02-24
   band: Peasantry
+  venue: Club Soda
+  city: Chicago, IL
 
 - date: 2016-02-20
   band: Mooner
@@ -593,6 +663,16 @@
 - date: 2016-02-11
   band: Peasantry
   venue: Burlington Bar
+  city: Chicago, IL
+
+- date: 2016-01-25
+  band: Mooner
+  venue: Beat Kitchen
+  city: Chicago, IL
+
+- date: 2016-01-09
+  band: Mooner
+  venue: "Schuba's"
   city: Chicago, IL
 
 - date: 2015-12-07
@@ -618,7 +698,7 @@
 
 - date: 2015-10-24
   band: Mooner
-  venue: "Linneman's"
+  venue: Linneman's Riverwest Inn
   city: Milwaukee, WI
 
 - date: 2015-10-23
@@ -633,6 +713,8 @@
 
 - date: 2015-10-21
   band: Mooner
+  venue: Octopus
+  city: Cedar Falls, IA
 
 - date: 2015-10-20
   band: Mooner
@@ -692,6 +774,11 @@
 - date: 2015-07-08
   band: Sons of the West
 
+- date: 2015-06-20
+  band: El Greco Explosive
+  venue: Revive
+  city: Chicago, IL
+
 - date: 2015-06-07
   band: Peasantry
   venue: Throne Room
@@ -708,6 +795,11 @@
 - date: 2015-04-17
   band: The Obleeks
   venue: Club Soda
+  city: Chicago, IL
+
+- date: 2015-04-15
+  band: El Greco Explosive
+  venue: Quenchers
   city: Chicago, IL
 
 - date: 2015-04-03
@@ -733,6 +825,11 @@
   venue: SPACE
   city: Evanston, IL
 
+- date: 2014-12-20
+  band: The Kuhls
+  venue: Burlington Bar
+  city: Chicago, IL
+
 - date: 2014-11-14
   band: Peasantry
   venue: "Lilly's"
@@ -747,9 +844,6 @@
   band: The Alexis Gabriel Band
   venue: The Store
   city: Chicago, IL
-
-- date: 2014-10-16
-  band: The Kuhls
 
 - date: 2014-10-11
   band: Luke Henry
@@ -766,9 +860,24 @@
   venue: Underground Wonder Bar
   city: Chicago, IL
 
+- date: 2014-08-27
+  band: Peasantry
+  venue: Quenchers
+  city: Chicago, IL
+
 - date: 2014-08-21
   band: The Kuhls
   venue: Township
+  city: Chicago, IL
+
+- date: 2014-08-02
+  band: The Kuhls
+  venue: "Lilly's"
+  city: Chicago, IL
+
+- date: 2014-07-25
+  band: Luke Henry
+  venue: "Schuba's"
   city: Chicago, IL
 
 - date: 2014-07-16
@@ -776,9 +885,34 @@
   venue: Double Door
   city: Chicago, IL
 
+- date: 2014-06-25
+  band: The Kuhls
+  venue: "Schuba's"
+  city: Chicago, IL
+
+- date: 2014-06-21
+  band: Peasantry
+  venue: Quenchers
+  city: Chicago, IL
+
+- date: 2014-06-20
+  band: Peasantry
+  venue: Underground Wonder Bar
+  city: Chicago, IL
+
+- date: 2014-06-20
+  band: The Kuhls
+  venue: Underground Wonder Bar
+  city: Chicago, IL
+
 - date: 2014-06-11
   band: Luke Henry
   venue: The Whistler
+  city: Chicago, IL
+
+- date: 2014-05-17
+  band: Peasantry
+  venue: The Store
   city: Chicago, IL
 
 - date: 2014-04-12
@@ -792,6 +926,11 @@
 - date: 2014-03-29
   band: Peasantry
   venue: Abbey Pub
+  city: Chicago, IL
+
+- date: 2014-03-21
+  band: Luke Henry
+  venue: Firehaus
   city: Chicago, IL
 
 - date: 2014-02-26
@@ -814,8 +953,20 @@
   venue: "Lilly's"
   city: Chicago, IL
 
+- date: 2014-01-04
+  band: Sons of the West
+  venue: Treehouse Records
+  city: Chicago, IL
+
+- date: 2013-12-31
+  band: Sons of the West
+  venue: Burlington Bar
+  city: Chicago, IL
+
 - date: 2013-12-08
   band: Luke Henry
+  venue: a house show
+  city: Chicago, IL
 
 - date: 2013-11-09
   band: The Alexis Gabriel Band
@@ -827,6 +978,11 @@
   venue: Double Door
   city: Chicago, IL
 
+- date: 2013-11-01
+  band: Luke Henry
+  venue: a house show
+  city: Chicago, IL
+
 - date: 2013-10-15
   band: Luke Henry
   venue: Tonic Room
@@ -835,6 +991,11 @@
 - date: 2013-09-06
   band: The Kuhls
   venue: Empty Bottle
+  city: Chicago, IL
+
+- date: 2013-07-28
+  band: The Kuhls
+  venue: Jeffest
   city: Chicago, IL
 
 - date: 2013-07-12
@@ -877,6 +1038,16 @@
   venue: "Schuba's"
   city: Chicago, IL
 
+- date: 2013-04-27
+  band: Sons of the West
+  venue: Adler Planetarium
+  city: Chicago, IL
+
+- date: 2013-04-18
+  band: The Kuhls
+  venue: Burlington Bar
+  city: Chicago, IL
+
 - date: 2013-04-07
   band: Sons of the West
   venue: Cobra Lounge
@@ -890,8 +1061,23 @@
 - date: 2013-02-24
   band: Sons of the West
 
+- date: 2013-02-22
+  band: The Alexis Gabriel Band
+  venue: Underground Wonder Bar
+  city: Chicago, IL
+
+- date: 2013-02-16
+  band: The Mason Burrow Sound
+  venue: Shangriyama
+  city: Chicago, IL
+
 - date: 2013-01-25
   band: Sons of the West
+
+- date: 2013-01-18
+  band: The Mason Burrow Sound
+  venue: Ruckus Pizza
+  city: Chicago, IL
 
 - date: 2012-12-17
   band: Sons of the West
@@ -910,9 +1096,14 @@
 
 - date: 2012-12-01
   band: Sons of the West
+  venue: Cobra Lounge
+  city: Chicago, IL
 
 - date: 2012-11-17
   band: Sons of the West
+  venue: Public House
+  city: Milwaukee, WI
+  unsure: true
 
 - date: 2012-11-08
   band: Sons of the West
@@ -939,20 +1130,63 @@
 
 - date: 2012-09-27
   band: Sons of the West
+  venue: Shangriyama
+  city: Chicago, IL
 
 - date: 2012-09-27
   band: The Mason Burrow Sound
+  venue: Shangriyama
+  city: Chicago, IL
+
+- date: 2012-07-28
+  band: The Mason Burrow Sound
+  venue: Underground Wonder Bar
+  city: Chicago, IL
+
+- date: 2012-07-27
+  band: The Alexis Gabriel Band
+  venue: Underground Wonder Bar
+  city: Chicago, IL
+
+- date: 2012-06-30
+  band: The Alexis Gabriel Band
+  venue: Underground Wonder Bar
+  city: Chicago, IL
+
+- date: 2012-06-16
+  band: The Mason Burrow Sound
+  venue: Underground Wonder Bar
+  city: Chicago, IL
 
 - date: 2012-05-29
   band: Sons of the West
+  venue: Shangriyama
+  city: Chicago, IL
 
 - date: 2012-05-19
   band: Sons of the West
   venue: Beat Kitchen
   city: Chicago, IL
 
+- date: 2012-04-14
+  band: The Mason Burrow Sound
+  venue: "The Bird's Nest"
+  city: Chicago, IL
+
 - date: 2012-03-29
   band: Sons of the West
+  venue: Vision Nightclub
+  city: Chicago, IL
+
+- date: 2012-03-24
+  band: The Mason Burrow Sound
+  venue: Underground Wonder Bar
+  city: Chicago, IL
+
+- date: 2012-03-24
+  band: The Alexis Gabriel Band
+  venue: Underground Wonder Bar
+  city: Chicago, IL
 
 - date: 2012-03-22
   band: The Alexis Gabriel Band
@@ -961,6 +1195,13 @@
 
 - date: 2012-03-16
   band: Sons of the West
+  venue: Metropolis Coffee
+  city: Chicago, IL
+
+- date: 2012-02-19
+  band: The Alexis Gabriel Band
+  venue: Underground Wonder Bar
+  city: Chicago, IL
 
 - date: 2012-02-18
   band: The Mason Burrow Sound
@@ -972,9 +1213,14 @@
   venue: Beat Kitchen
   city: Chicago, IL
 
+- date: 2012-02-08
+  band: The Alexis Gabriel Band
+  venue: Tonic Room
+  city: Chicago, IL
+
 - date: 2012-01-20
   band: Sons of the West
-  venue: Metropolis
+  venue: Metropolis Coffee
   city: Chicago, IL
 
 - date: 2012-01-20
@@ -989,6 +1235,13 @@
 
 - date: 2011-11-18
   band: Sons of the West
+  venue: The Bishop
+  city: Bloomington, IN
+
+- date: 2011-11-04
+  band: Sons of the West
+  venue: "Reggie's"
+  city: Chicago, IL
 
 - date: 2011-10-21
   band: Sons of the West
@@ -1008,6 +1261,11 @@
   venue: Beat Kitchen
   city: Chicago, IL
 
+- date: 2011-05-25
+  band: The Down Feathers
+  venue: Double Door
+  city: Chicago, IL
+
 - date: 2011-02-21
   band: Sons of the West
 
@@ -1015,6 +1273,11 @@
   band: Sons of the West
   venue: US Beer Co.
   city: Chicago, IL
+
+- date: 2010-12-23
+  band: Sons of the West
+  venue: Ruby Tuesday
+  city: Columbus, OH
 
 - date: 2010-11-07
   band: Sons of the West
@@ -1028,6 +1291,7 @@
 
 - date: 2010-09-28
   band: Sons of the West
+  city: Chicago, IL
 
 - date: 2010-09-19
   band: Sons of the West
