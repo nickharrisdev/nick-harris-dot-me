@@ -6,6 +6,9 @@
 #   link:  optional, tickets or venue page
 #   post:  optional, the file name of a post in src/content/posts (without .md)
 #   unsure: optional, true when the venue is a best guess (shows "venue unconfirmed")
+#   sources: optional list of where the show came from (tweet links, "Facebook post
+#            YYYY-MM-DD"). Never shown on the site, but this repo is public, so use
+#            pointers, not quotes from private posts.
 #
 # Upcoming vs. past is worked out when the site builds; a nightly rebuild keeps it current.
 
@@ -383,6 +386,14 @@
   venue: a house show
   city: Chicago, IL
 
+- date: 2018-04-28
+  band: Luke Henry
+  venue: a house show
+  city: Chicago, IL
+  sources:
+    - "Instagram post 2018-04-27 (last rehearsal at the Irving Park house)"
+    - "Band from Nick's memory (2026-12-05)"
+
 - date: 2018-04-21
   band: The Obleeks
   venue: "Cole's Bar"
@@ -694,6 +705,13 @@
   venue: Empty Bottle
   city: Chicago, IL
 
+- date: 2015-11-14
+  band: The Obleeks
+  venue: Club Soda
+  city: Chicago, IL
+  sources:
+    - "Facebook post 2015-11-14"
+
 - date: 2015-11-12
   band: Mooner
   venue: Beat Kitchen
@@ -724,6 +742,14 @@
   band: Mooner
   venue: Replay Lounge
   city: Lawrence, KS
+
+- date: 2015-10-19
+  band: Mooner
+  venue: The Livery
+  city: St. Louis, MO
+  sources:
+    - "Facebook post 2015-09-16 (tour dates, billed at Melt)"
+    - "Facebook post 2015-10-19 (at the Livery)"
 
 - date: 2015-10-18
   band: Mooner
@@ -860,10 +886,33 @@
   venue: Abbey Pub
   city: Chicago, IL
 
+- date: 2014-10-10
+  band: The Kuhls
+  venue: Schuba's
+  city: Chicago, IL
+  sources:
+    - "https://x.com/i/status/520654961701822465"
+    - "https://x.com/i/status/520751550176952321"
+    - "Facebook post 2014-10-10"
+
 - date: 2014-09-12
   band: The Alexis Gabriel Band
   venue: Underground Wonder Bar
   city: Chicago, IL
+
+- date: 2014-09-06
+  band: The Kuhls
+  venue: Double Door
+  city: Chicago, IL
+  sources:
+    - "https://x.com/i/status/508659697709088770"
+
+- date: 2014-09-04
+  band: The Kuhls
+  venue: Underground Wonder Bar
+  city: Chicago, IL
+  sources:
+    - "https://x.com/i/status/507726035551404032"
 
 - date: 2014-08-27
   band: Peasantry
@@ -1014,6 +1063,22 @@
   venue: "Mother's"
   city: Chicago, IL
 
+- date: 2013-07-02
+  band: Sons of the West
+  venue: Double Door
+  city: Chicago, IL
+  sources:
+    - "https://x.com/i/status/350129970053513216"
+    - "https://x.com/i/status/352106044048150528"
+
+- date: 2013-06-30
+  band: The Kuhls
+  venue: Ultra Violet Petting Zoo, Paul Revere Park
+  city: Chicago, IL
+  sources:
+    - "Facebook post 2013-06-24"
+    - "Facebook event 2013-06-28: Chicago, I Love You & Do312 PRESENT: Ultra Violet Petting Zoo!"
+
 - date: 2013-06-20
   band: The Mason Burrow Sound
   venue: a house show
@@ -1024,6 +1089,13 @@
   venue: Underground Wonder Bar
   city: Chicago, IL
 
+- date: 2013-06-07
+  band: The Kuhls
+  venue: a house show
+  city: Chicago, IL
+  sources:
+    - "https://x.com/i/status/343204415131484161"
+
 - date: 2013-06-06
   band: Cyrus Goudarzi
   venue: Fizz
@@ -1033,6 +1105,15 @@
   band: Sons of the West
   venue: Lincoln Hall
   city: Chicago, IL
+
+- date: 2013-05-23
+  band: The Kuhls
+  venue: Riot Room
+  city: Kansas City, MO
+  sources:
+    - "https://x.com/i/status/337254460231393281"
+    - "https://x.com/i/status/337769003512655872"
+    - "Venue from Nick's memory, confirmed (2026-12-05)"
 
 - date: 2013-05-10
   band: The Kuhls
@@ -1176,16 +1257,34 @@
   venue: Underground Wonder Bar
   city: Chicago, IL
 
+- date: 2012-05-31
+  band: Sons of the West
+  venue: Chord On Blues
+  city: St. Charles, IL
+  sources:
+    - "https://x.com/i/status/208328100000436224"
+    - "Venue from Nick's memory, confirmed (2026-12-05)"
+
 - date: 2012-05-29
   band: Sons of the West
-  venue: Shangriyama
+  venue: Subterranean
   city: Chicago, IL
-  unsure: true
+  sources:
+    - "https://x.com/i/status/207558801237344256"
+    - "Nick confirmed Subterranean, not Shangriyama (2026-12-05)"
 
 - date: 2012-05-19
   band: Sons of the West
   venue: Beat Kitchen
   city: Chicago, IL
+
+- date: 2012-05-11
+  band: Sons of the West
+  venue: Goose Island
+  city: Chicago, IL
+  sources:
+    - "https://x.com/i/status/201034447469023233"
+    - "https://x.com/i/status/201163799020044289"
 
 - date: 2012-04-14
   band: The Mason Burrow Sound
@@ -1224,6 +1323,14 @@
   band: Sons of the West
   venue: The Jamquarters
   city: Chicago, IL
+
+- date: 2012-02-21
+  band: The Down Feathers
+  venue: Empty Bottle
+  city: Chicago, IL
+  sources:
+    - "https://x.com/i/status/172051047269928960"
+    - "Facebook event 2012-02-21: Buxton / The Down Feathers / Spells"
 
 - date: 2012-02-19
   band: The Alexis Gabriel Band
@@ -1325,10 +1432,32 @@
   venue: Beat Kitchen
   city: Chicago, IL
 
+- date: 2011-07-28
+  band: The Down Feathers
+  venue: Martyrs'
+  city: Chicago, IL
+  sources:
+    - "https://x.com/i/status/96745945496166400"
+
+- date: 2011-06-03
+  band: Sons of the West
+  venue: Reggie's
+  city: Chicago, IL
+  sources:
+    - "https://x.com/i/status/76810462318166016"
+
 - date: 2011-05-25
   band: The Down Feathers
   venue: Double Door
   city: Chicago, IL
+
+- date: 2011-03-24
+  band: Sons of the West
+  venue: Martyrs'
+  city: Chicago, IL
+  sources:
+    - "https://x.com/i/status/51026307882024960"
+    - "https://x.com/i/status/51333147899596800"
 
 - date: 2011-02-21
   band: Sons of the West
@@ -1364,7 +1493,12 @@
 
 - date: 2010-09-28
   band: Sons of the West
+  venue: DePaul University Student Center
   city: Chicago, IL
+  sources:
+    - "https://x.com/i/status/25836133613"
+    - "https://x.com/i/status/25754428185"
+    - "Facebook event 2010-09-28: Student Spotlight ft. Sons of the West"
 
 - date: 2010-09-19
   band: Sons of the West
@@ -1376,10 +1510,12 @@
   venue: "Miska's"
   city: Chicago, IL
 
-- date: 2010-07-11
+- date: 2010-07-10
   band: Sons of the West
   venue: Rumba Cafe
   city: Columbus, OH
+  sources:
+    - "https://x.com/i/status/18159176545"
 
 - date: 2010-04-18
   band: Sons of the West

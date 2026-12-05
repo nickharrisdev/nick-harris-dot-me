@@ -33,6 +33,9 @@ const shows = defineCollection({
     post: z.string().optional(),
     // true when the venue is a best guess; the site says "venue unconfirmed".
     unsure: z.boolean().optional(),
+    // Where the show came from: tweet links, or "Facebook post YYYY-MM-DD" pointing
+    // into Nick's exports. For reference only; never shown on the site.
+    sources: z.array(z.string()).optional(),
   }),
 });
 
