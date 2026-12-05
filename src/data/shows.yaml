@@ -1279,6 +1279,21 @@
   venue: Underground Wonder Bar
   city: Chicago, IL
 
+- date: 2012-07-22
+  band: The Mason Burrow Sound
+  venue: Reggie's
+  city: Chicago, IL
+  sources:
+    - "https://www.facebook.com/photo/?fbid=10151206787382039"
+    - "Gregg Midon Facebook photo post 2012-07-22"
+
+- date: 2012-07-18
+  band: The Mason Burrow Sound
+  venue: Bottom Lounge (Chicago magazine Stella Artois Summer Music Series)
+  city: Chicago, IL
+  sources:
+    - "Gregg Midon Facebook post 2012-07-17 (free show tomorrow 5:30-7:30, Bottom Lounge)"
+
 - date: 2012-06-30
   band: The Alexis Gabriel Band
   venue: Underground Wonder Bar
@@ -1366,6 +1381,13 @@
   venue: Metropolis Coffee
   city: Chicago, IL
   unsure: true
+
+- date: 2012-03-11
+  band: Sons of the West
+  venue: Reggie's
+  city: Chicago, IL
+  sources:
+    - "https://www.facebook.com/greggmidon/posts/314646481928509"
 
 - date: 2012-03-02
   band: Sons of the West
@@ -1482,6 +1504,22 @@
   venue: Shangriyama
   city: Chicago, IL
 
+- date: 2011-08-13
+  band: Sons of the West
+  venue: New Community Co-op
+  city: East Lansing, MI
+  sources:
+    - "Sons of the West Facebook page post 2011-08-15 (thanks to the New Community Coop)"
+    - "https://x.com/i/status/102158941240311808"
+    - "Date inferred: between the Landshark show (08-12) and the 08-15 thank-you"
+
+- date: 2011-08-12
+  band: Sons of the West
+  venue: Landshark
+  city: East Lansing, MI
+  sources:
+    - "Sons of the West Facebook page post 2011-08-11 (playing the Landshark tomorrow night)"
+
 - date: 2011-08-06
   band: Sons of the West
   venue: The Basement
@@ -1510,6 +1548,13 @@
   band: The Down Feathers
   venue: Double Door
   city: Chicago, IL
+
+- date: 2011-05-06
+  band: Sons of the West
+  venue: Uncle Fatty's
+  city: Chicago, IL
+  sources:
+    - "https://www.facebook.com/greggmidon/posts/pfbid0x5d86wBF5u5bAMiLkvgs67igZTRxCRxTCf3QvaQeD9jiAY5wNzF85qCBBhba4J4Hl"
 
 - date: 2011-03-24
   band: Sons of the West
