@@ -19,7 +19,7 @@ const latest = (await getReleases()).find((r) => r.data.role === "main");
     <h2 id="upcoming-heading">Upcoming shows</h2>
     {
       upcoming.length ? (
-        <ShowList shows={upcoming} />
+        <ShowList shows={upcoming} posters="open" />
       ) : (
         <p>Nothing on the calendar right now.</p>
       )

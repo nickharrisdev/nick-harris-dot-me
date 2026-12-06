@@ -15,7 +15,7 @@ const byYear = [...Map.groupBy(past, (s) => s.data.date.slice(0, 4))];
 
   <section class="box" aria-labelledby="upcoming-heading">
     <h2 id="upcoming-heading">Upcoming</h2>
-    {upcoming.length ? <ShowList shows={upcoming} /> : <p>Nothing on the calendar right now.</p>}
+    {upcoming.length ? <ShowList shows={upcoming} posters="open" /> : <p>Nothing on the calendar right now.</p>}
   </section>
 
   <section aria-labelledby="past-heading">

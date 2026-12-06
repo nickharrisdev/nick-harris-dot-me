@@ -1,14 +1,18 @@
 ---
 // "Mooner at Beat Kitchen, Chicago, IL". Venue and city are optional for old shows
 // where only the date is known. `unsure` marks a venue that's a best guess.
+// `with` lists the rest of the bill: "…, Chicago, IL, with Off Belay and Jessica Mindrum".
 interface Props {
   band: string;
   venue?: string;
   city?: string;
   link?: string;
   unsure?: boolean;
+  with?: string[];
 }
-const { band, venue, city, link, unsure } = Astro.props;
+const { band, venue, city, link, unsure, with: others } = Astro.props;
+// "A and B", "A, B, and C" (en-US list style uses the Oxford comma).
+const bill = others?.length ? new Intl.ListFormat("en-US", { type: "conjunction" }).format(others) : "";
 ---
 
 {band}
@@ -16,3 +20,4 @@ const { band, venue, city, link, unsure } = Astro.props;
 {!venue && link && <> (<a href={link}>details</a>)</>}
 {city && <>{venue ? "," : " in"} {city}</>}
 {venue && unsure && <> (venue unconfirmed)</>}
+{bill && <>, with {bill}</>}

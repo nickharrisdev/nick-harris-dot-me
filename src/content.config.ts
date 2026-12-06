@@ -24,9 +24,11 @@ const shows = defineCollection({
         id: slugify(String(s.date), s.band, s.venue ?? ""),
       })),
   }),
-  schema: z.object({
+  schema: ({ image }) => z.object({
     date: isoDate,
     band: z.string(),
+    // Other acts on the bill, in the order they're listed. Shown as "with A, B, and C".
+    with: z.array(z.string()).optional(),
     venue: z.string().optional(),
     city: z.string().optional(),
     link: z.url().optional(),
@@ -36,6 +38,17 @@ const shows = defineCollection({
     // Where the show came from: tweet links, or "Facebook post YYYY-MM-DD" pointing
     // into Nick's exports. For reference only; never shown on the site.
     sources: z.array(z.string()).optional(),
+    // A show poster: an image under src/assets/posters/ (path relative to this
+    // data file) and short alt text naming who's on it. Shown on the home page
+    // for upcoming shows, and behind a "poster" toggle everywhere else.
+    // `credit` is who made it, shown as "Poster by …".
+    poster: z
+      .object({
+        src: image(),
+        alt: z.string(),
+        credit: z.string().optional(),
+      })
+      .optional(),
   }),
 });
 

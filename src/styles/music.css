@@ -201,6 +201,34 @@ img {
   font-weight: 700;
 }
 
+/* Show posters: open on the home page, behind a toggle elsewhere */
+
+.poster summary {
+  cursor: pointer;
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+  width: max-content;
+}
+.poster[open] summary {
+  margin-bottom: 0.5rem;
+}
+.poster-image {
+  display: block;
+  width: max-content;
+  max-width: 100%;
+  margin-top: 0.5rem;
+}
+.poster-image img {
+  width: 100%;
+  max-width: 22.5rem;
+  border: 1px solid var(--rule);
+}
+.poster-credit {
+  margin: 0.25rem 0 0;
+  font-size: 0.875em;
+}
+
 /* Past shows, collapsed by year */
 
 .year {

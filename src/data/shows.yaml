@@ -6,6 +6,10 @@
 #   link:  optional, tickets or venue page
 #   post:  optional, the file name of a post in src/content/posts (without .md)
 #   unsure: optional, true when the venue is a best guess (shows "venue unconfirmed")
+#   with:  optional list of the other acts on the bill
+#   poster: optional { src, alt, credit }. src is a path from this file to an image in
+#           src/assets/posters/, e.g. ../assets/posters/2026-12-17-gman-tavern.jpg.
+#           credit (optional) is who made it, shown as "Poster by …".
 #   sources: optional list of where the show came from (tweet links, "Facebook post
 #            YYYY-MM-DD"). Never shown on the site, but this repo is public, so use
 #            pointers, not quotes from private posts.
@@ -17,6 +21,12 @@
   venue: Gman Tavern
   city: Chicago, IL
   link: https://www.etix.com/ticket/p/46897526/
+  with:
+    - Off Belay
+    - Jessica Mindrum
+  poster:
+    src: ../assets/posters/2026-12-17-gman-tavern.jpg
+    alt: "Poster for Nick Harris, Off Belay, and Jessica Mindrum at Gman Tavern, Thursday, December 17. A winter village scene under an orange sun."
 
 - date: 2026-08-29
   band: Lee Ketch
@@ -136,6 +146,9 @@
   venue: California Clipper
   city: Chicago, IL
   link: https://californiaclipper.com/
+  poster:
+    src: ../assets/posters/2024-11-16-california-clipper.jpg
+    alt: "Poster with a red and green quilt star for Joel Sires, Steve Slagg, and Holy Joke at the California Clipper, November 16, 6 PM doors, $5 cover, 21 and over."
 
 - date: 2024-09-26
   band: Lee Ketch
@@ -166,6 +179,9 @@
   venue: Fallen Log
   city: Chicago, IL
   link: https://kitchen17.com/events/
+  poster:
+    src: ../assets/posters/2024-06-01-fallen-log.jpg
+    alt: "Woodcut-style poster for the Lee Ketch Spiritual Milk for American Babes release show with Alta Vista and Arlo Loma, June 1, 2024, at Fallen Log, $12 cover, over an old engraving of a crowd."
 
 - date: 2024-04-26
   band: Mooner
@@ -178,6 +194,9 @@
   venue: Schuba's
   city: Chicago, IL
   link: https://lh-st.com/shows/01-06-2024-the-vulgar-boatmen/
+  poster:
+    src: ../assets/posters/2024-01-06-schubas.jpg
+    alt: "Poster for Young Man in a Hurry at Schubas, 01/06/2024, doors 7:30, show 8, supporting The Vulgar Boatmen, over a faded photo of the four band members."
 
 - date: 2023-12-02
   band: Young Man in a Hurry
@@ -196,6 +215,9 @@
   venue: Constellation
   city: Chicago, IL
   link: https://constellation-chicago.com/seetickets-event/ymiah-with-jason-stein/
+  poster:
+    src: ../assets/posters/2023-10-14-constellation.jpg
+    alt: "Poster for Young Man in a Hurry with Jason Stein at Constellation, Saturday, Oct 14, 8:30 PM, with a photo of a man standing next to a glass sculpture."
 
 - date: 2023-07-28
   band: Steve Slagg
@@ -214,6 +236,9 @@
   venue: Burlington Bar
   city: Chicago, IL
   link: http://www.theburlingtonbar.com/
+  poster:
+    src: ../assets/posters/2023-02-23-burlington.jpg
+    alt: "Pixel-art poster of a sea monster's green tentacles pulling down a boat: Steve Slagg, Mitch Mead, and DPCD, 8 PM doors, 9 PM show, 2/23 at the Burlington."
 
 - date: 2022-11-11
   band: Young Man in a Hurry
@@ -232,6 +257,9 @@
   venue: Bucktown Arts Fest
   city: Chicago, IL
   link: https://www.bucktownartsfest.com/
+  poster:
+    src: ../assets/posters/2022-08-27-bucktown-arts-fest.jpg
+    alt: "Painted poster for the 35th Bucktown Arts Fest, August 27 and 28, 11 AM to 7 PM, free, with a red biplane flying over the neighborhood's rooftops."
 
 - date: 2022-08-21
   band: Mooner
@@ -256,12 +284,18 @@
   venue: Elmhurst Hall
   city: Elmhurst, IL
   link: https://elmhursthall.com/event/young-man-in-a-hurry/
+  poster:
+    src: ../assets/posters/2022-04-07-elmhurst-hall.jpg
+    alt: "Poster for Young Man in a Hurry and Sydny August at Elmhurst Hall, 04/07/22, 8:00 PM, free show, with a photo of the band and a portrait of Sydny August."
 
 - date: 2022-03-22
   band: Young Man in a Hurry
   venue: Golden Dagger
   city: Chicago, IL
   link: https://do312.com/events/2022/3/22/young-man-in-a-hurry-em-spel-tickets
+  poster:
+    src: ../assets/posters/2022-03-22-golden-dagger.jpg
+    alt: "Pink and purple graphic reading \"Tonight at Golden Dagger Chi\" over a photo of the band playing under blue lights, signed \"young man in a hurry and em spel\" in script."
 
 - date: 2022-03-11
   band: Lee Ketch
@@ -286,6 +320,9 @@
   venue: Schuba's
   city: Chicago, IL
   link: https://lh-st.com/shows/02-10-2022-young-man-in-a-hurry/
+  poster:
+    src: ../assets/posters/2022-02-10-schubas.jpg
+    alt: "Pink and purple poster for the Young Man in a Hurry Other People album release show at Schubas, 02/10/2022, 7:30 PM, with Otherpeace, over a photo of the band."
 
 - date: 2021-09-23
   band: Young Man in a Hurry
@@ -310,6 +347,9 @@
   band: Mooner
   venue: Montrose Saloon
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2019-09-05-montrose-saloon.jpg
+    alt: "Black and white poster for Mooner, Contorno, and Chris Rawlins at Montrose Saloon, Sept 5th 2019, with a drawing of a woman at a piano."
 
 - date: 2019-07-14
   band: Young Man in a Hurry
@@ -320,21 +360,39 @@
   band: Young Man in a Hurry
   venue: "Schuba's"
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2019-06-11-schubas.jpg
+    alt: "Poster for Impulsive Hearts, The Canvas People, and Young Man in a Hurry at Schubas Tavern, 6/11, over orange flowers."
 
 - date: 2019-05-11
   band: Mooner
   venue: "Cole's Bar"
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2019-05-11-coles.jpg
+    alt: "Black and white poster for Cosmic America at Cole's Bar with Mooner, Union Specific, and Cass Cwik, May 11th, 2019, free. A drawing of the back of a jacket with a cactus and flames."
 
 - date: 2019-02-09
   band: Young Man in a Hurry
   venue: Cafe Mustache
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2019-02-09-cafe-mustache.jpg
+    alt: "Brown poster for Young Man in a Hurry with Angela James at Cafe Mustache, Sat 2/9/19, 9 PM, with a mustache logo."
 
 - date: 2019-01-13
   band: Luke Henry
   venue: Sleeping Village
   city: Chicago, IL
+
+- date: 2019-01-12
+  band: Young Man in a Hurry
+  with: [The Vulgar Boatmen]
+  venue: "Schuba's"
+  city: Chicago, IL
+  sources:
+    - "Instagram story 2019-01-09 (we open for the Vulgar Boatmen Saturday at Schubas)"
+    - "Instagram story 2019-01-12 (show poster: tonight, 7 PM)"
 
 - date: 2018-12-14
   band: Luke Henry
@@ -345,11 +403,17 @@
   band: Young Man in a Hurry
   venue: The Hungry Brain
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2018-11-16-hungry-brain.jpg
+    alt: "Poster for Young Man in a Hurry at the Hungry Brain, Nov. 16, 2018, 8:30 PM, with special guest Luke Henry. A photo of the four band members in front of a doorway."
 
 - date: 2018-11-16
   band: Luke Henry
   venue: The Hungry Brain
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2018-11-16-hungry-brain.jpg
+    alt: "Poster for Young Man in a Hurry at the Hungry Brain, Nov. 16, 2018, 8:30 PM, with special guest Luke Henry. A photo of the four band members in front of a doorway."
 
 - date: 2018-10-20
   band: Luke Henry
@@ -361,10 +425,24 @@
   venue: VCR
   city: Chicago, IL
 
+- date: 2018-09-13
+  band: Luke Henry
+  with: [Paul Moody & the Revelators, Anna Agosta]
+  venue: "Schuba's"
+  city: Chicago, IL
+  sources:
+    - "Instagram post 2018-09-13 (show poster)"
+  poster:
+    src: ../assets/posters/2018-09-13-schubas.jpg
+    alt: "Poster for Paul Moody and the Revelators at Schubas, 09/13/18, 8:30 PM, with Luke Henry and Anna Agosta, over a photo of a road winding through hills."
+
 - date: 2018-08-04
   band: Mooner
   venue: Beat Kitchen
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2018-08-04-beat-kitchen.jpg
+    alt: "Black and white poster for Mooner's Satisfaction-Promise album release at Beat Kitchen, August 4th, 2018, 8 PM, with Mawrcrest, Old Joy, and Henry True."
 
 - date: 2018-07-09
   band: Luke Henry
@@ -406,11 +484,17 @@
   band: Luke Henry
   venue: The Hungry Brain
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2018-02-03-hungry-brain.jpg
+    alt: "Green poster for Minor Moon and Luke Henry at the Hungry Brain, Saturday, February 3rd, 2018, free, over a close-up of an eye."
 
 - date: 2018-01-27
   band: The Obleeks
   venue: Uncommon Ground
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2018-01-27-uncommon-ground.jpg
+    alt: "Black and white poster for Phil Angotti and The Obleeks at Uncommon Ground, Jan 27, 2018, 8 PM, drawn around a black vintage car."
 
 - date: 2018-01-20
   band: The Obleeks
@@ -422,22 +506,34 @@
   venue: Cole's Bar
   city: Chicago, IL
   link: https://www.setlist.fm/setlists/the-obleeks-3cdc923.html
+  poster:
+    src: ../assets/posters/2017-12-01-coles.jpg
+    alt: "Black and white poster for Laverne, The Obleeks, and Korean Jeans at Cole's, Dec 1st, free, around a drawing of a grumpy man's face."
 
 - date: 2017-11-18
   band: Luke Henry
   venue: Co-Prosperity
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2017-11-18-co-prosperity.jpg
+    alt: "Woodtype poster for a Saturday Showcase with Cass Cwik and band, Belladonna Head, and Luke Henry and Hunnybear at Co-Prosperity Sphere, Saturday, November 18, 8 PM to midnight, $5."
 
 - date: 2017-11-10
   band: Luke Henry
   venue: The Hideout
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2017-11-10-hideout.jpg
+    alt: "Pink poster for Luke Henry, Scott Hirsch, and Minor Moon at the Hideout, November 10, $10, with a black and white photo of leaves."
 
 - date: 2017-10-23
   band: The Obleeks
   venue: Schuba's
   city: Chicago, IL
   link: https://thetotalscene.blogspot.com/2017/10/chicago-band-obleeks-releases-debut.html
+  poster:
+    src: ../assets/posters/2017-10-23-schubas.jpg
+    alt: "Poster for Terriers and The Obleeks record releases with Dan Durley at Schubas Tavern, Monday, October 23rd, free. Two birds on lily stems under a full moon."
 
 - date: 2017-10-18
   band: Ricky Mirage
@@ -448,16 +544,26 @@
   band: Young Man in a Hurry
   venue: The Hideout
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2017-09-19-hideout.jpg
+    alt: "Poster for Young Man in a Hurry at the Hideout, Sept. 19, 2017, 9 PM. A figure with a flaming head stands in front of a curtain of lights."
+    credit: "@futurebaron"
 
 - date: 2017-09-13
   band: Luke Henry
   venue: Empty Bottle
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2017-09-13-empty-bottle.jpg
+    alt: "Poster for Widowspeak and Clearance with Luke Henry at the Empty Bottle, 9/13/17, over a gray topographic map."
 
 - date: 2017-09-02
   band: Ricky Mirage
   venue: Cafe Mustache
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2017-09-02-cafe-mustache.jpg
+    alt: "Poster for Easy Habits, Ricky Mirage, and Mia Joy at Cafe Mustache, September 2, 9 PM, over gummy bears, with Willy Wonka holding a mushroom umbrella."
 
 - date: 2017-07-25
   band: Luke Henry
@@ -471,11 +577,28 @@
   band: Ricky Mirage
   venue: Quenchers
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2017-07-15-quenchers.jpg
+    alt: "Hand-drawn poster for Riley and Howe, Ricky Mirage, Sleudge, and Rocket X-M at Quenchers, July 15th, 9 PM, $6 advance or $8 day of."
 
 - date: 2017-06-24
   band: Mooner
   venue: The Hideout
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2017-06-24-hideout.jpg
+    alt: "Poster for Daniel Knox with special guest Mooner at The Hideout, June 24th, presented by CHIRP Radio, with an illustration of a storefront and a traffic light."
+
+- date: 2017-06-17
+  band: Luke Henry
+  with: [Faux Furrs, The Voluptuals, Crosstown]
+  venue: a DIY space on Grand Ave
+  city: Chicago, IL
+  sources:
+    - "Instagram post 2017-06-17 (show poster: Faux Furrs record release)"
+  poster:
+    src: ../assets/posters/2017-06-17-faux-furrs-release.jpg
+    alt: "Poster for the Faux Furrs record release with The Voluptuals, Crosstown, and Luke Henry and Hunnybear, Saturday 6/17/17, 8 PM, $5 donation, over a pink halftone photo of furry legs."
 
 - date: 2017-06-10
   band: Luke Henry
@@ -504,6 +627,9 @@
   band: Ricky Mirage
   venue: The Mutiny
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2017-05-05-mutiny.jpg
+    alt: "Retro cartoon poster for Jogford, Lucky Eddie, Ricky Mirage, and Pledge Drive, May 5th at the Mutiny."
 
 - date: 2017-04-11
   band: Ricky Mirage
@@ -533,6 +659,9 @@
   venue: Burlington Bar
   city: Chicago, IL
   unsure: true
+  poster:
+    src: ../assets/posters/2017-02-04-burlington.jpg
+    alt: "Poster listing Tina Sparkle, Ricky Mirage, Che Arthur, and Sam Vicari, Saturday 02.04.17, 9 PM, at The Burlington, framed by dots."
 
 - date: 2017-01-07
   band: The Obleeks
@@ -560,6 +689,10 @@
   band: Ricky Mirage
   venue: "Schuba's"
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2016-12-07-schubas.jpg
+    alt: "Hand-lettered poster for Homeshake, Paul Cherry, and Ricky Mirage at Schubas, Dec 7th, 8 PM, $12, 18 and over, with a cartoon frog smoking."
+    credit: "Brooke Lord"
 
 - date: 2016-11-30
   band: Luke Henry
@@ -570,6 +703,10 @@
   band: Luke Henry
   venue: "Schuba's"
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2016-10-25-schubas.jpg
+    alt: "Hand-lettered poster for 100% Off Bands at Schubas, 10/25: Luke Henry with Wedding Photography and Lander. A baby's face peeks out of a purple flower."
+    credit: "Nick Harris"
 
 - date: 2016-10-10
   band: Luke Henry
@@ -580,6 +717,9 @@
   band: Ricky Mirage
   venue: The Mutiny
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2016-10-07-mutiny.jpg
+    alt: "Neon green and purple poster for Cass Cwik, Electric Sheep, and Ricky Mirage at the Mutiny, Oct 7, free, with a blue pin-up figure."
 
 - date: 2016-10-01
   band: Ricky Mirage
@@ -588,6 +728,22 @@
   sources:
     - "Facebook and Instagram posts 2016-09-05 (first Ricky Mirage full-band show, 10/1 at Situations in Logan Square)"
     - "Facebook and Instagram posts 2016-09-30 (at Situations around 9pm)"
+  poster:
+    src: ../assets/posters/2016-10-01-situations.jpg
+    alt: "Poster of two dancing cartoon bananas: Pleasures from the Rio, Ricky Mirage, Saturday, Oct. first, 9 PM at Situations, $5."
+    credit: "@sshelbyy"
+
+- date: 2016-09-27
+  band: The Obleeks
+  with: [The World, Bruised, Warmth]
+  venue: Weenie Hut
+  city: Chicago, IL
+  sources:
+    - "Facebook post 2016-09-26 (fun show tomorrow at Weenie Hut)"
+    - "Instagram post 2016-09-26 (show flyer)"
+  poster:
+    src: ../assets/posters/2016-09-27-weenie-hut.jpg
+    alt: "Black and white flyer of a mid-century living room with a hand-lettered banner: The World (Oakland), Obleeks, Bruised, Warmth, Weenie Hut, 9/27, 7 PM, $7, be cool."
 
 - date: 2016-09-18
   band: Ricky Mirage
@@ -647,6 +803,9 @@
   band: Mooner
   venue: Subterranean
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2016-07-14-subterranean.jpg
+    alt: "Black and white poster for a Powerpop Showcase at Subterranean, July 14th, 7:30 PM, with Twins, Mooner, and Arts and Letters. A drawing of a long-haired guitarist under a sign."
 
 - date: 2016-07-02
   band: Luke Henry
@@ -663,16 +822,26 @@
   band: Peasantry
   venue: Quenchers
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2016-05-04-quenchers.jpg
+    alt: "Star Wars themed poster for Peasantry at Kwenchers, May the 4th be with you, with an embossed black and white portrait of Princess Leia."
 
 - date: 2016-04-16
   band: Peasantry
   venue: "Cole's Bar"
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2016-04-16-coles.jpg
+    alt: "Orange, black, and teal collage poster for Peasantry, Brendan and the Blue Jackets, and Krayola at Cole's, April 16."
 
 - date: 2016-04-08
   band: Peasantry
   venue: The Store
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2016-04-08-the-store.jpg
+    alt: "Ransom-note style collage poster for Peasantry, El Greco Explosive, and Rev Gusto, a free show at The Store on Halsted, April 8."
+    credit: "Cyrus"
 
 - date: 2016-04-02
   band: El Greco Explosive
@@ -683,16 +852,25 @@
   band: Peasantry
   venue: "Schuba's"
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2016-03-22-schubas.jpg
+    alt: "Poster for 100% Off Bands, a series of free local shows at Schubas, Tuesday, March 22, 2016, with The Hanging Gardens, Peasantry, and The Voluptuals."
 
 - date: 2016-03-13
   band: Mooner
   venue: Burlington Bar
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2016-03-11-twins-mooner-tour.jpg
+    alt: "Poster for the Twins and Mooner Deep Fried Midnight Tour midwest layover: March 11 High Dive, Milwaukee; March 12 Lyric Room, Green Bay; March 13 Burlington, Chicago. Four band members stand in a bare winter field."
 
 - date: 2016-03-12
   band: Mooner
   venue: Lyric Room
   city: Green Bay, WI
+  poster:
+    src: ../assets/posters/2016-03-11-twins-mooner-tour.jpg
+    alt: "Poster for the Twins and Mooner Deep Fried Midnight Tour midwest layover: March 11 High Dive, Milwaukee; March 12 Lyric Room, Green Bay; March 13 Burlington, Chicago. Four band members stand in a bare winter field."
 
 - date: 2016-03-11
   band: Mooner
@@ -701,6 +879,9 @@
   sources:
     - "Mooner website show list (moonerband.com), checked 2026-12-05"
     - "Facebook event 2016-03-11: Trolley, Mooner, Appleseeds & Twins"
+  poster:
+    src: ../assets/posters/2016-03-11-twins-mooner-tour.jpg
+    alt: "Poster for the Twins and Mooner Deep Fried Midnight Tour midwest layover: March 11 High Dive, Milwaukee; March 12 Lyric Room, Green Bay; March 13 Burlington, Chicago. Four band members stand in a bare winter field."
 
 - date: 2016-03-07
   band: Peasantry
@@ -709,9 +890,14 @@
 
 - date: 2016-02-24
   band: Peasantry
-  venue: Club Soda
+  with: [Rev Gusto, El Greco Explosive]
+  venue: Quenchers
   city: Chicago, IL
-  unsure: true
+  sources:
+    - "Instagram post 2016-02-24 (show poster: Quenchers Saloon, Wed Feb 24)"
+  poster:
+    src: ../assets/posters/2016-02-24-quenchers.jpg
+    alt: "Poster for Peasantry, Rev Gusto, and El Greco Explosive at Quenchers Saloon, Wednesday, February 24, 9 PM doors, 21 and over, with a photo of Batgirl on a red background."
 
 - date: 2016-02-20
   band: Mooner
@@ -769,26 +955,41 @@
   band: Mooner
   venue: Linneman's Riverwest Inn
   city: Milwaukee, WI
+  poster:
+    src: ../assets/posters/2015-10-17-mooner-midwestern-tour.jpg
+    alt: "Black and white poster for Mooner's Masterpiece Midwestern Tour, with a drawing of a heart in a picture frame. Dates: 10/17 Columbus, 10/18 Bloomington, 10/19 St. Louis, 10/20 Lawrence, 10/21 Cedar Falls, 10/22 Minneapolis, 10/23 Green Bay, 10/24 Milwaukee."
 
 - date: 2015-10-23
   band: Mooner
   venue: Gasoline
   city: Green Bay, WI
+  poster:
+    src: ../assets/posters/2015-10-17-mooner-midwestern-tour.jpg
+    alt: "Black and white poster for Mooner's Masterpiece Midwestern Tour, with a drawing of a heart in a picture frame. Dates: 10/17 Columbus, 10/18 Bloomington, 10/19 St. Louis, 10/20 Lawrence, 10/21 Cedar Falls, 10/22 Minneapolis, 10/23 Green Bay, 10/24 Milwaukee."
 
 - date: 2015-10-22
   band: Mooner
   venue: Kitty Cat Klub
   city: Minneapolis, MN
+  poster:
+    src: ../assets/posters/2015-10-22-kitty-cat-klub.jpg
+    alt: "Poster for Fury Things, Mooner, and Ruben Flasher at Kitty Cat Klub, 10/22. A pink and blue line drawing of a cartoon woman wearing pearls."
 
 - date: 2015-10-21
   band: Mooner
   venue: Octopus
   city: Cedar Falls, IA
+  poster:
+    src: ../assets/posters/2015-10-17-mooner-midwestern-tour.jpg
+    alt: "Black and white poster for Mooner's Masterpiece Midwestern Tour, with a drawing of a heart in a picture frame. Dates: 10/17 Columbus, 10/18 Bloomington, 10/19 St. Louis, 10/20 Lawrence, 10/21 Cedar Falls, 10/22 Minneapolis, 10/23 Green Bay, 10/24 Milwaukee."
 
 - date: 2015-10-20
   band: Mooner
   venue: Replay Lounge
   city: Lawrence, KS
+  poster:
+    src: ../assets/posters/2015-10-17-mooner-midwestern-tour.jpg
+    alt: "Black and white poster for Mooner's Masterpiece Midwestern Tour, with a drawing of a heart in a picture frame. Dates: 10/17 Columbus, 10/18 Bloomington, 10/19 St. Louis, 10/20 Lawrence, 10/21 Cedar Falls, 10/22 Minneapolis, 10/23 Green Bay, 10/24 Milwaukee."
 
 - date: 2015-10-19
   band: Mooner
@@ -797,16 +998,25 @@
   sources:
     - "Facebook post 2015-09-16 (tour dates, billed at Melt)"
     - "Facebook post 2015-10-19 (at the Livery)"
+  poster:
+    src: ../assets/posters/2015-10-17-mooner-midwestern-tour.jpg
+    alt: "Black and white poster for Mooner's Masterpiece Midwestern Tour, with a drawing of a heart in a picture frame. Dates: 10/17 Columbus, 10/18 Bloomington, 10/19 St. Louis, 10/20 Lawrence, 10/21 Cedar Falls, 10/22 Minneapolis, 10/23 Green Bay, 10/24 Milwaukee."
 
 - date: 2015-10-18
   band: Mooner
   venue: Root Cellar Lounge
   city: Bloomington, IN
+  poster:
+    src: ../assets/posters/2015-10-17-mooner-midwestern-tour.jpg
+    alt: "Black and white poster for Mooner's Masterpiece Midwestern Tour, with a drawing of a heart in a picture frame. Dates: 10/17 Columbus, 10/18 Bloomington, 10/19 St. Louis, 10/20 Lawrence, 10/21 Cedar Falls, 10/22 Minneapolis, 10/23 Green Bay, 10/24 Milwaukee."
 
 - date: 2015-10-17
   band: Mooner
   venue: Rumba Cafe
   city: Columbus, OH
+  poster:
+    src: ../assets/posters/2015-10-17-mooner-midwestern-tour.jpg
+    alt: "Black and white poster for Mooner's Masterpiece Midwestern Tour, with a drawing of a heart in a picture frame. Dates: 10/17 Columbus, 10/18 Bloomington, 10/19 St. Louis, 10/20 Lawrence, 10/21 Cedar Falls, 10/22 Minneapolis, 10/23 Green Bay, 10/24 Milwaukee."
 
 - date: 2015-10-16
   band: Sons of the West
@@ -878,6 +1088,10 @@
   band: The Obleeks
   venue: Club Soda
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2015-04-17-club-soda.jpg
+    alt: "Retro poster reading \"Enjoy The Rubs, El Greco Explosive, The Obleeks at Club Soda,\" April 17, with a smiling man rising out of an ice cream soda."
+    credit: "Louis Capozzoli"
 
 - date: 2015-04-15
   band: El Greco Explosive
@@ -893,6 +1107,9 @@
   band: Sons of the West
   venue: Emporium
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2015-03-18-emporium.jpg
+    alt: "Poster for Sons of the West at Emporium with Roach Beach and Big Joy, Wednesday, March 18, drawn as a vintage arcade facade."
 
 - date: 2015-03-13
   band: The Obleeks
@@ -916,16 +1133,28 @@
   band: Peasantry
   venue: "Lilly's"
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2014-11-14-lillys.jpg
+    alt: "Pink and purple poster reading \"i love the '90s\": Peasantry and The Kuhls at Lilly's, 10 PM, 11.14.2014, 21 and over, $6 cover, featuring a special '90s tribute."
+    credit: "Hannah Black"
 
 - date: 2014-10-31
   band: Peasantry
   venue: The Store
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2014-10-31-the-store.jpg
+    alt: "Hand-drawn Halloween poster for Songs from the Crypt at The Store, Friday, October 31, 9 PM, a free show with The Alexis Gabriel Band and Peasantry. A skeleton in a top hat with a cat and a jack-o'-lantern."
+    credit: "@miriamzora"
 
 - date: 2014-10-31
   band: The Alexis Gabriel Band
   venue: The Store
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2014-10-31-the-store.jpg
+    alt: "Hand-drawn Halloween poster for Songs from the Crypt at The Store, Friday, October 31, 9 PM, a free show with The Alexis Gabriel Band and Peasantry. A skeleton in a top hat with a cat and a jack-o'-lantern."
+    credit: "@miriamzora"
 
 - date: 2014-10-11
   band: Luke Henry
@@ -945,6 +1174,9 @@
     - "https://x.com/i/status/520654961701822465"
     - "https://x.com/i/status/520751550176952321"
     - "Facebook post 2014-10-10"
+  poster:
+    src: ../assets/posters/2014-10-10-schubas.jpg
+    alt: "Poster for Tom Schraeder and His Ego's Gush EP release at Schubas Tavern, 10/10, with special guests The Kuhls and Ryan Joseph Anderson, over a starry galaxy."
 
 - date: 2014-09-12
   band: The Alexis Gabriel Band
@@ -989,6 +1221,9 @@
   band: Sons of the West
   venue: Double Door
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2014-07-16-double-door.jpg
+    alt: "Poster for Union Specific, Sons of the West, Jose and the Wastemen, and Afro Fuzz at Double Door, Wednesday 7/16. A collage of a cowboy raising his hat above a red rooster."
 
 - date: 2014-06-25
   band: The Kuhls
@@ -1014,6 +1249,17 @@
   band: Luke Henry
   venue: The Whistler
   city: Chicago, IL
+
+- date: 2014-05-29
+  band: Peasantry
+  venue: Elbo Room
+  city: Chicago, IL
+  sources:
+    - "Instagram post 2014-05-29 (Peasantry posters, Elbo Room tonight)"
+  poster:
+    src: ../assets/posters/2014-05-29-elbo-room.jpg
+    alt: "Green screen-printed poster for Peasantry at the Elbo Room, Thursday 5/29, 8:30, $9 cover, with a hand pointing a key."
+    credit: "Corey Toyama"
 
 - date: 2014-05-17
   band: Peasantry
@@ -1050,6 +1296,10 @@
   band: Sons of the West
   venue: Lincoln Hall
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2014-02-26-lincoln-hall.jpg
+    alt: "Poster for Sons of the West at Lincoln Hall, Feb 26. Swirling hand-drawn lettering above a mermaid's scaly tail."
+    credit: "Corey Toyama"
 
 - date: 2014-02-22
   band: Peasantry
@@ -1129,6 +1379,9 @@
   band: Sons of the West
   venue: "Mother's"
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2013-07-11-mothers.jpg
+    alt: "Poster for Sons of the West, Norman Toronto and His Band, Bummer, and The Lucky Dutch at Mother's, July 11, 2013. A drawing of a swordfish curled into a spiral on pale blue."
 
 - date: 2013-07-02
   band: Sons of the West
@@ -1206,6 +1459,9 @@
   band: The Kuhls
   venue: Burlington Bar
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2013-04-18-burlington.jpg
+    alt: "Poster for Scotland Yard Gospel Choir, The Kuhls, and Rivals of the Peacemaker at The Burlington, Thursday, April 18, under a drawing of a vintage car."
 
 - date: 2013-04-07
   band: Sons of the West
@@ -1223,6 +1479,9 @@
   city: Chicago, IL
   sources:
     - "Sons of the West Facebook page post 2013-02-20"
+  poster:
+    src: ../assets/posters/2013-02-24-empty-bottle.jpg
+    alt: "Poster for Sons of the West and Property of Saints at The Empty Bottle, Feb 24, $3. A drawing of a climber in a red coat on a yellow background."
 
 - date: 2013-02-22
   band: The Alexis Gabriel Band
@@ -1405,6 +1664,9 @@
   band: Sons of the West
   venue: Vision Nightclub
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2012-03-29-vision.jpg
+    alt: "Poster for Live in the Dome at Vision Nightclub, Thursday, March 29, plus Sons of the West, with a photo of a band on stage."
 
 - date: 2012-03-24
   band: The Mason Burrow Sound
@@ -1488,15 +1750,20 @@
   venue: Metropolis Coffee
   city: Chicago, IL
 
-- date: 2012-01-14
+- date: 2012-01-13
   band: Sons of the West
   venue: "Cole's Bar"
   city: Chicago, IL
+  sources:
+    - "Sons of the West Facebook photo 2012-01-04 (band shirts: Friday 1/13, 10 PM, free show at Cole's Bar)"
 
 - date: 2011-12-21
   band: Sons of the West
   venue: "Martyrs'"
   city: Chicago, IL
+  poster:
+    src: ../assets/posters/2011-12-21-martyrs.jpg
+    alt: "Poster for Sons of the West at Martyrs', Wednesday 12/21, 8 PM, $7. A photo of an empty L train platform with the band name across a blue stripe."
 
 - date: 2011-12-10
   band: Sons of the West
@@ -1618,6 +1885,9 @@
   sources:
     - "https://x.com/i/status/51026307882024960"
     - "https://x.com/i/status/51333147899596800"
+  poster:
+    src: ../assets/posters/2011-03-24-martyrs.jpg
+    alt: "Yellow poster for the RethinkPopMusic SXSW Tour at Martyrs' on March 24, with Village, The Yes Way, Sons of the West, and The Black Fortys."
 
 - date: 2011-03-19
   band: The Down Feathers

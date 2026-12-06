@@ -2,11 +2,14 @@
 import type { CollectionEntry } from "astro:content";
 import { formatShowDate } from "../lib/dates";
 import ShowLine from "./ShowLine.astro";
+import ShowPoster from "./ShowPoster.astro";
 
 interface Props {
   shows: CollectionEntry<"shows">[];
+  /** "open" shows posters outright (home page); "toggle" hides them behind a toggle. */
+  posters?: "toggle" | "open";
 }
-const { shows } = Astro.props;
+const { shows, posters = "toggle" } = Astro.props;
 ---
 
 <ul class="shows">
@@ -23,6 +26,13 @@ const { shows } = Astro.props;
             {" "}
             · <a href={`/music/posts/${data.post}`}>show notes</a>
           </>
+        )}
+        {data.poster && (
+          <ShowPoster
+            poster={data.poster}
+            label={`${data.band}${data.venue ? ` at ${data.venue}` : ""}`}
+            mode={posters}
+          />
         )}
       </li>
     ))
