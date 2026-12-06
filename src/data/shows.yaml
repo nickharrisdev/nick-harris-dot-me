@@ -30,21 +30,30 @@
 
 - date: 2026-08-29
   band: Lee Ketch
+  with: [Sewingneedle, Options, Mitar + William Covert]
   venue: ALL WAYS Art Gallery
   city: Fox River Grove, IL
   link: https://www.allwaysartgallery.com/
+  sources:
+    - "Instagram story 2026-08-27 (flyer with lineup)"
 
 - date: 2026-03-07
   band: Mooner
+  with: [Bad Posture Club, Sick Day, Sam Gelband]
   venue: Bim Bom Studios
   city: Chicago, IL
   link: https://www.bimbomstudios.com/calendar/mooner-sick-day-bad-posture-club-sam-gelband
+  sources:
+    - "Instagram story 2026-03-02 (flyer with lineup)"
 
 - date: 2025-12-15
   band: Mooner
+  with: [Toddo, Kate Renegade, Denzil Leach]
   venue: Burlington Bar
   city: Chicago, IL
   link: https://www.theburlingtonbar.com/
+  sources:
+    - "Instagram story 2025-12-12 (flyer with lineup)"
 
 - date: 2025-12-07
   band: Young Man in a Hurry
@@ -60,9 +69,12 @@
 
 - date: 2025-10-14
   band: Steve Slagg
+  with: [Marian Runk, Contorno]
   venue: The Hideout
   city: Chicago, IL
   link: https://hideoutchicago.com/event/steve-slagg-marian-runk-contorno/hideout-chicago/chicago/
+  sources:
+    - "Instagram story 2025-10-13 (flyer with lineup)"
 
 - date: 2025-09-27
   band: Lee Ketch
@@ -78,15 +90,21 @@
 
 - date: 2025-09-24
   band: Lee Ketch
+  with: [Do the Needful]
   venue: The Hideout
   city: Chicago, IL
   link: https://hideoutchicago.com/event/do-the-needful-with-lee-ketch/hideout-chicago/chicago/
+  sources:
+    - "Instagram story 2025-09-21 (flyer with lineup)"
 
 - date: 2025-08-26
   band: Steve Slagg
+  with: [damsel, Jennifer Femme]
   venue: Cafe Mustache
   city: Chicago, IL
   link: http://www.cafemustache.com/
+  sources:
+    - "Instagram story 2025-08-24 (flyer with lineup)"
 
 - date: 2025-08-16
   band: Anniversary Party Band
@@ -101,21 +119,30 @@
 
 - date: 2025-05-15
   band: Mooner
+  with: [DPCD]
   venue: Constellation
   city: Chicago, IL
   link: https://wl.seetickets.us/event/dpcd-and-mooner/642974?afflky=ConstellationChicago
+  sources:
+    - "Instagram 2025-05-12 (flyer with lineup)"
 
 - date: 2025-05-09
   band: Lee Ketch
+  with: [Caley Conway, Matthú]
   venue: Linneman's Riverwest Inn
   city: Milwaukee, WI
   link: https://linnemans.com/event/caley-conway-w-lee-ketch-matthu-may-9-2025/
+  sources:
+    - "Instagram story 2025-05-09 (flyer with lineup)"
 
 - date: 2025-05-08
   band: Lee Ketch
+  with: [Caley Conway, Ben McFadden]
   venue: Color Club
   city: Chicago, IL
   link: https://dice.fm/event/v3my26-caley-conway-lee-ketch-ben-mcfadden-8th-may-color-club-chicago-tickets?pid=d285d692&_branch_match_id=1283916922601128083&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1fc1TzU3N0s1tExLSbQvyEyxTTGyME0xszRSqytKTUstKsrMS49PKsovL04tsnXOKMrPTQUA5YUdIEgAAAA%3D
+  sources:
+    - "Instagram 2025-05-05 (flyer with lineup)"
 
 - date: 2025-05-01
   band: Steve Slagg
@@ -125,24 +152,34 @@
 
 - date: 2025-03-21
   band: Lee Ketch
+  with: [Ryan Donlin]
   venue: The Hungry Brain
   city: Chicago, IL
   link: https://hungrybrainchicago.com/seetickets-event/lee-ketch-and-ryan-donlin/
+  sources:
+    - "Instagram story 2025-03-21 (lineup; name confirmed by Nick)"
 
 - date: 2025-01-09
   band: Lee Ketch
+  with: [Daniel Knox]
   venue: Constellation
   city: Chicago, IL
   link: https://www.seetickets.us/event/daniel-knox-with-lee-ketch/625413
+  sources:
+    - "Instagram story 2025-01-08 (flyer with lineup)"
 
 - date: 2025-01-05
   band: Contorno
+  with: [Chris Rawlins]
   venue: Tone Deaf Records
   city: Chicago, IL
   link: https://tonedeafrecs.com/
+  sources:
+    - "Instagram story 2025-01-04 (flyer with lineup)"
 
 - date: 2024-11-16
   band: Steve Slagg
+  with: [Joel Sires, Holy Joke]
   venue: California Clipper
   city: Chicago, IL
   link: https://californiaclipper.com/
@@ -158,15 +195,21 @@
 
 - date: 2024-09-21
   band: Steve Slagg
+  with: [Olive Avenue, Them Queers]
   venue: Voice (R)evolution
   city: Chicago, IL
   link: https://www.voicerevolution.com/services
+  sources:
+    - "Instagram 2024-09-15 (flyer with lineup)"
 
 - date: 2024-07-18
   band: Mooner
+  with: [Via Ferrata, Lung, Mayor for Life]
   venue: Color Club - PRF BBQ
   city: Chicago, IL
   link: https://prfbbq.com/
+  sources:
+    - "Instagram 2024-07-17 (flyer with lineup)"
 
 - date: 2024-07-07
   band: Steve Slagg
@@ -176,6 +219,7 @@
 
 - date: 2024-06-01
   band: Lee Ketch
+  with: [Alta Vista, Arlo Loma]
   venue: Fallen Log
   city: Chicago, IL
   link: https://kitchen17.com/events/
@@ -185,12 +229,16 @@
 
 - date: 2024-04-26
   band: Mooner
+  with: [The Red Scarves, Jessica Risker]
   venue: Sleeping Village
   city: Chicago, IL
   link: https://sleeping-village.com/events/
+  sources:
+    - "Instagram 2024-04-21 (flyer with lineup)"
 
 - date: 2024-01-06
   band: Young Man in a Hurry
+  with: [The Vulgar Boatmen]
   venue: Schuba's
   city: Chicago, IL
   link: https://lh-st.com/shows/01-06-2024-the-vulgar-boatmen/
@@ -200,9 +248,12 @@
 
 - date: 2023-12-02
   band: Young Man in a Hurry
+  with: [Evann McIntosh]
   venue: Mojo's Vinyl Bar
   city: Highwood, IL
   link: https://www.facebook.com/events/1570534920421911/
+  sources:
+    - "Instagram story 2023-12-02 (flyer with lineup)"
 
 - date: 2023-11-11
   band: Steve Slagg
@@ -212,6 +263,7 @@
 
 - date: 2023-10-14
   band: Young Man in a Hurry
+  with: [Jason Stein]
   venue: Constellation
   city: Chicago, IL
   link: https://constellation-chicago.com/seetickets-event/ymiah-with-jason-stein/
@@ -227,12 +279,16 @@
 
 - date: 2023-06-15
   band: Mooner
+  with: [Aaron Lee Tasjan]
   venue: Golden Dagger
   city: Chicago, IL
   link: https://bit.ly/3qrLDdM
+  sources:
+    - "Instagram story 2023-06-06 (lineup)"
 
 - date: 2023-02-23
   band: Steve Slagg
+  with: [Mitch Mead, DPCD]
   venue: Burlington Bar
   city: Chicago, IL
   link: http://www.theburlingtonbar.com/
@@ -242,9 +298,12 @@
 
 - date: 2022-11-11
   band: Young Man in a Hurry
+  with: [Yeenar, Old Joy]
   venue: Burlington Bar
   city: Chicago, IL
   link: http://www.theburlingtonbar.com/
+  sources:
+    - "Instagram 2022-11-06 (flyer with lineup)"
 
 - date: 2022-09-10
   band: Mooner
@@ -275,12 +334,16 @@
 
 - date: 2022-06-24
   band: Young Man in a Hurry
+  with: ["Neptune's Core"]
   venue: The Hideout
   city: Chicago, IL
   link: https://hideoutchicago.com/event/young-man-in-a-hurry-%c2%b7-neptunes-core/
+  sources:
+    - "Facebook event shared 2022-06-25 (lineup)"
 
 - date: 2022-04-07
   band: Young Man in a Hurry
+  with: [Sydny August]
   venue: Elmhurst Hall
   city: Elmhurst, IL
   link: https://elmhursthall.com/event/young-man-in-a-hurry/
@@ -290,6 +353,7 @@
 
 - date: 2022-03-22
   band: Young Man in a Hurry
+  with: [em spel]
   venue: Golden Dagger
   city: Chicago, IL
   link: https://do312.com/events/2022/3/22/young-man-in-a-hurry-em-spel-tickets
@@ -299,15 +363,21 @@
 
 - date: 2022-03-11
   band: Lee Ketch
+  with: [DPCD, "Arts & Letters"]
   venue: Golden Dagger
   city: Chicago, IL
   link: https://goldendagger.com/event-detail/11802305/lee-ketch-album-release-show/
+  sources:
+    - "Instagram 2022-03-09 (flyer with lineup)"
 
 - date: 2022-02-14
   band: Young Man in a Hurry
+  with: [Mary Hood, Olivia Reid]
   venue: Bowery Electric
   city: New York City, NY
   link: https://dice.fm/event/oxrvr-young-man-in-a-hurry-album-release-ft-mary-hood-olivia-reid-mannequin-heist-14th-feb-the-bowery-electric-new-york-tickets?lng=en-US
+  sources:
+    - "Instagram 2022-02-12 (flyer with lineup)"
 
 - date: 2022-02-11
   band: Young Man in a Hurry
@@ -317,6 +387,7 @@
 
 - date: 2022-02-10
   band: Young Man in a Hurry
+  with: [Otherpeace]
   venue: Schuba's
   city: Chicago, IL
   link: https://lh-st.com/shows/02-10-2022-young-man-in-a-hurry/
@@ -332,19 +403,26 @@
 
 - date: 2020-10-29
   band: Mooner
+  with: [Dogs at Large]
   venue: The Hideout (livestream)
   city: Chicago, IL
+  sources:
+    - "Instagram 2020-10-23 (flyer with lineup)"
 
 - date: 2019-12-06
   band: Mooner
+  with: [The Roof Dogs, Real Drama, Impulsive Hearts]
   venue: Subterranean
   city: Chicago, IL
+  sources:
+    - "Instagram 2019-12-02 (flyer with lineup)"
 
 - date: 2019-09-26
   band: Luke Henry
 
 - date: 2019-09-05
   band: Mooner
+  with: [Contorno, Chris Rawlins]
   venue: Montrose Saloon
   city: Chicago, IL
   poster:
@@ -353,11 +431,15 @@
 
 - date: 2019-07-14
   band: Young Man in a Hurry
+  with: [Beach Slang]
   venue: Empty Bottle
   city: Chicago, IL
+  sources:
+    - "Facebook post 2019-07-03 (lineup)"
 
 - date: 2019-06-11
   band: Young Man in a Hurry
+  with: [Impulsive Hearts, The Canvas People]
   venue: "Schuba's"
   city: Chicago, IL
   poster:
@@ -366,6 +448,7 @@
 
 - date: 2019-05-11
   band: Mooner
+  with: [Union Specific, Cass Cwik]
   venue: "Cole's Bar"
   city: Chicago, IL
   poster:
@@ -374,6 +457,7 @@
 
 - date: 2019-02-09
   band: Young Man in a Hurry
+  with: [Angela James]
   venue: Cafe Mustache
   city: Chicago, IL
   poster:
@@ -382,8 +466,11 @@
 
 - date: 2019-01-13
   band: Luke Henry
+  with: [The Evening Attraction, Modern Vices]
   venue: Sleeping Village
   city: Chicago, IL
+  sources:
+    - "Instagram 2019-01-13 (flyer with lineup)"
 
 - date: 2019-01-12
   band: Young Man in a Hurry
@@ -396,11 +483,15 @@
 
 - date: 2018-12-14
   band: Luke Henry
+  with: [Fran, The Voluptuals]
   venue: Beat Kitchen
   city: Chicago, IL
+  sources:
+    - "Instagram post 2018-12-13 (lineup)"
 
 - date: 2018-11-16
   band: Young Man in a Hurry
+  with: [Luke Henry]
   venue: The Hungry Brain
   city: Chicago, IL
   poster:
@@ -409,6 +500,7 @@
 
 - date: 2018-11-16
   band: Luke Henry
+  with: [Young Man in a Hurry]
   venue: The Hungry Brain
   city: Chicago, IL
   poster:
@@ -438,6 +530,7 @@
 
 - date: 2018-08-04
   band: Mooner
+  with: [Mawrcrest, Old Joy, Henry True]
   venue: Beat Kitchen
   city: Chicago, IL
   poster:
@@ -451,13 +544,19 @@
 
 - date: 2018-06-27
   band: The Obleeks
+  with: [DUSK, Cat Mullins, Themboys]
   venue: The Hideout
   city: Chicago, IL
+  sources:
+    - "Facebook event shared 2018-06-07 (lineup)"
 
 - date: 2018-06-14
   band: Luke Henry
+  with: [Paul Moody, Cass Cwik Band]
   venue: The Hideout
   city: Chicago, IL
+  sources:
+    - "Instagram story 2018-06-12 (flyer with lineup)"
 
 - date: 2018-06-01
   band: Luke Henry
@@ -466,22 +565,28 @@
 
 - date: 2018-04-28
   band: Luke Henry
+  with: [Engine Summer, Pointers, Luke Martin Olson]
   venue: a house show
   city: Chicago, IL
   sources:
     - "Instagram post 2018-04-27 (last rehearsal at the Irving Park house)"
     - "Band from Nick's memory (2026-12-05)"
+    - "Instagram post 2018-04-27 (lineup, from handles)"
 
 - date: 2018-04-21
   band: The Obleeks
+  with: [Mama, Sparrowhawk, Dan Rico]
   venue: "Cole's Bar"
   city: Chicago, IL
+  sources:
+    - "Facebook event shared 2018-04-19 (lineup)"
 
 - date: 2018-03-02
   band: Luke Henry
 
 - date: 2018-02-03
   band: Luke Henry
+  with: [Minor Moon]
   venue: The Hungry Brain
   city: Chicago, IL
   poster:
@@ -490,6 +595,7 @@
 
 - date: 2018-01-27
   band: The Obleeks
+  with: [Phil Angotti]
   venue: Uncommon Ground
   city: Chicago, IL
   poster:
@@ -503,6 +609,7 @@
 
 - date: 2017-12-01
   band: The Obleeks
+  with: [Laverne, The Korean Jeans]
   venue: Cole's Bar
   city: Chicago, IL
   link: https://www.setlist.fm/setlists/the-obleeks-3cdc923.html
@@ -512,6 +619,7 @@
 
 - date: 2017-11-18
   band: Luke Henry
+  with: ["Cass Cwik & Band", Belladonna Head]
   venue: Co-Prosperity
   city: Chicago, IL
   poster:
@@ -520,6 +628,7 @@
 
 - date: 2017-11-10
   band: Luke Henry
+  with: [Scott Hirsch, Minor Moon]
   venue: The Hideout
   city: Chicago, IL
   poster:
@@ -528,6 +637,7 @@
 
 - date: 2017-10-23
   band: The Obleeks
+  with: [Terriers, Dan Durley]
   venue: Schuba's
   city: Chicago, IL
   link: https://thetotalscene.blogspot.com/2017/10/chicago-band-obleeks-releases-debut.html
@@ -537,8 +647,11 @@
 
 - date: 2017-10-18
   band: Ricky Mirage
+  with: [Courtship, Family Geniuses]
   venue: East Room
   city: Chicago, IL
+  sources:
+    - "Instagram post 2017-10-15 (lineup)"
 
 - date: 2017-09-19
   band: Young Man in a Hurry
@@ -551,6 +664,7 @@
 
 - date: 2017-09-13
   band: Luke Henry
+  with: [Widowspeak, Clearance]
   venue: Empty Bottle
   city: Chicago, IL
   poster:
@@ -559,6 +673,7 @@
 
 - date: 2017-09-02
   band: Ricky Mirage
+  with: [Easy Habits, Mia Joy]
   venue: Cafe Mustache
   city: Chicago, IL
   poster:
@@ -575,6 +690,7 @@
 
 - date: 2017-07-15
   band: Ricky Mirage
+  with: ["Riley & Howe", Sleudge, Pocket X-M]
   venue: Quenchers
   city: Chicago, IL
   poster:
@@ -583,6 +699,7 @@
 
 - date: 2017-06-24
   band: Mooner
+  with: [Daniel Knox]
   venue: The Hideout
   city: Chicago, IL
   poster:
@@ -607,13 +724,19 @@
 
 - date: 2017-06-02
   band: Luke Henry
+  with: [Ricky Mirage]
   venue: "Cole's Bar"
   city: Chicago, IL
+  sources:
+    - "Same night and venue as the Ricky Mirage entry"
 
 - date: 2017-06-02
   band: Ricky Mirage
+  with: [Luke Henry]
   venue: "Cole's Bar"
   city: Chicago, IL
+  sources:
+    - "Same night and venue as the Luke Henry entry"
 
 - date: 2017-05-29
   band: Ricky Mirage
@@ -625,6 +748,7 @@
 
 - date: 2017-05-05
   band: Ricky Mirage
+  with: [Jogford, Lucky Eddie, Pledge Drive]
   venue: The Mutiny
   city: Chicago, IL
   poster:
@@ -633,8 +757,11 @@
 
 - date: 2017-04-11
   band: Ricky Mirage
+  with: [Aaron Lee Tasjan]
   venue: "Schuba's"
   city: Chicago, IL
+  sources:
+    - "Instagram post 2017-03-12 (lineup)"
 
 - date: 2017-03-31
   band: Luke Henry
@@ -643,8 +770,11 @@
 
 - date: 2017-03-04
   band: Luke Henry
+  with: [The Tomblands, Lucky Eddie]
   venue: "Cole's Bar"
   city: Chicago, IL
+  sources:
+    - "Facebook event shared 2017-03-04 (lineup)"
 
 - date: 2017-03-03
   band: Ricky Mirage
@@ -656,6 +786,7 @@
 
 - date: 2017-02-04
   band: Ricky Mirage
+  with: [Tina Sparkle, Che Arthur, Sam Vicari]
   venue: Burlington Bar
   city: Chicago, IL
   unsure: true
@@ -665,10 +796,12 @@
 
 - date: 2017-01-07
   band: The Obleeks
+  with: [The Vulgar Boatmen]
   venue: Schuba's
   city: Chicago, IL
   sources:
     - "Facebook post 2017-01-07 (Obleeks open for the Vulgar Boatmen)"
+    - "Instagram story 2017-01-07 (lineup)"
 
 - date: 2017-01-06
   band: VILAS
@@ -682,11 +815,15 @@
 
 - date: 2016-12-16
   band: Ricky Mirage
+  with: [Max and the Mild Ones, Sonny Falls, Curt Oren]
   venue: Club Soda
   city: Chicago, IL
+  sources:
+    - "Instagram post 2016-12-16 (lineup)"
 
 - date: 2016-12-07
   band: Ricky Mirage
+  with: [Homeshake, Paul Cherry]
   venue: "Schuba's"
   city: Chicago, IL
   poster:
@@ -696,11 +833,15 @@
 
 - date: 2016-11-30
   band: Luke Henry
+  with: [Oops, Space Gators]
   venue: Tonic Room
   city: Chicago, IL
+  sources:
+    - "Facebook event shared 2016-12-01 (lineup)"
 
 - date: 2016-10-25
   band: Luke Henry
+  with: [Wedding Photography, Lander]
   venue: "Schuba's"
   city: Chicago, IL
   poster:
@@ -715,6 +856,7 @@
 
 - date: 2016-10-07
   band: Ricky Mirage
+  with: [Cass Cwik, Electric Sheep]
   venue: The Mutiny
   city: Chicago, IL
   poster:
@@ -723,6 +865,7 @@
 
 - date: 2016-10-01
   band: Ricky Mirage
+  with: [Pleasures, Richard Album, Lost Man]
   venue: Situations
   city: Chicago, IL
   sources:
@@ -770,8 +913,11 @@
 
 - date: 2016-09-02
   band: Rev Gusto
+  with: [The Kickstand Band]
   venue: Pinwheel Records
   city: Chicago, IL
+  sources:
+    - "Facebook event shared 2016-09-02 (lineup)"
 
 - date: 2016-08-27
   band: Mooner
@@ -780,8 +926,11 @@
 
 - date: 2016-08-05
   band: Luke Henry
+  with: [New Madrid, The Tomblands]
   venue: Empty Bottle
   city: Chicago, IL
+  sources:
+    - "Facebook event shared 2016-08-05 (lineup)"
 
 - date: 2016-07-16
   band: Mooner
@@ -801,6 +950,7 @@
 
 - date: 2016-07-14
   band: Mooner
+  with: [Twins, "Arts & Letters"]
   venue: Subterranean
   city: Chicago, IL
   poster:
@@ -828,6 +978,7 @@
 
 - date: 2016-04-16
   band: Peasantry
+  with: ["Brendan Black & the Blue Jackets", Krayola]
   venue: "Cole's Bar"
   city: Chicago, IL
   poster:
@@ -836,6 +987,7 @@
 
 - date: 2016-04-08
   band: Peasantry
+  with: [El Greco Explosive, Rev Gusto]
   venue: The Store
   city: Chicago, IL
   poster:
@@ -850,6 +1002,7 @@
 
 - date: 2016-03-22
   band: Peasantry
+  with: [The Hanging Gardens, The Voluptuals]
   venue: "Schuba's"
   city: Chicago, IL
   poster:
@@ -858,6 +1011,7 @@
 
 - date: 2016-03-13
   band: Mooner
+  with: [Twins]
   venue: Burlington Bar
   city: Chicago, IL
   poster:
@@ -866,6 +1020,7 @@
 
 - date: 2016-03-12
   band: Mooner
+  with: [Twins]
   venue: Lyric Room
   city: Green Bay, WI
   poster:
@@ -874,6 +1029,7 @@
 
 - date: 2016-03-11
   band: Mooner
+  with: [Twins]
   venue: High Dive
   city: Milwaukee, WI
   sources:
@@ -885,8 +1041,11 @@
 
 - date: 2016-03-07
   band: Peasantry
+  with: [Ocean Days, El Greco Explosive, Jacob Horn Trio]
   venue: Beat Kitchen
   city: Chicago, IL
+  sources:
+    - "Facebook event 2016-03-08 (lineup)"
 
 - date: 2016-02-24
   band: Peasantry
@@ -911,8 +1070,11 @@
 
 - date: 2016-01-25
   band: Mooner
+  with: [Aaron Lee Tasjan]
   venue: Beat Kitchen
   city: Chicago, IL
+  sources:
+    - "Facebook post 2016-01-25 (lineup)"
 
 - date: 2016-01-09
   band: Mooner
@@ -969,6 +1131,7 @@
 
 - date: 2015-10-22
   band: Mooner
+  with: [Fury Things, Ruben, Flasher]
   venue: Kitty Cat Klub
   city: Minneapolis, MN
   poster:
@@ -1012,16 +1175,22 @@
 
 - date: 2015-10-17
   band: Mooner
+  with: [Psychic Wheels]
   venue: Rumba Cafe
   city: Columbus, OH
+  sources:
+    - "Facebook event shared 2015-10-17 (lineup, partly cut off)"
   poster:
     src: ../assets/posters/2015-10-17-mooner-midwestern-tour.jpg
     alt: "Black and white poster for Mooner's Masterpiece Midwestern Tour, with a drawing of a heart in a picture frame. Dates: 10/17 Columbus, 10/18 Bloomington, 10/19 St. Louis, 10/20 Lawrence, 10/21 Cedar Falls, 10/22 Minneapolis, 10/23 Green Bay, 10/24 Milwaukee."
 
 - date: 2015-10-16
   band: Sons of the West
+  with: [Strange Faces, Bigjoy, Sighrus]
   venue: Club Soda
   city: Chicago, IL
+  sources:
+    - "Facebook event shared 2015-10-07 (lineup)"
 
 - date: 2015-10-10
   band: Luke Henry
@@ -1040,23 +1209,35 @@
 
 - date: 2015-08-12
   band: Luke Henry
+  with: [Christian Lee Hutson]
   venue: Tonic Room
   city: Chicago, IL
+  sources:
+    - "Facebook event shared 2015-08-12 (lineup)"
 
 - date: 2015-08-08
   band: Peasantry
+  with: [Slushy, El Greco Explosive, Rev Gusto]
   venue: Club Soda
   city: Chicago, IL
+  sources:
+    - "Facebook event shared 2015-08-09 (lineup)"
 
 - date: 2015-08-07
   band: Peasantry
+  with: [The Rosannah Sisters, Alexis Gabriel]
   venue: The Store
   city: Chicago, IL
+  sources:
+    - "Facebook status 2015-08-07 (lineup)"
 
 - date: 2015-07-16
   band: Sons of the West
+  with: [Union Specific, The Evening Attraction]
   venue: Burlington Bar
   city: Chicago, IL
+  sources:
+    - "Facebook event shared 2015-07-12 (lineup)"
 
 - date: 2015-07-08
   band: Sons of the West
@@ -1073,8 +1254,11 @@
 
 - date: 2015-06-07
   band: Peasantry
+  with: [Mooner]
   venue: Throne Room
   city: Chicago, IL
+  sources:
+    - "Facebook status 2015-06-07 (lineup)"
 
 - date: 2015-05-25
   band: Luke Henry
@@ -1086,6 +1270,7 @@
 
 - date: 2015-04-17
   band: The Obleeks
+  with: [The Rubs, El Greco Explosive]
   venue: Club Soda
   city: Chicago, IL
   poster:
@@ -1105,6 +1290,7 @@
 
 - date: 2015-03-18
   band: Sons of the West
+  with: [Roach Beach, Bigjoy]
   venue: Emporium
   city: Chicago, IL
   poster:
@@ -1131,6 +1317,7 @@
 
 - date: 2014-11-14
   band: Peasantry
+  with: [The Kuhls]
   venue: "Lilly's"
   city: Chicago, IL
   poster:
@@ -1140,6 +1327,7 @@
 
 - date: 2014-10-31
   band: Peasantry
+  with: [The Alexis Gabriel Band]
   venue: The Store
   city: Chicago, IL
   poster:
@@ -1149,6 +1337,7 @@
 
 - date: 2014-10-31
   band: The Alexis Gabriel Band
+  with: [Peasantry]
   venue: The Store
   city: Chicago, IL
   poster:
@@ -1158,16 +1347,23 @@
 
 - date: 2014-10-11
   band: Luke Henry
+  with: [Peasantry, Spingold]
   venue: Abbey Pub
   city: Chicago, IL
+  sources:
+    - "Facebook event shared 2014-10-08 (lineup)"
 
 - date: 2014-10-11
   band: Peasantry
+  with: [Luke Henry, Spingold]
   venue: Abbey Pub
   city: Chicago, IL
+  sources:
+    - "Facebook event shared 2014-10-08 (lineup)"
 
 - date: 2014-10-10
   band: The Kuhls
+  with: [Tom Schraeder and His Ego, Ryan Joseph Anderson]
   venue: Schuba's
   city: Chicago, IL
   sources:
@@ -1219,6 +1415,7 @@
 
 - date: 2014-07-16
   band: Sons of the West
+  with: [Union Specific, Jose and the Wastemen, Afro Fuzz]
   venue: Double Door
   city: Chicago, IL
   poster:
@@ -1232,23 +1429,35 @@
 
 - date: 2014-06-21
   band: Peasantry
+  with: [American Thighs, The Hard Lessons, Silent Lions]
   venue: Quenchers
   city: Chicago, IL
+  sources:
+    - "Facebook status 2014-06-22 (lineup)"
 
 - date: 2014-06-20
   band: Peasantry
+  with: [The Kuhls]
   venue: Underground Wonder Bar
   city: Chicago, IL
+  sources:
+    - "Facebook status 2014-06-20 (lineup)"
 
 - date: 2014-06-20
   band: The Kuhls
+  with: [Peasantry]
   venue: Underground Wonder Bar
   city: Chicago, IL
+  sources:
+    - "Facebook status 2014-06-20 (lineup)"
 
 - date: 2014-06-11
   band: Luke Henry
+  with: [Rivals of the Peacemaker]
   venue: The Whistler
   city: Chicago, IL
+  sources:
+    - "Facebook event shared 2014-06-11 (lineup)"
 
 - date: 2014-05-29
   band: Peasantry
@@ -1268,11 +1477,13 @@
 
 - date: 2014-04-26
   band: Luke Henry
+  with: [The Evening Attraction, "Anthony Saint & the Downers"]
   venue: Treehouse Records
   city: Chicago, IL
   sources:
     - "Sons of the West Facebook page event 2014-04-26: ANTHONY SAINT SUNDOWNERS record release (Luke Henry & Rabbitfoot at 9:00)"
     - "Nick played with Luke Henry (2026-12-05)"
+    - "Sons of the West Facebook event 2014-04-27 (lineup)"
 
 - date: 2014-04-12
   band: Luke Henry
@@ -1294,6 +1505,7 @@
 
 - date: 2014-02-26
   band: Sons of the West
+  with: [Shiloh, The Evening Attractions, Freaks for Geeks]
   venue: Lincoln Hall
   city: Chicago, IL
   poster:
@@ -1303,8 +1515,11 @@
 
 - date: 2014-02-22
   band: Peasantry
+  with: [The Studs, Jenny Dragon, Lee Ketch]
   venue: Windy City Inn
   city: Chicago, IL
+  sources:
+    - "Facebook event 2014-02-23 (lineup)"
 
 - date: 2014-01-31
   band: The Alexis Gabriel Band
@@ -1313,8 +1528,11 @@
 
 - date: 2014-01-17
   band: Peasantry
+  with: [The Manimals]
   venue: "Lilly's"
   city: Chicago, IL
+  sources:
+    - "Facebook event 2014-01-17 (lineup)"
 
 - date: 2014-01-04
   band: Sons of the West
@@ -1323,8 +1541,11 @@
 
 - date: 2013-12-31
   band: Sons of the West
+  with: [The Kuhls, Grandkids]
   venue: Burlington Bar
   city: Chicago, IL
+  sources:
+    - "Facebook post 2013-12-28 (lineup)"
 
 - date: 2013-12-08
   band: Luke Henry
@@ -1344,18 +1565,27 @@
 
 - date: 2013-11-01
   band: Luke Henry
+  with: [Peoples Temple of America, The Mason Burrow Sound]
   venue: a house show
   city: Chicago, IL
+  sources:
+    - "Facebook event 2013-11-02 (lineup)"
 
 - date: 2013-10-15
   band: Luke Henry
+  with: [Wildlife, The Mountaineer]
   venue: Tonic Room
   city: Chicago, IL
+  sources:
+    - "Facebook event 2013-10-16 (lineup)"
 
 - date: 2013-09-06
   band: The Kuhls
+  with: [Stephen Paul Smoker]
   venue: Empty Bottle
   city: Chicago, IL
+  sources:
+    - "Facebook status 2013-09-05 (lineup)"
 
 - date: 2013-08-25
   band: Sons of the West
@@ -1377,6 +1607,7 @@
 
 - date: 2013-07-11
   band: Sons of the West
+  with: ["Norman Toronto & His Band", Bummer, The Lucky Dutch]
   venue: "Mother's"
   city: Chicago, IL
   poster:
@@ -1385,11 +1616,13 @@
 
 - date: 2013-07-02
   band: Sons of the West
+  with: [Shivering Timbers]
   venue: Double Door
   city: Chicago, IL
   sources:
     - "https://x.com/i/status/350129970053513216"
     - "https://x.com/i/status/352106044048150528"
+    - "Sons of the West Facebook post 2013-06-18 (lineup)"
 
 - date: 2013-06-30
   band: The Kuhls
@@ -1423,8 +1656,11 @@
 
 - date: 2013-06-05
   band: Sons of the West
+  with: [CELLRS, Belleisle]
   venue: Lincoln Hall
   city: Chicago, IL
+  sources:
+    - "Facebook event shared 2013-06-02 (lineup)"
 
 - date: 2013-05-23
   band: The Kuhls
@@ -1437,8 +1673,11 @@
 
 - date: 2013-05-10
   band: The Kuhls
+  with: [Eggs, Paperhaus, The Cell Phones]
   venue: Ultra Lounge
   city: Chicago, IL
+  sources:
+    - "Facebook event 2013-05-11 (lineup)"
 
 - date: 2013-05-05
   band: The Mason Burrow Sound
@@ -1447,8 +1686,11 @@
 
 - date: 2013-05-03
   band: The Kuhls
+  with: [Chappo, The Lonely Wild]
   venue: "Schuba's"
   city: Chicago, IL
+  sources:
+    - "Facebook event shared 2013-05-02 (lineup)"
 
 - date: 2013-04-27
   band: Sons of the West
@@ -1457,6 +1699,7 @@
 
 - date: 2013-04-18
   band: The Kuhls
+  with: [Scotland Yard Gospel Choir, Rivals of the Peacemaker]
   venue: Burlington Bar
   city: Chicago, IL
   poster:
@@ -1465,8 +1708,11 @@
 
 - date: 2013-04-07
   band: Sons of the West
+  with: [Natural Child]
   venue: Cobra Lounge
   city: Chicago, IL
+  sources:
+    - "Sons of the West Facebook event 2013-04-08 (lineup)"
 
 - date: 2013-03-17
   band: The Kuhls
@@ -1475,6 +1721,7 @@
 
 - date: 2013-02-24
   band: Sons of the West
+  with: [Property of Saints]
   venue: Empty Bottle
   city: Chicago, IL
   sources:
@@ -1550,13 +1797,19 @@
 
 - date: 2012-10-17
   band: Sons of the West
+  with: [North by North, More Gorgeous, Soft White Sixes]
   venue: Beat Kitchen
   city: Chicago, IL
+  sources:
+    - "Sons of the West Facebook event 2012-10-18 (lineup)"
 
 - date: 2012-10-10
   band: The Mason Burrow Sound
+  with: [The Stanleys, Mr. Hipster]
   venue: The Horseshoe
   city: Chicago, IL
+  sources:
+    - "Facebook event shared 2012-10-10 (lineup)"
 
 - date: 2012-09-29
   band: The Alexis Gabriel Band
@@ -1615,8 +1868,11 @@
 
 - date: 2012-06-16
   band: The Mason Burrow Sound
+  with: [Gramps the Vamp]
   venue: Underground Wonder Bar
   city: Chicago, IL
+  sources:
+    - "Facebook event 2012-06-17 (lineup)"
 
 - date: 2012-05-31
   band: Sons of the West
@@ -1628,16 +1884,21 @@
 
 - date: 2012-05-29
   band: Sons of the West
+  with: [Twin Peaks]
   venue: Subterranean
   city: Chicago, IL
   sources:
     - "https://x.com/i/status/207558801237344256"
     - "Nick confirmed Subterranean, not Shangriyama (2026-12-05)"
+    - "Tweet 2012-05-29 (lineup)"
 
 - date: 2012-05-19
   band: Sons of the West
+  with: [Bellows, The Blisters]
   venue: Beat Kitchen
   city: Chicago, IL
+  sources:
+    - "Facebook event 2012-05-19 (lineup)"
 
 - date: 2012-05-12
   band: The Alexis Gabriel Band
@@ -1657,11 +1918,15 @@
 
 - date: 2012-04-14
   band: The Mason Burrow Sound
+  with: [Bobcat Williams, "That's What She Said", The Anytime Lovers]
   venue: "The Bird's Nest"
   city: Chicago, IL
+  sources:
+    - "Facebook event 2012-04-15 (lineup)"
 
 - date: 2012-03-29
   band: Sons of the West
+  with: [Apollo House, The Lucky Dutch]
   venue: Vision Nightclub
   city: Chicago, IL
   poster:
@@ -1682,8 +1947,11 @@
 
 - date: 2012-03-22
   band: The Alexis Gabriel Band
+  with: ["Luiz Ewerling & Hurricane Reggae Band"]
   venue: Underground Wonder Bar
   city: Chicago, IL
+  sources:
+    - "Facebook event shared 2012-03-22 (lineup)"
 
 - date: 2012-03-16
   band: Sons of the West
@@ -1719,13 +1987,19 @@
 
 - date: 2012-02-18
   band: The Mason Burrow Sound
+  with: [Sol, Twin Peaks]
   venue: a house show
   city: Chicago, IL
+  sources:
+    - "Facebook status 2012-02-18 (lineup)"
 
 - date: 2012-02-12
   band: Sons of the West
+  with: [Pearls and Bones, Twin Peaks, Apollo House]
   venue: Beat Kitchen
   city: Chicago, IL
+  sources:
+    - "Sons of the West Facebook event 2012-02-13 (lineup)"
 
 - date: 2012-02-08
   band: The Alexis Gabriel Band
@@ -1752,10 +2026,12 @@
 
 - date: 2012-01-13
   band: Sons of the West
+  with: [Herbivore, "Wait, What?"]
   venue: "Cole's Bar"
   city: Chicago, IL
   sources:
     - "Sons of the West Facebook photo 2012-01-04 (band shirts: Friday 1/13, 10 PM, free show at Cole's Bar)"
+    - "Sons of the West Facebook event 2012-01-14 (lineup)"
 
 - date: 2011-12-21
   band: Sons of the West
@@ -1783,8 +2059,11 @@
 
 - date: 2011-11-04
   band: Sons of the West
+  with: [The Hi Tones]
   venue: "Reggie's"
   city: Chicago, IL
+  sources:
+    - "Retweet of Sons of the West 2011-11-03 (lineup; name confirmed by Nick)"
 
 - date: 2011-10-29
   band: Sons of the West
@@ -1844,8 +2123,11 @@
 
 - date: 2011-08-06
   band: Sons of the West
+  with: [No Ca$h Value, "Ron Freeman & the Revelators"]
   venue: The Basement
   city: Columbus, OH
+  sources:
+    - "Sons of the West Facebook post 2011-08-08 (lineup)"
 
 - date: 2011-07-29
   band: Sons of the West
@@ -1880,6 +2162,7 @@
 
 - date: 2011-03-24
   band: Sons of the West
+  with: [Village, The Yes Way, The Black Fortys]
   venue: Martyrs'
   city: Chicago, IL
   sources:
@@ -1936,8 +2219,11 @@
 
 - date: 2010-11-20
   band: Sons of the West
+  with: [Cyrus Goudarzi]
   venue: Mundelein Auditorium
   city: Chicago, IL
+  sources:
+    - "Facebook status 2010-11-21 (lineup)"
 
 - date: 2010-11-07
   band: Sons of the West
@@ -1960,13 +2246,19 @@
 
 - date: 2010-09-19
   band: Sons of the West
+  with: [Cyrus Goudarzi]
   venue: Subterranean
   city: Chicago, IL
+  sources:
+    - "Facebook event 2010-09-20 (lineup)"
 
 - date: 2010-09-10
   band: Sons of the West
+  with: [Cyrus Goudarzi]
   venue: "Miska's"
   city: Chicago, IL
+  sources:
+    - "Tweet 2010-09-09 (lineup)"
 
 - date: 2010-07-10
   band: Sons of the West
@@ -1982,8 +2274,11 @@
 
 - date: 2010-04-10
   band: Sons of the West
+  with: [Cyrus Goudarzi]
   venue: Zips Lounge
   city: Chicago, IL
+  sources:
+    - "Facebook event 2010-04-11 (lineup)"
 
 - date: 2010-04-09
   band: Sons of the West
@@ -1997,8 +2292,11 @@
 
 - date: 2010-01-29
   band: Sons of the West
+  with: [Mapmaker]
   venue: Zips Lounge
   city: Chicago, IL
+  sources:
+    - "Sons of the West Facebook post 2010-01-29 (lineup)"
 
 - date: 2009-11-27
   band: Sons of the West

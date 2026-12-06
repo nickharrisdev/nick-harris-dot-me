@@ -200,6 +200,11 @@ img {
 .shows .when {
   font-weight: 700;
 }
+/* "with A, B, and C" on its own line under the show */
+.bill {
+  display: block;
+  font-size: 0.875em;
+}
 
 /* Show posters: open on the home page, behind a toggle elsewhere */
 

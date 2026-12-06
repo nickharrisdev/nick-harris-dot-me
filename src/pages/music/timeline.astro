@@ -3,6 +3,7 @@
 import Music from "../../layouts/Music.astro";
 import { getReleases, getShows } from "../../lib/music";
 import { formatShowDate, todayInChicago } from "../../lib/dates";
+import ShowBill from "../../components/ShowBill.astro";
 import ShowLine from "../../components/ShowLine.astro";
 import ShowPoster from "../../components/ShowPoster.astro";
 import type { ImageMetadata } from "astro";
@@ -77,6 +78,7 @@ const today = todayInChicago();
                 </span>
                 <span class="label">show</span>{" "}
                 <ShowLine {...e} />
+                <ShowBill acts={e.with} />
                 {e.poster && <ShowPoster poster={e.poster} label={`${e.band}${e.venue ? ` at ${e.venue}` : ""}`} />}
               </li>
             ) : (

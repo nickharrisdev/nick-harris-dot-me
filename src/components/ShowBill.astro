@@ -1,0 +1,12 @@
+---
+// The other acts on the bill, on their own line under the show:
+// "with Off Belay and Jessica Mindrum", "with A, B, and C" (en-US list style
+// uses the Oxford comma). Renders nothing when the lineup isn't known.
+interface Props {
+  acts?: string[];
+}
+const { acts } = Astro.props;
+const bill = acts?.length ? new Intl.ListFormat("en-US", { type: "conjunction" }).format(acts) : "";
+---
+
+{bill && <span class="bill">with {bill}</span>}

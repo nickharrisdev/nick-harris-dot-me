@@ -1,6 +1,7 @@
 ---
 import type { CollectionEntry } from "astro:content";
 import { formatShowDate } from "../lib/dates";
+import ShowBill from "./ShowBill.astro";
 import ShowLine from "./ShowLine.astro";
 import ShowPoster from "./ShowPoster.astro";
 
@@ -27,6 +28,7 @@ const { shows, posters = "toggle" } = Astro.props;
             · <a href={`/music/posts/${data.post}`}>show notes</a>
           </>
         )}
+        <ShowBill acts={data.with} />
         {data.poster && (
           <ShowPoster
             poster={data.poster}
