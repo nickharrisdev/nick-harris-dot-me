@@ -1317,9 +1317,9 @@
 
 - date: 2014-11-14
   band: Peasantry
-  with: [The Kuhls]
   venue: "Lilly's"
   city: Chicago, IL
+  # The poster bills The Kuhls too, but they dropped off and Peasantry played alone (per Nick).
   poster:
     src: ../assets/posters/2014-11-14-lillys.jpg
     alt: "Pink and purple poster reading \"i love the '90s\": Peasantry and The Kuhls at Lilly's, 10 PM, 11.14.2014, 21 and over, $6 cover, featuring a special '90s tribute."
