@@ -1,0 +1,72 @@
+---
+import { getImage } from "astro:assets";
+import Music from "../../layouts/Music.astro";
+import { getVideos } from "../../lib/music";
+import { formatPostDate } from "../../lib/dates";
+
+// Videos play from archive.org with the browser's own player: no embeds, no
+// scripts, and nothing loads until someone presses play.
+const videos = await Promise.all(
+  (await getVideos()).map(async (v) => {
+    const { still } = v.data;
+    const poster = await getImage({ src: still, width: Math.min(still.width, 1080), format: "webp" });
+    return { ...v.data, id: v.id, poster };
+  }),
+);
+const day = (d: string) => formatPostDate(new Date(`${d}T12:00:00Z`));
+---
+
+<Music title="Videos" description="Music videos by Nick Harris.">
+  <h1>Videos</h1>
+  {
+    videos.map((v) => {
+      const page = `https://archive.org/details/${v.archive}`;
+      const tall = v.still.height > v.still.width;
+      return (
+        <article class="video" aria-labelledby={v.id}>
+          <h2 id={v.id}>{v.title}</h2>
+          <p class="muted">
+            <time datetime={v.date}>{day(v.date)}</time>
+            {v.release && (
+              <>
+                {" "}· from <a href="/music/discography">{v.release}</a>
+              </>
+            )}
+          </p>
+          <video
+            class:list={["player", { tall }]}
+            controls
+            preload="none"
+            playsinline
+            poster={v.poster.src}
+            width={v.still.width}
+            height={v.still.height}
+          >
+            <source src={`https://archive.org/download/${v.archive}/${v.file}`} type="video/mp4" />
+            {v.captions && <track kind="captions" src={v.captions} srclang="en" label="English" />}
+            <p>
+              Your browser can't play this here. <a href={page}>Watch it on archive.org</a>.
+            </p>
+          </video>
+          {v.note && <p>{v.note}</p>}
+          {v.credits && <p class="muted">{v.credits}</p>}
+          <ul class="video-links plain-list">
+            <li>
+              <a href={page}>archive.org<span class="visually-hidden"> page for {v.title}</span></a>
+            </li>
+            {v.links?.youtube && (
+              <li>
+                <a href={v.links.youtube}>YouTube<span class="visually-hidden">: {v.title}</span></a>
+              </li>
+            )}
+            {v.links?.instagram && (
+              <li>
+                <a href={v.links.instagram}>Instagram<span class="visually-hidden">: {v.title}</span></a>
+              </li>
+            )}
+          </ul>
+        </article>
+      );
+    })
+  }
+</Music>

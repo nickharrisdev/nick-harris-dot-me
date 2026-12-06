@@ -26,3 +26,8 @@ export async function getReleases() {
       b.data.year - a.data.year || (b.data.date ?? "").localeCompare(a.data.date ?? ""),
   );
 }
+
+/** Videos, newest first. */
+export async function getVideos() {
+  return (await getCollection("videos")).sort((a, b) => b.data.date.localeCompare(a.data.date));
+}
