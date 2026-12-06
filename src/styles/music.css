@@ -229,6 +229,29 @@ img {
   font-size: 0.875em;
 }
 
+/* Videos */
+
+.video {
+  margin-bottom: 3rem;
+}
+.video .player {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #000;
+  border: 1px solid var(--rule);
+}
+.video .player.tall {
+  width: auto;
+  max-width: 100%;
+  max-height: 80vh;
+}
+.video-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.25rem;
+}
+
 /* Past shows, collapsed by year */
 
 .year {

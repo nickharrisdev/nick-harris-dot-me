@@ -80,6 +80,31 @@ const releases = defineCollection({
   }),
 });
 
+const videos = defineCollection({
+  loader: file("src/data/videos.yaml", {
+    parser: (text) =>
+      (parse(text) as Record<string, string>[]).map((v) => ({ ...v, id: slugify(v.title) })),
+  }),
+  schema: ({ image }) =>
+    z.object({
+      title: z.string(),
+      date: isoDate,
+      /** The record it's from, as titled in releases.yaml. */
+      release: z.string().optional(),
+      /** The archive.org item; the site plays `file` from it. */
+      archive: z.string(),
+      file: z.string(),
+      /** Still frame shown before the video plays. */
+      still: image(),
+      /** WebVTT captions under /public, for videos without lyrics on screen. */
+      captions: z.string().startsWith("/").optional(),
+      /** One or two plain sentences. */
+      note: z.string().optional(),
+      credits: z.string().optional(),
+      links: z.object({ youtube: z.url(), instagram: z.url() }).partial().optional(),
+    }),
+});
+
 const posts = defineCollection({
   loader: glob({ pattern: "**/*.md", base: "src/content/posts" }),
   schema: z.object({
@@ -118,4 +143,4 @@ const posts = defineCollection({
   }),
 });
 
-export const collections = { shows, releases, posts };
+export const collections = { shows, releases, videos, posts };

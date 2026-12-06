@@ -28,6 +28,7 @@ const nav = [
   { href: "/music", label: "Home" },
   { href: "/music/shows", label: "Shows" },
   { href: "/music/discography", label: "Discography" },
+  { href: "/music/videos", label: "Videos" },
 ];
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const hasPosts = (await getPosts()).length > 0;
