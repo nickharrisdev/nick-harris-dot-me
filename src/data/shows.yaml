@@ -28,6 +28,13 @@
     src: ../assets/posters/2026-12-17-gman-tavern.jpg
     alt: "Poster for Nick Harris, Off Belay, and Jessica Mindrum at Gman Tavern, Thursday, December 17. A winter village scene under an orange sun."
 
+- date: 2026-09-27
+  band: Lee Ketch
+  with: [Ryan Donlin]
+  venue: The Lowdown
+  city: Chicago, IL
+  link: https://chicago.askapunk.net/
+
 - date: 2026-08-29
   band: Lee Ketch
   with: [Sewingneedle, Options, Mitar + William Covert]
@@ -75,12 +82,6 @@
   link: https://hideoutchicago.com/event/steve-slagg-marian-runk-contorno/hideout-chicago/chicago/
   sources:
     - "Instagram story 2025-10-13 (flyer with lineup)"
-
-- date: 2025-09-27
-  band: Lee Ketch
-  venue: The Lowdown
-  city: Chicago, IL
-  link: https://chicago.askapunk.net/
 
 - date: 2025-09-27
   band: Lee Ketch
