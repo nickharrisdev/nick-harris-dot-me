@@ -1,4 +1,4 @@
-/* Music side: beige paper, black sans serif, plain blue links. */
+/* Music side: beige paper, black sans serif, brick red links. */
 
 @import "./fonts.css";
 
@@ -6,8 +6,8 @@
   --paper: #f5f5dc;
   --ink: #111;
   --muted: #4a4a3a; /* 8.3:1 on paper */
-  --link: #0000ee; /* 8.7:1 on paper */
-  --visited: #551a8b;
+  --link: #a2341c; /* 6.2:1 on paper */
+  --visited: #a2341c;
   --rule: #111;
   --box: #fffff0;
   --sans: "Public Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
