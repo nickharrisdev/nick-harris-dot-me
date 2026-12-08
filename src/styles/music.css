@@ -27,6 +27,7 @@ html {
   font-size: 100%;
   line-height: 1.6;
   -webkit-text-size-adjust: 100%;
+  scrollbar-gutter: stable;
 }
 
 body {
@@ -148,6 +149,20 @@ img {
   color: var(--ink);
   font-weight: 700;
   text-decoration: none;
+}
+/* Reserve each tab's bold width so the current tab going bold doesn't nudge its neighbors. */
+.site-header nav a {
+  display: inline-flex;
+  flex-direction: column;
+}
+.site-header nav a::after {
+  content: attr(data-label);
+  font-weight: 700;
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+  user-select: none;
+  pointer-events: none;
 }
 
 .site-footer {
