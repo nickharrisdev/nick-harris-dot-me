@@ -45,6 +45,7 @@ const hasPosts = (await getPosts()).length > 0;
     {noindex && <meta name="robots" content="noindex" />}
     <link rel="canonical" href={canonical} />
     <link rel="icon" href="/favicon-music.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-music.png" type="image/png" sizes="96x96" />
     {hasPosts && <link rel="alternate" type="application/rss+xml" title="Nick Harris: posts" href="/music/rss.xml" />}
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
