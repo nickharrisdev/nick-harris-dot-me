@@ -1,5 +1,7 @@
 /* Software side: black on white, one column, nothing else. */
 
+@import "./fonts.css";
+
 :root {
   --ink: #111;
   --muted: #555; /* 7.5:1 on white */
@@ -16,7 +18,7 @@
 html {
   background: var(--paper);
   color: var(--ink);
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family: "Public Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 100%;
   line-height: 1.6;
   -webkit-text-size-adjust: 100%;

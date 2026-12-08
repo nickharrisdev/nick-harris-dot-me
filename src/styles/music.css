@@ -1,4 +1,6 @@
-/* Music side: beige paper, black monospace, plain blue links. */
+/* Music side: beige paper, black sans serif, plain blue links. */
+
+@import "./fonts.css";
 
 :root {
   --paper: #f5f5dc;
@@ -8,7 +10,7 @@
   --visited: #551a8b;
   --rule: #111;
   --box: #fffff0;
-  --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --sans: "Public Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   color-scheme: light;
 }
 
@@ -21,7 +23,7 @@
 html {
   background: var(--paper);
   color: var(--ink);
-  font-family: var(--mono);
+  font-family: var(--sans);
   font-size: 100%;
   line-height: 1.6;
   -webkit-text-size-adjust: 100%;
