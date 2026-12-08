@@ -57,12 +57,13 @@ const hasPosts = (await getPosts()).length > 0;
     {
       !bare && (
         <header class="site-header">
-          <p class="wordmark">
-            <a href="/music">
+          <div class="wordmark">
+            <a href="/music" class="wordmark-avatar" tabindex="-1" aria-hidden="true">
               <img src="/me.jpeg" alt="" width="36" height="36" />
-              NICK HARRIS
             </a>
-          </p>
+            <a href="/music" class="wordmark-name">NICK HARRIS</a>
+            <p class="tagline">Musician and songwriter · Chicago</p>
+          </div>
           <nav aria-label="Music">
             <ul>
               {nav.map(({ href, label }) => (
