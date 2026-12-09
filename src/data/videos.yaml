@@ -15,6 +15,8 @@
   file: nick-harris-beyond-words.mp4
   still: ../assets/videos/beyond-words.jpg
   note: The first song on Faster Years, with the lyrics on screen. I took the title from the spine of an old college text on movement observation and analysis.
+  links:
+    youtube: https://www.youtube.com/shorts/AY5iSBnrKws
 
 - title: Why Try (Lyric Video)
   date: 2026-08-17
@@ -24,6 +26,8 @@
   still: ../assets/videos/why-try.jpg
   note: Every lyric card was drawn by one of 21 friends and relatives.
   credits: Lee Ketch on bass and background vocals, Nick Kabat on drums.
+  links:
+    youtube: https://www.youtube.com/watch?v=GEn1NRN2L1k
 
 - title: Broken Down
   date: 2026-07-01
@@ -34,3 +38,5 @@
   captions: /captions/broken-down.vtt
   note: Made from found home movies and old TV commercials.
   credits: Lee Ketch, Steve Slagg, and Kit Shields sing harmonies. Nick Kabat plays drums, and Lee adds electric guitar.
+  links:
+    youtube: https://www.youtube.com/watch?v=f2uJRP_yB98
