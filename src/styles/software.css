@@ -37,9 +37,9 @@ body {
 /* Desktop: name and photo stay put on the left while the CV scrolls. */
 @media (min-width: 60rem) {
   .page {
-    max-width: 64rem;
+    max-width: 67.5rem;
     display: grid;
-    grid-template-columns: 16rem minmax(0, 40rem);
+    grid-template-columns: 20rem minmax(0, 40rem);
     gap: 5rem;
     align-items: start;
   }
