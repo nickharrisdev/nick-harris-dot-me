@@ -43,6 +43,9 @@
   link: https://www.allwaysartgallery.com/
   sources:
     - "Instagram story 2026-08-27 (flyer with lineup)"
+  poster:
+    src: ../assets/posters/2026-08-29-all-ways.jpg
+    alt: "Puddle Splashers presents Sewingneedle, Options (solo), Lee Ketch, and Mitar + William Covert, Saturday Aug. 29th 2026 at ALL WAYS Art Gallery. A black and white print of dense, dripping wavy shapes."
 
 - date: 2026-03-07
   band: Mooner
@@ -106,6 +109,9 @@
   link: http://www.cafemustache.com/
   sources:
     - "Instagram story 2025-08-24 (flyer with lineup)"
+  poster:
+    src: ../assets/posters/2025-08-26-cafe-mustache.jpg
+    alt: "Poster for the damsel. \"soft animal\" album release show at Cafe Mustache, August 26th at 7 PM, tickets at the door, with opening sets from Steve Slagg and Jennifer Femme, over a painting of trees and a streetlamp outside the Nature Museum."
 
 - date: 2025-08-16
   band: Anniversary Party Band
@@ -117,6 +123,9 @@
   venue: Rattleback Records
   city: Chicago, IL
   link: https://rattlebackrecords.com/events/
+  poster:
+    src: ../assets/posters/2025-08-03-rattleback.jpg
+    alt: "Yellow poster for Lee Ketch & His Band live at Rattleback Records, 5405 N Clark St., Sunday Aug 3, 5 PM, free, with a halftone photo of Lee in glasses and a long beard."
 
 - date: 2025-05-15
   band: Mooner
@@ -236,6 +245,9 @@
   link: https://sleeping-village.com/events/
   sources:
     - "Instagram 2024-04-21 (flyer with lineup)"
+  poster:
+    src: ../assets/posters/2024-04-26-sleeping-village.jpg
+    alt: "Green poster for the Red Scarves 'Nice Try' album release show, 4.26 at Sleeping Village, with support from Jessica Risker and Mooner, 21+, doors 8:30 PM, show 9:30 PM, around a statue of an angel and a saint."
 
 - date: 2024-01-06
   band: Young Man in a Hurry
@@ -305,6 +317,9 @@
   link: http://www.theburlingtonbar.com/
   sources:
     - "Instagram 2022-11-06 (flyer with lineup)"
+  poster:
+    src: ../assets/posters/2022-11-11-burlington.jpg
+    alt: "Teal block-print poster for Yeenar, Old Joy, and Young Man in a Hurry at the Burlington, 3425 W Fullerton, 11/11, 8 PM, $10, with two skeletons holding hands and two women dancing."
 
 - date: 2022-09-10
   band: Mooner
@@ -341,6 +356,9 @@
   link: https://hideoutchicago.com/event/young-man-in-a-hurry-%c2%b7-neptunes-core/
   sources:
     - "Facebook event shared 2022-06-25 (lineup)"
+  poster:
+    src: ../assets/posters/2022-06-24-hideout.jpg
+    alt: "Glitchy green and white MS Paint-style poster: ymiah show! feat. Neptune's Core, Fri, June 24th at the Hideout, tix at link in bio."
 
 - date: 2022-04-07
   band: Young Man in a Hurry
@@ -379,6 +397,9 @@
   link: https://dice.fm/event/oxrvr-young-man-in-a-hurry-album-release-ft-mary-hood-olivia-reid-mannequin-heist-14th-feb-the-bowery-electric-new-york-tickets?lng=en-US
   sources:
     - "Instagram 2022-02-12 (flyer with lineup)"
+  poster:
+    src: ../assets/posters/2022-02-14-bowery-electric.jpg
+    alt: "Green-tinted photo of the band under the text Young Man in a Hurry, Other People album release show, The Bowery Electric, 02/14/2022 at 6:30 PM, with Mary Hood and Olivia Reid."
 
 - date: 2022-02-11
   band: Young Man in a Hurry
