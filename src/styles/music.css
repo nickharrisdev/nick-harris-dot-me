@@ -214,6 +214,28 @@ img {
   margin-bottom: 0;
 }
 
+/* Home: the latest record leads when no shows are booked */
+
+.featured {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.25rem;
+}
+.featured img {
+  width: 10rem;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 2px solid var(--ink);
+}
+.featured h2 {
+  margin-top: 0;
+}
+.featured p {
+  margin-bottom: 0;
+}
+
 /* Shows */
 
 .shows {
