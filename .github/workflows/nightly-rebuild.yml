@@ -1,11 +1,13 @@
-# Rebuilds the site every night so "upcoming" shows move to "past" on time.
+# Rebuilds the site a few times a day so "upcoming" shows move to "past" on time.
+# GitHub often starts scheduled runs hours late or skips them, so one run a day
+# isn't enough: a late run on show day keeps the show listed as upcoming.
 # Setup: in Netlify, Site configuration → Build & deploy → Build hooks → Add build hook.
 # Copy the URL into this repo's GitHub secrets as NETLIFY_BUILD_HOOK.
 name: Nightly rebuild
 
 on:
   schedule:
-    - cron: "15 10 * * *" # 10:15 UTC, about 4–5am in Chicago
+    - cron: "15 6,10,14,18 * * *" # 06:15, 10:15, 14:15 and 18:15 UTC (about 12–1am to 12–1pm in Chicago)
   workflow_dispatch:
 
 permissions: {}
