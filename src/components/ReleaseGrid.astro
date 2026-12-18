@@ -1,5 +1,7 @@
 ---
 import type { CollectionEntry } from "astro:content";
+import type { ImageMetadata } from "astro";
+import { Image } from "astro:assets";
 
 // The year is in the section heading, so it isn't repeated here. Records Nick
 // contributed to (role "appearance") get a "contributor" label.
@@ -7,6 +9,11 @@ interface Props {
   releases: CollectionEntry<"releases">[];
 }
 const { releases } = Astro.props;
+
+// Covers show at up to about 300px. Never draw a small one wider than it is,
+// and only make a 2x copy when there are pixels for it.
+const coverWidth = (img: ImageMetadata) => Math.min(300, img.width);
+const coverDensities = (img: ImageMetadata) => (img.width >= coverWidth(img) * 2 ? [1, 2] : [1]);
 
 const linkLabels = {
   bandcamp: "Bandcamp",
@@ -21,7 +28,13 @@ const linkLabels = {
   {
     releases.map(({ data }) => (
       <li>
-        <img src={data.image} alt="" width="300" height="300" loading="lazy" decoding="async" />
+        <Image
+          src={data.image}
+          alt=""
+          width={coverWidth(data.image)}
+          densities={coverDensities(data.image)}
+          loading="lazy"
+        />
         <h3>{data.title}</h3>
         <p>{data.artist}</p>
         {data.role === "appearance" && (

@@ -1,6 +1,8 @@
 ---
 // Linked from Instagram. Keep this URL (/links) stable.
 import Music from "../layouts/Music.astro";
+import { Image } from "astro:assets";
+import me from "../assets/me.jpeg";
 
 // Edit this list to change what shows up. Top = most important.
 const links = [
@@ -17,7 +19,7 @@ const links = [
 
 <Music title="Links" bare>
   <div class="links-page">
-    <img src="/me.jpeg" alt="Nick Harris in a red hat" width="115" height="115" />
+    <Image src={me} alt="Nick Harris in a red hat" width={115} densities={[1, 2]} loading="eager" />
     <h1>Nick Harris</h1>
     <ul>
       {links.map(({ label, href }) => (

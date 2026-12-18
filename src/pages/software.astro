@@ -2,6 +2,8 @@
 // One-page CV. Drafted from portfolio-resume.pdf and the old homepage bio:
 // edit freely. This page prints cleanly as a résumé (see the print styles below).
 import "../styles/software.css";
+import { Image } from "astro:assets";
+import me from "../assets/me.jpeg";
 
 const jobs = [
   {
@@ -60,7 +62,7 @@ const skills =
     <a class="skip-link" href="#main">Skip to content</a>
     <div class="page">
     <header class="sidebar">
-      <img src="/me.jpeg" alt="Nick Harris in a red hat" width="160" height="160" />
+      <Image src={me} alt="Nick Harris in a red hat" width={160} densities={[1, 2]} loading="eager" />
       <h1>Nick Harris</h1>
       <p class="lede">Sr. software engineer · Chicago</p>
       <ul class="contact">

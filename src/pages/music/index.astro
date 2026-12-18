@@ -1,5 +1,6 @@
 ---
 import Music from "../../layouts/Music.astro";
+import { Image } from "astro:assets";
 import ShowList from "../../components/ShowList.astro";
 import { getPosts, getReleases, getShows } from "../../lib/music";
 import { formatPostDate, isoDay } from "../../lib/dates";
@@ -31,7 +32,14 @@ const latest = (await getReleases()).find((r) => r.data.role === "main");
         aria-labelledby="latest-heading"
       >
         {!upcoming.length && (
-          <img src={latest.data.image} alt="" width="300" height="300" decoding="async" />
+          <Image
+            src={latest.data.image}
+            alt=""
+            width={Math.min(160, latest.data.image.width)}
+            densities={latest.data.image.width >= 320 ? [1, 2] : [1]}
+            loading="eager"
+            fetchpriority="high"
+          />
         )}
         <div>
           <h2 id="latest-heading">Latest record</h2>

@@ -1,5 +1,6 @@
 # Discography, newest first.
-#   title, artist, year, image (path under /public) are required
+#   title, artist, year, image are required. image is a path from this file to a cover
+#          in src/assets/covers/, e.g. ../assets/covers/faster-years.jpg
 #   date:  optional, YYYY-MM-DD
 #   role:  main (my own project) or appearance (I contributed to it)
 #   links: any of bandcamp, spotify, appleMusic, youtube, download
@@ -8,7 +9,7 @@
   artist: Nick Harris
   year: 2026
   date: 2026-07-01
-  image: /discog-images/faster-years.jpg
+  image: ../assets/covers/faster-years.jpg
   role: main
   links:
     bandcamp: https://yourfriendnick.bandcamp.com/album/faster-years
@@ -17,7 +18,7 @@
   artist: Young Man in a Hurry
   year: 2025
   date: 2025-10-20
-  image: /discog-images/papa-double-album.jpg
+  image: ../assets/covers/papa-double-album.jpg
   role: appearance
   links:
     bandcamp: https://youngmaninahurry.bandcamp.com/album/papa-double-album
@@ -26,7 +27,7 @@
   artist: Lee Ketch
   year: 2025
   date: 2025-03-20
-  image: /discog-images/la-sagrada.jpg
+  image: ../assets/covers/la-sagrada.jpg
   role: appearance
   links:
     bandcamp: https://leeketch.bandcamp.com/album/la-sagrada-familia-b-w-i-cant-love-you
@@ -35,7 +36,7 @@
   artist: Young Man in a Hurry
   year: 2025
   date: 2025-03-07
-  image: /discog-images/pay-attention.jpg
+  image: ../assets/covers/pay-attention.jpg
   role: appearance
   links:
     bandcamp: https://youngmaninahurry.bandcamp.com/album/pay-attention-pay-attention
@@ -44,7 +45,7 @@
   artist: Young Man in a Hurry
   year: 2024
   date: 2024-10-12
-  image: /discog-images/man-levitating-emoji-with-cigarett-ymiah.jpg
+  image: ../assets/covers/man-levitating-emoji-with-cigarett-ymiah.jpg
   role: appearance
   links:
     bandcamp: https://youngmaninahurry.bandcamp.com/album/man-in-suit-levitating-with-cigarette-emoji
@@ -53,7 +54,7 @@
   artist: Steve Slagg
   year: 2024
   date: 2024-09-21
-  image: /discog-images/dont-want-to-get-adjusted.jpg
+  image: ../assets/covers/dont-want-to-get-adjusted.jpg
   role: appearance
   links:
     bandcamp: https://steveslagg.bandcamp.com/album/i-dont-want-to-get-adjusted-to-this-world
@@ -62,7 +63,7 @@
   artist: Young Man in a Hurry
   year: 2023
   date: 2023-10-13
-  image: /discog-images/actor-brought-a-vice.jpg
+  image: ../assets/covers/actor-brought-a-vice.jpg
   role: appearance
   links:
     bandcamp: https://youngmaninahurry.bandcamp.com/album/actor-brought-a-vice
@@ -71,7 +72,7 @@
   artist: Young Man in a Hurry
   year: 2022
   date: 2022-02-11
-  image: /discog-images/other-people.jpg
+  image: ../assets/covers/other-people.jpg
   role: appearance
   links:
     bandcamp: https://youngmaninahurry.bandcamp.com/album/other-people
@@ -80,7 +81,7 @@
   artist: Ricky Mirage
   year: 2022
   date: 2022-09-16
-  image: /discog-images/doomsday-clock.jpg
+  image: ../assets/covers/doomsday-clock.jpg
   role: main
   links:
     bandcamp: https://rickymirage.bandcamp.com/album/degeneration-b-w-doomsday-clock
@@ -88,14 +89,14 @@
 - title: Neé Robert EP
   artist: Young Man in a Hurry
   year: 2021
-  image: /discog-images/nee-robert-ep.jpg
+  image: ../assets/covers/nee-robert-ep.jpg
   role: appearance
 
 - title: God Bless Meyer Horn EP
   artist: Young Man in a Hurry
   year: 2021
   date: 2021-01-13
-  image: /discog-images/god-bless-meyer-horn.jpg
+  image: ../assets/covers/god-bless-meyer-horn.jpg
   role: appearance
   links:
     bandcamp: https://youngmaninahurry.bandcamp.com/album/god-bless-meyer-horn-ep
@@ -104,7 +105,7 @@
   artist: Young Man in a Hurry
   year: 2020
   date: 2020-03-27
-  image: /discog-images/jarvis.jpg
+  image: ../assets/covers/jarvis.jpg
   role: appearance
   links:
     bandcamp: https://youngmaninahurry.bandcamp.com/album/jarvis-lp
@@ -113,7 +114,7 @@
   artist: Mooner
   year: 2020
   date: 2020-10-09
-  image: /discog-images/the-alternate-universe-of-love.jpg
+  image: ../assets/covers/the-alternate-universe-of-love.jpg
   role: appearance
   links:
     bandcamp: https://mooner.bandcamp.com/album/the-alternate-universe-of-love
@@ -121,14 +122,14 @@
 - title: Family Tree
   artist: Harlot's Progress Presents
   year: 2020
-  image: /discog-images/family-tree.jpg
+  image: ../assets/covers/family-tree.jpg
   role: appearance
 
 - title: Heavenly Spring
   artist: Young Man in a Hurry
   year: 2020
   date: 2020-05-22
-  image: /discog-images/heavenly-spring.jpg
+  image: ../assets/covers/heavenly-spring.jpg
   role: appearance
   links:
     bandcamp: https://youngmaninahurry.bandcamp.com/album/heavenly-spring-ep
@@ -137,7 +138,7 @@
   artist: Rod Sherwood
   year: 2019
   date: 2019-10-01
-  image: /discog-images/laughing-in-my-sleep.jpg
+  image: ../assets/covers/laughing-in-my-sleep.jpg
   role: appearance
   links:
     bandcamp: https://rodsherwood.bandcamp.com/album/laughing-in-my-sleep
@@ -146,7 +147,7 @@
   artist: Ricky Mirage
   year: 2018
   date: 2018-10-23
-  image: /discog-images/hope-and-hindsight.jpg
+  image: ../assets/covers/hope-and-hindsight.jpg
   role: main
   links:
     bandcamp: https://rickymirage.bandcamp.com/album/hope-and-hindsight
@@ -154,14 +155,14 @@
 - title: The Obleeks Live at VCR Chicago
   artist: The Obleeks
   year: 2018
-  image: /discog-images/live-at-the-vcr.jpg
+  image: ../assets/covers/live-at-the-vcr.jpg
   role: appearance
 
 - title: Satisfaction-promise
   artist: Mooner
   year: 2018
   date: 2018-08-04
-  image: /discog-images/satisfaction-promise.jpg
+  image: ../assets/covers/satisfaction-promise.jpg
   role: appearance
   links:
     bandcamp: https://mooner.bandcamp.com/album/satisfaction-promise
@@ -170,7 +171,7 @@
   artist: Ricky Mirage
   year: 2017
   date: 2017-12-16
-  image: /discog-images/christmas.jpg
+  image: ../assets/covers/christmas.jpg
   role: main
   links:
     bandcamp: https://rickymirage.bandcamp.com/album/i-cant-believe-its-christmas
@@ -179,7 +180,7 @@
   artist: Ricky Mirage
   year: 2017
   date: 2017-06-15
-  image: /discog-images/fistful.jpg
+  image: ../assets/covers/fistful.jpg
   role: main
   links:
     bandcamp: https://rickymirage.bandcamp.com/album/fistful-of-metal-b-w-shadow-of-doubt
@@ -188,7 +189,7 @@
   artist: The Obleeks
   year: 2017
   date: 2017-09-08
-  image: /discog-images/the-obleeks-album.jpg
+  image: ../assets/covers/the-obleeks-album.jpg
   role: appearance
   links:
     bandcamp: https://theobleeks.bandcamp.com/album/the-obleeks
@@ -197,7 +198,7 @@
   artist: Peasantry
   year: 2017
   date: 2017-01-18
-  image: /discog-images/potential.jpg
+  image: ../assets/covers/potential.jpg
   role: appearance
   links:
     bandcamp: https://peasantry.bandcamp.com/album/potential
@@ -206,7 +207,7 @@
   artist: Luke Henry
   year: 2017
   date: 2017-07-05
-  image: /discog-images/and-hunnybear.jpg
+  image: ../assets/covers/and-hunnybear.jpg
   role: appearance
   links:
     bandcamp: https://lukehenrytunes.bandcamp.com/album/hunnybear-vol-i
@@ -215,7 +216,7 @@
   artist: Ricky Mirage
   year: 2016
   date: 2016-04-20
-  image: /discog-images/manic-romantic.jpg
+  image: ../assets/covers/manic-romantic.jpg
   role: main
   links:
     bandcamp: https://rickymirage.bandcamp.com/album/manic-romantic
@@ -224,7 +225,7 @@
   artist: Ricky Mirage
   year: 2016
   date: 2016-11-28
-  image: /discog-images/with-love.jpg
+  image: ../assets/covers/with-love.jpg
   role: main
   links:
     bandcamp: https://rickymirage.bandcamp.com/album/with-love
@@ -232,14 +233,14 @@
 - title: Hiatus EP
   artist: The Kuhls
   year: 2016
-  image: /discog-images/hiatus-ep.jpg
+  image: ../assets/covers/hiatus-ep.jpg
   role: appearance
 
 - title: Cleaning Out My Head // Movies
   artist: Luke Henry
   year: 2016
   date: 2016-05-12
-  image: /discog-images/cleaning-out-my-head.jpg
+  image: ../assets/covers/cleaning-out-my-head.jpg
   role: appearance
   links:
     bandcamp: https://lukehenrytunes.bandcamp.com/album/cleaning-out-my-head-movies
@@ -247,14 +248,14 @@
 - title: Fire and Ice EP
   artist: VILΛS
   year: 2016
-  image: /discog-images/fire-and-ice-ep.jpg
+  image: ../assets/covers/fire-and-ice-ep.jpg
   role: appearance
 
 - title: pop goes the sun
   artist: Ricky Mirage
   year: 2015
   date: 2015-04-20
-  image: /discog-images/pop-goes-the-sun.jpg
+  image: ../assets/covers/pop-goes-the-sun.jpg
   role: main
   links:
     bandcamp: https://rickymirage.bandcamp.com/album/pop-goes-the-sun
@@ -263,7 +264,7 @@
   artist: Luke Henry & Rabbitfoot
   year: 2015
   date: 2015-10-09
-  image: /discog-images/american-dreams.jpg
+  image: ../assets/covers/american-dreams.jpg
   role: appearance
   links:
     bandcamp: https://lukehenrytunes.bandcamp.com/album/american-dreams
@@ -272,7 +273,7 @@
   artist: Peasantry
   year: 2015
   date: 2015-02-13
-  image: /discog-images/pesante.jpg
+  image: ../assets/covers/pesante.jpg
   role: appearance
   links:
     bandcamp: https://peasantry.bandcamp.com/album/pesant
@@ -281,7 +282,7 @@
   artist: Sons of the West
   year: 2015
   date: 2015-08-04
-  image: /discog-images/in-love-with-love.jpg
+  image: ../assets/covers/in-love-with-love.jpg
   role: appearance
   links:
     bandcamp: https://sonsofthewest.bandcamp.com/album/in-love-with-love
@@ -290,7 +291,7 @@
   artist: The Obleeks
   year: 2015
   date: 2015-11-14
-  image: /discog-images/one-in-a-million.jpg
+  image: ../assets/covers/one-in-a-million.jpg
   role: appearance
   links:
     bandcamp: https://theobleeks.bandcamp.com/album/one-in-a-million
@@ -299,7 +300,7 @@
   artist: Ricky Mirage
   year: 2014
   date: 2014-12-22
-  image: /discog-images/holiday-bonus.jpg
+  image: ../assets/covers/holiday-bonus.jpg
   role: main
   links:
     bandcamp: https://rickymirage.bandcamp.com/album/holiday-bonus-single
@@ -308,7 +309,7 @@
   artist: Ricky Mirage
   year: 2014
   date: 2014-11-05
-  image: /discog-images/night-terrors.jpg
+  image: ../assets/covers/night-terrors.jpg
   role: main
   links:
     bandcamp: https://rickymirage.bandcamp.com/album/night-terrors
@@ -317,7 +318,7 @@
   artist: Ricky Mirage
   year: 2014
   date: 2014-08-20
-  image: /discog-images/do-it-yourself-helpbook.jpg
+  image: ../assets/covers/do-it-yourself-helpbook.jpg
   role: main
   links:
     bandcamp: https://rickymirage.bandcamp.com/album/do-it-yourself-help-book
@@ -326,7 +327,7 @@
   artist: Ricky Mirage
   year: 2014
   date: 2014-06-14
-  image: /discog-images/goodnight-morning.jpg
+  image: ../assets/covers/goodnight-morning.jpg
   role: main
   links:
     bandcamp: https://rickymirage.bandcamp.com/album/goodnight-morning
@@ -335,7 +336,7 @@
   artist: Peasantry
   year: 2014
   date: 2014-01-17
-  image: /discog-images/palace.jpg
+  image: ../assets/covers/palace.jpg
   role: appearance
   links:
     bandcamp: https://peasantry.bandcamp.com/album/palace
@@ -344,7 +345,7 @@
   artist: Sons of the West
   year: 2012
   date: 2012-09-27
-  image: /discog-images/never-be-your-friend.jpg
+  image: ../assets/covers/never-be-your-friend.jpg
   role: appearance
   links:
     bandcamp: https://sonsofthewest.bandcamp.com/album/i-will-never-be-your-friend-a-shot-in-the-back
@@ -353,7 +354,7 @@
   artist: Sons of the West
   year: 2010
   date: 2010-08-02
-  image: /discog-images/sonsofthewest-1.jpg
+  image: ../assets/covers/sonsofthewest-1.jpg
   role: appearance
   links:
     bandcamp: https://sonsofthewest.bandcamp.com/album/sons-of-the-west

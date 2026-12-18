@@ -25,7 +25,7 @@ Then open http://localhost:4321/music.
 | To… | Edit |
 | --- | --- |
 | Add a show | `src/data/shows.yaml`: add an entry at the top |
-| Add a release | `src/data/releases.yaml`, and put the cover image in `public/discog-images/` |
+| Add a release | `src/data/releases.yaml`, and put the cover image in `src/assets/covers/` |
 | Write a post | Add a `.md` file to `src/content/posts/` (copy an existing one) |
 | Change /links | The `links` list at the top of `src/pages/links.astro` |
 | Change the CV | `src/pages/software.astro` |

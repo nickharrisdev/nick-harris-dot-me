@@ -10,3 +10,16 @@
   NETLIFY_NEXT_PLUGIN_SKIP = "true"
 
 # Node version comes from .nvmrc.
+
+# Astro's built files (processed images, CSS) have a content hash in their names,
+# so a changed file gets a new URL. Browsers can keep them for a year.
+[[headers]]
+  for = "/_astro/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# The fonts never change in place; a new font would get a new file name.
+[[headers]]
+  for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

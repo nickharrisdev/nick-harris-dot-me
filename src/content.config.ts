@@ -60,12 +60,14 @@ const releases = defineCollection({
         id: slugify(r.artist, r.title),
       })),
   }),
-  schema: z.object({
+  schema: ({ image }) => z.object({
     title: z.string(),
     artist: z.string(),
     year: z.number().int(),
     date: isoDate.optional(),
-    image: z.string().startsWith("/"),
+    // The cover: an image under src/assets/covers/ (path relative to releases.yaml),
+    // so Astro serves small webp copies instead of the original.
+    image: image(),
     role: z.enum(["main", "appearance"]),
     links: z
       .object({
