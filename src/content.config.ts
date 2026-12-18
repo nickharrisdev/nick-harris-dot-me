@@ -74,6 +74,7 @@ const releases = defineCollection({
         bandcamp: z.url(),
         spotify: z.url(),
         appleMusic: z.url(),
+        youtubeMusic: z.url(),
         youtube: z.url(),
         download: z.url(),
       })

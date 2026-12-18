@@ -9,6 +9,12 @@ import { inkFor } from "../../lib/colors";
 const { upcoming } = await getShows();
 const posts = await getPosts();
 const latest = (await getReleases()).find((r) => r.data.role === "main");
+// Where to listen to the latest record, in this order, when it has the link.
+const listenLabels = { bandcamp: "Bandcamp", appleMusic: "Apple Music", youtubeMusic: "YouTube Music", spotify: "Spotify" } as const;
+const listenLinks = Object.entries(listenLabels).flatMap(([key, label]) => {
+  const href = latest?.data.links?.[key as keyof typeof listenLabels];
+  return href ? [[label, href] as const] : [];
+});
 ---
 
 <Music>
@@ -45,13 +51,14 @@ const latest = (await getReleases()).find((r) => r.data.role === "main");
           <h2 id="latest-heading">Latest record</h2>
           <p>
             <cite>{latest.data.title}</cite> ({latest.data.year})
-            {latest.data.links?.bandcamp && (
-              <>
-                {" "}
-                · <a href={latest.data.links.bandcamp}>listen on Bandcamp</a>
-              </>
-            )}
           </p>
+          {listenLinks.length > 0 && (
+            <ul class="listen">
+              {listenLinks.map(([label, href]) => (
+                <li><a href={href}>{label}</a></li>
+              ))}
+            </ul>
+          )}
         </div>
       </section>
     )

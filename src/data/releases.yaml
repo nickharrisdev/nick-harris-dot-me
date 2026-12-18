@@ -3,7 +3,7 @@
 #          in src/assets/covers/, e.g. ../assets/covers/faster-years.jpg
 #   date:  optional, YYYY-MM-DD
 #   role:  main (my own project) or appearance (I contributed to it)
-#   links: any of bandcamp, spotify, appleMusic, youtube, download
+#   links: any of bandcamp, spotify, appleMusic, youtubeMusic, youtube, download
 
 - title: Faster Years
   artist: Nick Harris
@@ -13,6 +13,8 @@
   role: main
   links:
     bandcamp: https://yourfriendnick.bandcamp.com/album/faster-years
+    appleMusic: https://music.apple.com/us/album/faster-years/6843747499
+    youtubeMusic: https://music.youtube.com/playlist?list=OLAK5uy_nZhbh1Dd9hw10nRRckjvunern0hx_CU-k
 
 - title: PAPA DOUBLE ALBUM
   artist: Young Man in a Hurry
