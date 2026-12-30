@@ -184,6 +184,10 @@ img {
   padding-top: 0.75rem;
   font-size: 0.9rem;
 }
+.site-note {
+  margin: 0.35rem 0 0;
+  font-size: 0.8rem;
+}
 
 /* Bits */
 
